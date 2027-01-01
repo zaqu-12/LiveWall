@@ -38,7 +38,7 @@ Release 标签 `v1.0.0` 指向发布提交 `e846ace6449ebc9e1b49f2775ff779351889
 - 便携 ZIP：67,272,244 字节，SHA-256 `fdf63e505ec718ab0e1f794fc0257d506941fa813c54a5c34f1d70e4e5c20c06`。
 - GitHub Release 的三个资产与公开 Pages 备用直链均已完整下载并逐文件核对 SHA-256，结果一致。
 - 自动回归：Stage 4 **87 项**、Stage 3 **64 项**、Stage 2 **68 项**、在线图库 **19 项**全部通过；最终应用 Release 构建 0 警告/0 错误。
-- 最终安装版已从正式公网 Pages 验证：官方精选读取 3 个官方包/7 项；在线图库加载 17 张卡片并成功下载、校验、导入、设为桌面。
+- 最终安装版已从正式公网 Pages 验证：官方精选读取 3 个官方包/7 项；在线图库（当时 17 张，现已扩充至 119 张）成功下载、校验、导入、设为桌面。
 - **范围限制**：Windows 11、多显示器、不同 DPI/GPU、真实休眠唤醒未真机验证；安装包未签名；2 小时长跑只在 FF7B 构建完成，最终 CD3B 未重复该长跑。
 - 阶段 S5-12 的“用户最终验收”没有单独归档一句口头确认；后续追加需求（在线图库、公开下载、Pages 备用下载）均按用户明确指示完成。如需要正式的阶段验收结论，请向用户确认。
 
@@ -77,7 +77,7 @@ Release 标签 `v1.0.0` 指向发布提交 `e846ace6449ebc9e1b49f2775ff779351889
 4. 提交并推送 `main`，Pages 工作流会重新生成并部署，同时从 v1.0.0 Release 拉取并验证备用下载镜像。
 5. 验证 `https://zaqu-12.github.io/LiveWall/gallery.json` 与应用内“在线图库”。
 
-**当前图库代码限制**：`scripts/build-gallery.py` 仍固定要求 17 项且只允许 `nature/`、`cosmos/`；`scripts/build-pages.ps1` 和 `.github/workflows/pages.yml` 只复制这两个目录；`tests/LiveWall.GalleryHarness/Program.cs` 也断言 17 项。若只是替换现有 17 张图片或修改文案，可直接按上面步骤；若要增删图片、新增分类，需要先把这些硬编码改为动态（应用校验本身支持最多 200 项，单图 ≤25 MB、JPG/PNG）。
+**当前图库**：2027-01-01 后续扩充后共 119 项，`scripts/build-gallery.py` 已支持 1–200 项和任意分类子目录；`scripts/build-pages.ps1` 与 `.github/workflows/pages.yml` 会复制 `release-assets/OpenGallery/` 下的全部图片分类目录；`GalleryHarness` 不再硬编码数量。新增图片统一转换为最长边不超过 2560 像素的 JPEG。应用校验本身支持最多 200 项、单图 ≤25 MB、JPG/JPEG/PNG。详见 [在线图库说明](21-online-gallery.md)。
 
 ## 6. GitHub 网络受限时的发布办法
 

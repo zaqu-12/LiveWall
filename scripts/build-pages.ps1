@@ -38,6 +38,9 @@ Copy-Item -LiteralPath (Join-Path $official 'release.html') -Destination (Join-P
 Copy-Item -LiteralPath (Join-Path $repoRoot 'LICENSE') -Destination (Join-Path $outputRoot 'LICENSE') -Force
 Copy-Item -LiteralPath (Join-Path $repoRoot 'THIRD-PARTY-NOTICES.md') -Destination (Join-Path $outputRoot 'THIRD-PARTY-NOTICES.md') -Force
 Copy-Item -LiteralPath (Join-Path $repoRoot 'docs\17-release-notes-1.0.0.md') -Destination (Join-Path $outputRoot 'RELEASE-NOTES.md') -Force
+$galleryCredits = Join-Path $repoRoot 'release-assets\OpenGallery\CREDITS.md'
+if (-not (Test-Path -LiteralPath $galleryCredits)) { throw 'Missing release-assets/OpenGallery/CREDITS.md.' }
+Copy-Item -LiteralPath $galleryCredits -Destination (Join-Path $outputRoot 'OPEN-GALLERY-CREDITS.md') -Force
 [System.IO.File]::WriteAllText((Join-Path $outputRoot '.nojekyll'), '', (New-Object System.Text.UTF8Encoding($false)))
 
 # Insert the GitHub Pages direct-download section into both page copies. The
@@ -68,16 +71,24 @@ $gallerySite = Join-Path $repoRoot 'gallery-site'
 if (-not (Test-Path -LiteralPath (Join-Path $gallerySite 'gallery.json'))) { throw 'gallery-site/gallery.json is missing. Run scripts/build-gallery.py.' }
 Copy-Item -LiteralPath (Join-Path $gallerySite 'gallery.json') -Destination (Join-Path $outputRoot 'gallery.json') -Force
 Copy-Tree (Join-Path $gallerySite 'thumbs') (Join-Path $outputRoot 'gallery\thumbs')
-Copy-Tree (Join-Path $repoRoot 'release-assets\OpenGallery\nature') (Join-Path $outputRoot 'gallery\images\nature')
-Copy-Tree (Join-Path $repoRoot 'release-assets\OpenGallery\cosmos') (Join-Path $outputRoot 'gallery\images\cosmos')
+$gallerySourceRoot = Join-Path $repoRoot 'release-assets\OpenGallery'
+$galleryDirList = @(Get-ChildItem -LiteralPath $gallerySourceRoot -Directory -Force)
+if ($galleryDirList.Count -eq 0) { throw 'No gallery category directories found.' }
+foreach ($galleryDir in $galleryDirList) {
+    Copy-Tree $galleryDir.FullName (Join-Path $outputRoot ('gallery\images\' + $galleryDir.Name))
+}
 
 $files = @(Get-ChildItem -LiteralPath $outputFull -Recurse -File -Force)
 if (@($files | Where-Object { $_.Extension -eq '.pdb' }).Count -gt 0) { throw 'Pages output must not contain pdb files.' }
 if (@($files | Where-Object { $_.Name -eq 'feed.json' }).Count -ne 1) { throw 'Pages feed.json missing.' }
 if (@($files | Where-Object { $_.Name -eq 'index.html' }).Count -ne 1) { throw 'Pages index.html missing.' }
 if (@($files | Where-Object { $_.Name -eq 'gallery.json' }).Count -ne 1) { throw 'Pages gallery.json missing.' }
-if (@($files | Where-Object { $_.FullName -match '\\gallery\\thumbs\\' }).Count -ne 17) { throw 'Expected 17 gallery thumbnails in Pages output.' }
-if (@($files | Where-Object { $_.FullName -match '\\gallery\\images\\' }).Count -ne 17) { throw 'Expected 17 gallery images in Pages output.' }
+$galleryManifest = [System.IO.File]::ReadAllText((Join-Path $outputFull 'gallery.json'), [System.Text.Encoding]::UTF8) | ConvertFrom-Json
+$galleryCount = @($galleryManifest.items).Count
+if ($galleryCount -lt 1 -or $galleryCount -gt 200) { throw "Unexpected gallery item count: $galleryCount" }
+if (@($files | Where-Object { $_.FullName -match '\\gallery\\thumbs\\' }).Count -ne $galleryCount) { throw "Expected $galleryCount gallery thumbnails in Pages output." }
+if (@($files | Where-Object { $_.FullName -match '\\gallery\\images\\' }).Count -ne $galleryCount) { throw "Expected $galleryCount gallery images in Pages output." }
+if (-not (Test-Path -LiteralPath (Join-Path $outputFull 'OPEN-GALLERY-CREDITS.md'))) { throw 'Open-gallery credits missing in Pages output.' }
 foreach ($pageName in @('index.html', 'release.html')) {
     $pageHtml = [System.IO.File]::ReadAllText((Join-Path $outputFull $pageName), [System.Text.Encoding]::UTF8)
     if (-not $pageHtml.Contains('id="pages-downloads"')) { throw "Pages direct-download section missing in $pageName." }

@@ -16,7 +16,7 @@ import json
 import re
 import shutil
 from datetime import datetime, timezone
-from pathlib import Path
+from pathlib import Path, PurePosixPath
 
 from PIL import Image, ImageOps
 
@@ -47,8 +47,8 @@ def main() -> None:
     if catalog.get("schemaVersion") != 1:
         raise ValueError("unsupported open-gallery catalog schemaVersion")
     source_items = catalog.get("items") or []
-    if len(source_items) != 17:
-        raise ValueError(f"expected 17 open-gallery items, got {len(source_items)}")
+    if not (1 <= len(source_items) <= 200):
+        raise ValueError(f"open-gallery catalog must contain 1 to 200 items, got {len(source_items)}")
     if out.exists():
         shutil.rmtree(out)
     thumbs_dir = out / "thumbs"
@@ -62,10 +62,14 @@ def main() -> None:
         if not ITEM_ID.match(item_id) or item_id in seen_ids:
             raise ValueError(f"invalid or duplicate item id: {item_id}")
         seen_ids.add(item_id)
-        if not rel_file.startswith(("nature/", "cosmos/")):
-            raise ValueError(f"unexpected gallery source path: {rel_file}")
-        path = SOURCE_ROOT / rel_file
-        if not path.exists():
+        rel_parts = PurePosixPath(rel_file).parts
+        if not rel_parts or any(part in ("", ".", "..") for part in rel_parts):
+            raise ValueError(f"invalid gallery source path: {rel_file}")
+        source_root = SOURCE_ROOT.resolve()
+        path = (SOURCE_ROOT / rel_file).resolve()
+        if source_root not in path.parents:
+            raise ValueError(f"gallery source path escapes release-assets/OpenGallery: {rel_file}")
+        if not path.is_file():
             raise FileNotFoundError(path)
         if path.suffix.lower() not in (".jpg", ".jpeg", ".png"):
             raise ValueError(f"unsupported gallery image type: {rel_file}")

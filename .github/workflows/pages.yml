@@ -30,8 +30,7 @@ jobs:
       - name: Include full-resolution online gallery images
         run: |
           mkdir -p release-site/gallery/images
-          cp -R release-assets/OpenGallery/nature release-site/gallery/images/
-          cp -R release-assets/OpenGallery/cosmos release-site/gallery/images/
+          cp -R release-assets/OpenGallery/*/ release-site/gallery/images/
       - name: Include direct-download mirrors from v1.0.0 Release
         env:
           GH_TOKEN: ${{ github.token }}

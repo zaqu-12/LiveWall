@@ -88,7 +88,7 @@ namespace LiveWall.GalleryHarness
             Uri catalogUri = new Uri(galleryPath);
             var service = new OnlineGalleryService(paths, library);
             OnlineGalleryCatalog catalog = service.LoadCatalogAsync(catalogUri, CancellationToken.None).GetAwaiter().GetResult();
-            Check(catalog.Items.Count == 17, "online gallery exposes 17 items");
+            Check(catalog.Items.Count >= 1 && catalog.Items.Count <= 200, "online gallery exposes " + catalog.Items.Count + " items");
             Check(catalog.Items.All(item => !string.IsNullOrWhiteSpace(item.License)
                 && !string.IsNullOrWhiteSpace(item.Source)
                 && !string.IsNullOrWhiteSpace(item.Author)), "every item records license, source and author");
@@ -107,7 +107,7 @@ namespace LiveWall.GalleryHarness
                     Console.WriteLine("  Missing or invalid gallery file: " + item.Id);
                 }
             }
-            Check(filesOk, "all 17 image files and thumbnails exist; images match declared size and SHA-256");
+            Check(filesOk, "all gallery image files and thumbnails exist; images match declared size and SHA-256");
             Check(catalog.Items.Any(item => item.Id == "nature-wilderness" && item.License == "CC0-1.0"), "CC0 nature item is present");
             Check(catalog.Items.Any(item => item.Id == "cosmos-cosmic-cliffs"
                 && item.License.Contains("NASA/ESA/CSA/STScI") && item.Author.Contains("STScI")), "Webb Cosmic Cliffs records NASA/ESA/CSA/STScI credit");

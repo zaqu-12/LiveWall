@@ -60,7 +60,7 @@ tests\LiveWall.Stage2Harness\bin\Release\net48\LiveWall.Stage2Harness.exe `
 ## 内容与脚本
 
 - `scripts/generate-stage4-feed.py` 是官方精选静态内容的生成源：读取 `tests/fixtures/stage2` 中的 Big Buck Bunny 夹具和内置绘制函数，重建 `src/LiveWall.App/OfficialFeed` 下的图片/GIF、封面、`pack.json`、ZIP 与 `feed.json`。运行前请安装 Pillow。
-- `scripts/build-gallery.py` 读取 `release-assets/OpenGallery/catalog.json`、17 张静态图和 `CREDITS.md`，生成 `gallery-site/gallery.json` 与 640×360 缩略图。在线图库完整图片留在 `release-assets/OpenGallery`，**不进入安装包**；`scripts/build-pages.ps1` 把它们与缩略图一起放入 Pages 站点。修改图库后依次运行 `build-gallery.py`、`build-pages.ps1`，并按需重新打包安装包。
+- `scripts/build-gallery.py` 读取 `release-assets/OpenGallery/catalog.json`、当前 119 张静态图（1–200 项、按子目录分类）和 `CREDITS.md`，生成 `gallery-site/gallery.json` 与 640×360 缩略图。在线图库完整图片留在 `release-assets/OpenGallery`，**不进入安装包**；`scripts/build-pages.ps1` 会把全部图片分类目录与缩略图一起放入 Pages 站点，并复制公开署名文件 `OPEN-GALLERY-CREDITS.md`。修改图库后依次运行 `build-gallery.py`、`build-pages.ps1`，并按需重新打包安装包。
 - `scripts/generate-stage2-samples.py` 与本项目其他生成脚本的默认输出相对于仓库根目录；本机 `test-assets`、`logs`、`artifacts` 不进版本库。
 - 官方包的版本、文件清单与 SHA-256 由生成脚本统一写入；不要手工改 ZIP 中的媒体文件而不更新清单与哈希。
 
