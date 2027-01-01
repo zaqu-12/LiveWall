@@ -1,6 +1,7 @@
 # LiveWall 维护交接与续接指南
 
-更新日期：2027-01-01  
+更新日期：2027-01-01
+
 适用版本：LiveWall 1.0.0
 
 这份文档用于在新对话、重启 DeepSeek Harness 或隔一段时间后继续修改 LiveWall。先读本文，再读 [第 5 阶段报告](20-stage-5-report.md) 和 [在线图库说明](21-online-gallery.md)。
