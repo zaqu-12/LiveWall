@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2027-01-01T04:55:52Z",
+  "packs": [
+    {
+      "id": "originals-horizons",
+      "name": "山海晨昏",
+      "version": "1.0.0",
+      "description": "三张原创静态壁纸：极光山脉、海面晨光与晨雾山谷。柔和渐变与层叠山海，适合安静的桌面。",
+      "license": "CC0-1.0",
+      "source": "LiveWall 原创绘制",
+      "items": [
+        {
+          "title": "极光山脉",
+          "file": "aurora-peaks.png",
+          "size": 139018,
+          "sha256": "bd2fda535d8b141f8704f304f0ae41709caed525e92055fb05626c70d06e85f6",
+          "license": "CC0-1.0",
+          "source": "LiveWall 原创绘制"
+        },
+        {
+          "title": "海面晨光",
+          "file": "ocean-dawn.jpg",
+          "size": 326649,
+          "sha256": "e654bb60af4281e56a569a35db47f91c01b61827ef7ff50f9e12f026018f0f16",
+          "license": "CC0-1.0",
+          "source": "LiveWall 原创绘制"
+        },
+        {
+          "title": "晨雾山谷",
+          "file": "misty-valley.jpg",
+          "size": 132463,
+          "sha256": "514e7290dd824d4daf740e5195353e475cfe313b851dcc2138845e2c18ab1e27",
+          "license": "CC0-1.0",
+          "source": "LiveWall 原创绘制"
+        }
+      ],
+      "packageUrl": "packs/originals-horizons-1.0.0.zip",
+      "packageSize": 235873,
+      "packageSha256": "a07aedb0b8059a1b44b829b9665747adc6ae49450675061057d5cc7ff46a2812",
+      "coverUrl": "covers/originals-horizons.jpg",
+      "coverSha256": "51dffe4d526a959065124ddb67cd342599b87c1a5ec881419d73d02a02cea812"
+    },
+    {
+      "id": "originals-motion",
+      "name": "流光夜色",
+      "version": "1.0.0",
+      "description": "两张原创动态壁纸：流光与霓虹潮汐。建议使用 1× 或 2× 速度，3× 会更耗 CPU。",
+      "license": "CC0-1.0",
+      "source": "LiveWall 原创绘制",
+      "items": [
+        {
+          "title": "流光",
+          "file": "flowing-light.gif",
+          "size": 985340,
+          "sha256": "55d704a7f64936db703e2563b02fbca8cb496eb869829fdc5bbb2cee019de7e6",
+          "license": "CC0-1.0",
+          "source": "LiveWall 原创绘制"
+        },
+        {
+          "title": "霓虹潮汐",
+          "file": "neon-tide.gif",
+          "size": 279633,
+          "sha256": "1bb65dc5002b17d1b18ea88a1fb3296ef0dedeee926ac38e0c8330951fbd04da",
+          "license": "CC0-1.0",
+          "source": "LiveWall 原创绘制"
+        }
+      ],
+      "packageUrl": "packs/originals-motion-1.0.0.zip",
+      "packageSize": 1207311,
+      "packageSha256": "fc004e9381a61f01790744ea7c9e9be8a983af5a3be00d3a2590dc723f17278d",
+      "coverUrl": "covers/originals-motion.jpg",
+      "coverSha256": "c7b26989cd656008836e71c1e0d156fc88293b2c7b1b7ba494ab7db9a10af73d"
+    },
+    {
+      "id": "open-animation-bunny",
+      "name": "开源动画：大雄兔",
+      "version": "1.0.0",
+      "description": "Blender 基金会开源动画短片《Big Buck Bunny》的两段 10 秒循环片段，含 1080p MP4 与轻量 WebM。",
+      "license": "CC-BY-3.0",
+      "source": "© 2008 Blender Foundation / bigbuckbunny.org；转码 Test-Videos.co.uk",
+      "items": [
+        {
+          "title": "大雄兔·1080p",
+          "file": "big-buck-bunny-1080p.mp4",
+          "size": 5238714,
+          "sha256": "e131ad42621442758a3acb899bfbdfeeab0b40c7e2f7c7e66683f58a09a99aee",
+          "license": "CC-BY-3.0",
+          "source": "© 2008 Blender Foundation / bigbuckbunny.org；转码 Test-Videos.co.uk"
+        },
+        {
+          "title": "大雄兔·轻量",
+          "file": "big-buck-bunny-light.webm",
+          "size": 1052940,
+          "sha256": "6b2afedd9fa041fdff5d9e1d6d909c393268669005041c572abcc5923c939c58",
+          "license": "CC-BY-3.0",
+          "source": "© 2008 Blender Foundation / bigbuckbunny.org；转码 Test-Videos.co.uk"
+        }
+      ],
+      "packageUrl": "packs/open-animation-bunny-1.0.0.zip",
+      "packageSize": 6288961,
+      "packageSha256": "d61d3221f43d140ab996a0e5babf50809f84d5f3842cec7a4a3b1a1173233a94",
+      "coverUrl": "covers/open-animation-bunny.jpg",
+      "coverSha256": "8da53fd080aaf6c12d8bb599e2f44d81d38aa4909969571eeb644937a8388395"
+    }
+  ],
+  "app": {
+    "latestVersion": "1.0.0",
+    "downloadPageUrl": "release.html",
+    "publishedAt": "2027-01-01",
+    "releaseNotes": "LiveWall 1.0.0 · 首个正式版\n\n• 官方精选：3 个壁纸包，支持完整性校验、离线缓存与更新\n• 桌面：图片/GIF/视频、每显示器独立设置、缩放与速度、定时轮换、全屏自动暂停\n• 系统：托盘、开机自启动、单实例唤回与启动恢复\n• 提供安装包与便携版；首版未签名，Windows 可能提示“未知发布者”\n• 已知限制：Windows 11 与多显示器尚未真机验证；使用前请阅读发布说明"
+  }
+}
