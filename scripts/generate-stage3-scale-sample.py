@@ -4,7 +4,8 @@ from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont
 
 
-OUT = Path(r"E:\AI\test-assets\stage3\4x3-scale-test.jpg")
+ROOT = Path(__file__).resolve().parents[1]
+OUT = ROOT / "test-assets" / "stage3" / "4x3-scale-test.jpg"
 
 
 def font(size):

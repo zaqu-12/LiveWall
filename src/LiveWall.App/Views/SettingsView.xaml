@@ -140,7 +140,7 @@
               <TextBlock Text="官方精选与更新源"
                          FontSize="15"
                          FontWeight="SemiBold" />
-              <TextBlock Text="留空时使用随程序提供的离线目录。也可以填写静态 feed.json 地址（HTTPS、HTTP 或本地文件）；不会使用账号，也不会连接自建服务器。"
+              <TextBlock Text="留空时使用 LiveWall 官方在线源（网络不可用时回退到内置离线目录）；也可以填写自定义静态 feed.json 地址（HTTPS、HTTP 或本地文件）。不会使用账号，也不会连接自建服务器。"
                          Margin="0,6,0,0"
                          FontSize="12.5"
                          LineHeight="20"
@@ -182,7 +182,7 @@
                         Padding="12,0"
                         FontSize="12"
                         FontWeight="Normal"
-                        Content="恢复内置源"
+                        Content="恢复官方默认"
                         AutomationProperties.AutomationId="ResetOfficialFeedUrlButton"
                         Click="ResetOfficialFeedUrlButton_Click" />
               </Grid>
@@ -192,6 +192,14 @@
                          Foreground="{DynamicResource Text3Brush}"
                          TextWrapping="Wrap"
                          Text="当前使用：内置离线目录" />
+              <CheckBox x:Name="UseBuiltinOfficialFeedCheck"
+                        Margin="0,10,0,0"
+                        Content="仅使用内置离线目录（不联网检查更新）"
+                        Foreground="{DynamicResource Text2Brush}"
+                        FontSize="12.5"
+                        AutomationProperties.AutomationId="UseBuiltinOfficialFeedCheck"
+                        Checked="UseBuiltinOfficialFeedCheck_Changed"
+                        Unchecked="UseBuiltinOfficialFeedCheck_Changed" />
             </StackPanel>
           </Grid>
         </Border>
@@ -419,7 +427,7 @@
               <TextBlock Margin="0,6,0,0"
                          FontSize="12.5"
                          Foreground="{DynamicResource Text2Brush}"
-                          Text="版本 0.4.0 · 第 4 阶段：官方精选包与更新" />
+                          Text="版本 1.0.0 · 首个正式版" />
               <TextBlock Margin="0,5,0,0"
                          FontSize="11.5"
                          Foreground="{DynamicResource Text3Brush}"
@@ -464,7 +472,7 @@
             </Border>
             <StackPanel Grid.Column="1" Margin="14,0,0,0">
               <StackPanel Orientation="Horizontal">
-                <TextBlock Text="后续发布准备"
+                <TextBlock Text="后续改进"
                            FontSize="15"
                            FontWeight="SemiBold" />
                 <Border Margin="10,0,0,0"
@@ -473,7 +481,7 @@
                         BorderThickness="1"
                         CornerRadius="8"
                         VerticalAlignment="Center">
-                  <TextBlock Text="即将推出"
+                  <TextBlock Text="持续改进"
                              FontSize="10.5"
                              Foreground="{DynamicResource Text3Brush}" />
                 </Border>
@@ -483,7 +491,7 @@
                          LineHeight="21"
                          Foreground="{DynamicResource Text2Brush}"
                          TextWrapping="Wrap"
-                         Text="安装包与代码签名、更多视觉打磨、Windows 11/多显示器真机补测将在阶段 5 提供；官方精选与更新已在本阶段接入。" />
+                         Text="Windows 11 与多显示器真机验证、发布者数字签名和更多视觉打磨将在后续版本继续完善。" />
             </StackPanel>
           </Grid>
         </Border>

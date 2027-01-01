@@ -25,8 +25,9 @@ from pathlib import Path
 from PIL import Image, ImageDraw, ImageFilter, ImageFont, ImageOps
 
 
-DEFAULT_OUT = Path(r"E:\AI\src\LiveWall.App\OfficialFeed")
-STAGE2_UI = Path(r"E:\AI\test-assets\stage2-ui")
+REPO_ROOT = Path(__file__).resolve().parents[1]
+DEFAULT_OUT = REPO_ROOT / "src" / "LiveWall.App" / "OfficialFeed"
+TEST_FIXTURES = REPO_ROOT / "tests" / "fixtures" / "stage2"
 WIDTH, HEIGHT = 1920, 1080
 PACK_LICENSE = "CC0-1.0"
 PACK_SOURCE = "LiveWall 原创绘制"
@@ -336,8 +337,8 @@ def main():
     motion = build_pack(out, "originals-motion", "流光夜色", "1.0.0", motion_description,
                         PACK_LICENSE, PACK_SOURCE, motion_seeds)
 
-    bunny_mp4 = STAGE2_UI / "大雄兔-1080p.mp4"
-    bunny_webm = STAGE2_UI / "大雄兔-轻量.webm"
+    bunny_mp4 = TEST_FIXTURES / "sample-video.mp4"
+    bunny_webm = TEST_FIXTURES / "sample-video.webm"
     if not bunny_mp4.exists() or not bunny_webm.exists():
         raise FileNotFoundError("Big Buck Bunny test assets are required to build the open-animation pack.")
     bunny_license = "CC-BY-3.0"
@@ -381,16 +382,16 @@ def main():
         "generatedAt": datetime.now(timezone.utc).replace(microsecond=0).isoformat().replace("+00:00", "Z"),
         "packs": [horizon, motion, bunny],
         "app": {
-            "latestVersion": "0.4.0",
+            "latestVersion": "1.0.0",
             "downloadPageUrl": "release.html",
             "publishedAt": "2027-01-01",
             "releaseNotes": (
-                "LiveWall 0.4.0 · 官方精选与更新\n\n"
-                "• 官方精选页面：可浏览、下载并导入官方壁纸包\n"
-                "• 每个壁纸包校验清单、文件大小与 SHA-256，校验失败不会导入\n"
-                "• 下载后的文件保留在本地缓存，断网时仍可重新导入\n"
-                "• 支持检查程序更新、查看版本说明并打开下载页，不静默安装\n"
-                "• 本阶段继续使用本机账户与静态清单，不需要注册或自建服务器"
+                "LiveWall 1.0.0 · 首个正式版\n\n"
+                "• 官方精选：3 个壁纸包，支持完整性校验、离线缓存与更新\n"
+                "• 桌面：图片/GIF/视频、每显示器独立设置、缩放与速度、定时轮换、全屏自动暂停\n"
+                "• 系统：托盘、开机自启动、单实例唤回与启动恢复\n"
+                "• 提供安装包与便携版；首版未签名，Windows 可能提示“未知发布者”\n"
+                "• 已知限制：Windows 11 与多显示器尚未真机验证；使用前请阅读发布说明"
             ),
         },
     }

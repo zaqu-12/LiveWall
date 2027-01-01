@@ -23,6 +23,8 @@ namespace LiveWall.App.Views
             PauseAllRadio.Checked += PauseMode_Checked;
             AutoStartCheck.Checked += AutoStartCheck_Changed;
             AutoStartCheck.Unchecked += AutoStartCheck_Changed;
+            UseBuiltinOfficialFeedCheck.Checked += UseBuiltinOfficialFeedCheck_Changed;
+            UseBuiltinOfficialFeedCheck.Unchecked += UseBuiltinOfficialFeedCheck_Changed;
             Loaded += SettingsView_Loaded;
         }
 
@@ -85,11 +87,30 @@ namespace LiveWall.App.Views
         {
             if (!_ready || Main == null) return;
             string url = Main.Settings.OfficialFeedUrl ?? string.Empty;
+            _syncing = true;
             if (!string.Equals(OfficialFeedUrlBox.Text, url, StringComparison.Ordinal))
             {
                 OfficialFeedUrlBox.Text = url;
             }
-            UpdateOfficialFeedUrlStatus(url.Length == 0 ? "当前使用：内置离线目录（随程序提供）" : "当前使用：" + url);
+            UseBuiltinOfficialFeedCheck.IsChecked = Main.Settings.UseBuiltinOfficialFeed;
+            _syncing = false;
+            UpdateOfficialFeedUrlStatus(DescribeCurrentFeedSource());
+        }
+
+        private string DescribeCurrentFeedSource()
+        {
+            if (Main.Settings.UseBuiltinOfficialFeed)
+            {
+                return "当前使用：内置离线目录（仅离线，不联网检查更新）";
+            }
+            string url = Main.Settings.OfficialFeedUrl ?? string.Empty;
+            if (url.Length > 0) return "当前使用自定义源：" + url;
+            string defaultUrl = Main.DefaultOfficialFeedUrl;
+            if (!string.IsNullOrWhiteSpace(defaultUrl))
+            {
+                return "当前使用：LiveWall 官方在线源（" + defaultUrl + "）；离线时自动回退内置目录。";
+            }
+            return "当前使用：内置离线目录（在线官方源尚未配置）";
         }
 
         private void UpdateOfficialFeedUrlStatus(string text)
@@ -102,12 +123,12 @@ namespace LiveWall.App.Views
 
         private void OfficialFeedUrlBox_TextChanged(object sender, TextChangedEventArgs e)
         {
-            if (!_ready || Main == null) return;
+            if (!_ready || _syncing || Main == null) return;
             string current = Main.Settings.OfficialFeedUrl ?? string.Empty;
             string typed = (OfficialFeedUrlBox.Text ?? string.Empty).Trim();
             if (string.Equals(typed, current, StringComparison.OrdinalIgnoreCase))
             {
-                UpdateOfficialFeedUrlStatus(current.Length == 0 ? "当前使用：内置离线目录（随程序提供）" : "当前使用：" + current);
+                UpdateOfficialFeedUrlStatus(DescribeCurrentFeedSource());
             }
             else
             {
@@ -132,21 +153,35 @@ namespace LiveWall.App.Views
                     return;
                 }
             }
-            Main.Settings.SetOfficialFeedUrl(stored);
+            Main.Settings.SetOfficialFeedSource(stored, false);
+            _syncing = true;
             if (!string.Equals(OfficialFeedUrlBox.Text, stored, StringComparison.Ordinal))
             {
                 OfficialFeedUrlBox.Text = stored;
             }
+            UseBuiltinOfficialFeedCheck.IsChecked = false;
+            _syncing = false;
             Main.OnOfficialFeedSourceChanged();
-            UpdateOfficialFeedUrlStatus("已保存：" + (stored.Length == 0 ? "内置离线目录" : stored) + "。请到“官方精选”重新检查更新。");
+            UpdateOfficialFeedUrlStatus("已保存：" + (stored.Length == 0 ? "LiveWall 官方默认源" : stored) + "。请到“官方精选”重新检查更新。");
         }
 
         private void ResetOfficialFeedUrlButton_Click(object sender, RoutedEventArgs e)
         {
-            Main.Settings.SetOfficialFeedUrl(string.Empty);
+            Main.Settings.SetOfficialFeedSource(string.Empty, false);
+            _syncing = true;
             if (!string.IsNullOrEmpty(OfficialFeedUrlBox.Text)) OfficialFeedUrlBox.Text = string.Empty;
+            UseBuiltinOfficialFeedCheck.IsChecked = false;
+            _syncing = false;
             Main.OnOfficialFeedSourceChanged();
-            UpdateOfficialFeedUrlStatus("已恢复：内置离线目录（随程序提供）。请到“官方精选”重新检查更新。");
+            UpdateOfficialFeedUrlStatus("已恢复：LiveWall 官方默认源。请到“官方精选”重新检查更新。");
+        }
+
+        private void UseBuiltinOfficialFeedCheck_Changed(object sender, RoutedEventArgs e)
+        {
+            if (!_ready || _syncing || Main == null) return;
+            Main.Settings.SetUseBuiltinOfficialFeed(UseBuiltinOfficialFeedCheck.IsChecked == true);
+            Main.OnOfficialFeedSourceChanged();
+            UpdateOfficialFeedUrlStatus(DescribeCurrentFeedSource());
         }
 
         private void PauseMode_Checked(object sender, RoutedEventArgs e)

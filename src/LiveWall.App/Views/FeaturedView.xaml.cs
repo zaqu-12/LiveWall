@@ -2,7 +2,6 @@ using System;
 using System.Collections.Generic;
 using System.Collections.ObjectModel;
 using System.Diagnostics;
-using System.IO;
 using System.Linq;
 using System.Threading;
 using System.Threading.Tasks;
@@ -89,19 +88,49 @@ namespace LiveWall.App.Views
             SourceStatusText.SetResourceReference(TextBlock.ForegroundProperty, "AccentTextBrush");
             try
             {
-                string configured = Main.Settings.OfficialFeedUrl;
-                _usingBundledFeed = string.IsNullOrWhiteSpace(configured);
-                string reference = _usingBundledFeed
-                    ? Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "OfficialFeed", "feed.json")
-                    : configured;
-                OfficialCheckResult result = await Main.Official.CheckForUpdatesAsync(reference, CancellationToken.None);
+                bool builtinOnly = Main.Settings.UseBuiltinOfficialFeed;
+                string configured = (Main.Settings.OfficialFeedUrl ?? string.Empty).Trim();
+                string defaultRemote = (Main.DefaultOfficialFeedUrl ?? string.Empty).Trim();
+                string bundled = Main.BundledOfficialFeedPath;
+                string reference;
+                bool usingDefaultRemote = false;
+                if (builtinOnly || (configured.Length == 0 && defaultRemote.Length == 0))
+                {
+                    reference = bundled;
+                    _usingBundledFeed = true;
+                }
+                else if (configured.Length > 0)
+                {
+                    reference = configured;
+                    _usingBundledFeed = false;
+                }
+                else
+                {
+                    reference = defaultRemote;
+                    usingDefaultRemote = true;
+                    _usingBundledFeed = false;
+                }
+
+                OfficialCheckResult result;
+                try
+                {
+                    result = await Main.Official.CheckForUpdatesAsync(reference, CancellationToken.None);
+                }
+                catch (Exception first) when (usingDefaultRemote)
+                {
+                    AppLog.Warn("Default online official feed unavailable; falling back to bundled feed: " + first.Message);
+                    result = await Main.Official.CheckForUpdatesAsync(bundled, CancellationToken.None);
+                    _usingBundledFeed = true;
+                    result.Warning = "无法连接在线官方源，已使用内置离线目录：" + first.Message;
+                }
                 _feed = result.Feed;
                 _lastResult = result;
                 _loaded = true;
                 AppLog.Info("Official catalog checked. Packs: " + result.Feed.Packs.Count
                     + "; usedCache: " + result.UsedCache
                     + "; appLatest: " + result.Feed.App.LatestVersion
-                    + "; source: " + (result.UsedCache ? "cache" : "feed"));
+                    + "; source: " + (result.UsedCache ? "cache" : _usingBundledFeed ? "bundled-feed" : "online-feed")
+                    + "; warning: " + (result.Warning ?? "(none)"));
                 RefreshCards();
                 UpdateBanner(result);
                 UpdateAppCard(result.Feed.App);
@@ -135,23 +164,41 @@ namespace LiveWall.App.Views
         private void SetInitialBanner()
         {
             if (Main == null) return;
-            string configured = Main.Settings.OfficialFeedUrl;
-            _usingBundledFeed = string.IsNullOrWhiteSpace(configured);
-            SourceSummaryText.Text = _usingBundledFeed ? "内置离线目录" : "自定义在线更新源";
-            SourceDetailText.Text = _usingBundledFeed
-                ? "使用随程序提供的静态目录，无需联网即可体验下载、校验、导入与离线缓存。"
-                : configured;
-            SourceStatusText.Text = _usingBundledFeed ? "等待检查内置目录" : "等待检查该更新源";
+            string configured = (Main.Settings.OfficialFeedUrl ?? string.Empty).Trim();
+            string defaultRemote = (Main.DefaultOfficialFeedUrl ?? string.Empty).Trim();
+            if (Main.Settings.UseBuiltinOfficialFeed || (configured.Length == 0 && defaultRemote.Length == 0))
+            {
+                _usingBundledFeed = true;
+                SourceSummaryText.Text = "内置离线目录";
+                SourceDetailText.Text = "使用随程序提供的静态目录，无需联网即可体验下载、校验、导入与离线缓存。";
+                SourceStatusText.Text = "等待检查内置目录";
+            }
+            else if (configured.Length > 0)
+            {
+                _usingBundledFeed = false;
+                SourceSummaryText.Text = "自定义在线更新源";
+                SourceDetailText.Text = configured;
+                SourceStatusText.Text = "等待检查该更新源";
+            }
+            else
+            {
+                _usingBundledFeed = false;
+                SourceSummaryText.Text = "LiveWall 官方在线源";
+                SourceDetailText.Text = defaultRemote + " · 无法联网时自动回退到内置离线目录";
+                SourceStatusText.Text = "等待检查在线官方源";
+            }
             SourceStatusText.SetResourceReference(TextBlock.ForegroundProperty, "Text3Brush");
         }
 
         private void UpdateBanner(OfficialCheckResult result)
         {
-            SourceSummaryText.Text = _usingBundledFeed ? "内置离线目录" : "在线静态更新源";
+            SourceSummaryText.Text = _usingBundledFeed
+                ? "内置离线目录"
+                : string.IsNullOrWhiteSpace(Main.Settings.OfficialFeedUrl) ? "LiveWall 官方在线源" : "自定义在线更新源";
             SourceDetailText.Text = _usingBundledFeed
                 ? "使用随程序提供的静态目录，无需联网即可体验下载、校验、导入与离线缓存。可在设置中填写 HTTPS 更新源。"
                 : result.FeedUri;
-            if (result.UsedCache)
+            if (!string.IsNullOrEmpty(result.Warning))
             {
                 SourceStatusText.Text = result.Warning;
                 SourceStatusText.SetResourceReference(TextBlock.ForegroundProperty, "AccentTextBrush");
@@ -376,7 +423,7 @@ namespace LiveWall.App.Views
         private static string CurrentVersionText()
         {
             Version version = typeof(App).Assembly.GetName().Version;
-            return version == null ? "0.4.0" : version.Major + "." + version.Minor + "." + Math.Max(0, version.Build);
+            return version == null ? "1.0.0" : version.Major + "." + version.Minor + "." + Math.Max(0, version.Build);
         }
 
         private static string FormatBytes(long bytes)

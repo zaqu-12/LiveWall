@@ -3,11 +3,14 @@ param(
     [int]$ProcessId,
     [int]$DurationSeconds = 180,
     [int]$SampleSeconds = 5,
-    [string]$OutputCsv = 'E:\AI\docs\evidence\stage-4\performance-samples.csv',
-    [string]$SummaryPath = 'E:\AI\docs\evidence\stage-4\performance-summary.txt'
+    [string]$OutputCsv = '',
+    [string]$SummaryPath = ''
 )
 
 $ErrorActionPreference = 'Stop'
+$repoRoot = Split-Path -Parent $PSScriptRoot
+if ([string]::IsNullOrWhiteSpace($OutputCsv)) { $OutputCsv = Join-Path $repoRoot 'docs\evidence\stage-4\performance-samples.csv' }
+if ([string]::IsNullOrWhiteSpace($SummaryPath)) { $SummaryPath = Join-Path $repoRoot 'docs\evidence\stage-4\performance-summary.txt' }
 $culture = [System.Globalization.CultureInfo]::InvariantCulture
 
 $process = Get-Process -Id $ProcessId -ErrorAction Stop

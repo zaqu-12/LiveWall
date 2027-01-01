@@ -1,12 +1,15 @@
-﻿param(
+param(
     [int]$DurationSeconds = 180,
     [int]$SampleSeconds = 5,
-    [string]$OutputCsv = 'E:\AI\docs\evidence\stage-1\performance-samples.csv',
-    [string]$SummaryPath = 'E:\AI\docs\evidence\stage-1\performance-summary.txt',
+    [string]$OutputCsv = '',
+    [string]$SummaryPath = '',
     [int]$ProcessId = 0
 )
 
 $ErrorActionPreference = 'Stop'
+$repoRoot = Split-Path -Parent $PSScriptRoot
+if ([string]::IsNullOrWhiteSpace($OutputCsv)) { $OutputCsv = Join-Path $repoRoot 'docs\evidence\stage-1\performance-samples.csv' }
+if ([string]::IsNullOrWhiteSpace($SummaryPath)) { $SummaryPath = Join-Path $repoRoot 'docs\evidence\stage-1\performance-summary.txt' }
 
 Add-Type @'
 using System;

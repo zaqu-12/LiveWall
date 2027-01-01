@@ -363,8 +363,8 @@ namespace LiveWall.Stage4Harness
                 OfficialFeedValidator.NormalizeFeedUri(feedPath));
             Check(feed.Packs.Count == 3 && feed.Packs.Sum(p => p.Items.Count) == 7,
                 "bundled feed exposes 3 packs and 7 wallpapers");
-            Check(feed.App.LatestVersion == "0.4.0" && !OfficialFeedValidator.IsNewerVersion(feed.App.LatestVersion, "0.4.0"),
-                "bundled feed app version matches this Stage 4 build");
+            Check(feed.App.LatestVersion == "1.0.0" && !OfficialFeedValidator.IsNewerVersion(feed.App.LatestVersion, "1.0.0"),
+                "bundled feed app version matches the LiveWall 1.0.0 release build");
             string downloadPage = new Uri(feed.App.DownloadPageUrl).LocalPath;
             Check(File.Exists(downloadPage), "bundled feed download page file exists");
             foreach (OfficialPack pack in feed.Packs)

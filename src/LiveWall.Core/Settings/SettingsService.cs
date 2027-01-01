@@ -50,6 +50,11 @@ namespace LiveWall.Core.Settings
             get { return Settings.OfficialFeedUrl ?? string.Empty; }
         }
 
+        public bool UseBuiltinOfficialFeed
+        {
+            get { return Settings.UseBuiltinOfficialFeed; }
+        }
+
         public void Load()
         {
             Settings = new AppSettings();
@@ -96,6 +101,20 @@ namespace LiveWall.Core.Settings
         public void SetOfficialFeedUrl(string url)
         {
             Settings.OfficialFeedUrl = (url ?? string.Empty).Trim();
+            Save();
+        }
+
+        public void SetOfficialFeedSource(string url, bool useBuiltinOfficialFeed)
+        {
+            Settings.OfficialFeedUrl = (url ?? string.Empty).Trim();
+            Settings.UseBuiltinOfficialFeed = useBuiltinOfficialFeed;
+            Save();
+        }
+
+        public void SetUseBuiltinOfficialFeed(bool useBuiltin)
+        {
+            if (Settings.UseBuiltinOfficialFeed == useBuiltin) return;
+            Settings.UseBuiltinOfficialFeed = useBuiltin;
             Save();
         }
 

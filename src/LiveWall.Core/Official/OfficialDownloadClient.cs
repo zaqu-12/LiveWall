@@ -183,7 +183,7 @@ namespace LiveWall.Core.Official
             };
             var client = new HttpClient(handler);
             client.Timeout = Timeout.InfiniteTimeSpan;
-            client.DefaultRequestHeaders.UserAgent.ParseAdd("LiveWall/0.4");
+            client.DefaultRequestHeaders.UserAgent.ParseAdd("LiveWall/1.0");
             return client;
         }
     }

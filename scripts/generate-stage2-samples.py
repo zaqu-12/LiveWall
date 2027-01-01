@@ -12,8 +12,9 @@ import sys
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 
-ROOT = Path(r"E:\AI\test-assets\stage2")
-UI_ROOT = Path(r"E:\AI\test-assets\stage2-ui")
+REPO_ROOT = Path(__file__).resolve().parents[1]
+ROOT = REPO_ROOT / "test-assets" / "stage2"
+UI_ROOT = REPO_ROOT / "test-assets" / "stage2-ui"
 WIDTH, HEIGHT = 1920, 1080
 
 

@@ -28,6 +28,9 @@ namespace LiveWall.Core.Settings
         [DataMember(Name = "officialFeedUrl")]
         public string OfficialFeedUrl { get; set; }
 
+        [DataMember(Name = "useBuiltinOfficialFeed")]
+        public bool UseBuiltinOfficialFeed { get; set; }
+
         public AppSettings()
         {
             Theme = "Dark";
@@ -35,6 +38,7 @@ namespace LiveWall.Core.Settings
             Displays = new List<DisplaySettings>();
             SelectedDisplayId = string.Empty;
             OfficialFeedUrl = string.Empty;
+            UseBuiltinOfficialFeed = false;
         }
     }
 }

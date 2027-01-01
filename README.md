@@ -1,81 +1,73 @@
-# LiveWall（工作代号）
+# LiveWall
 
-面向 Windows 10/11 x64 的免费开源动态壁纸软件。项目按阶段推进，每个阶段由用户验收后再进入下一阶段。第 1、2、3、4 阶段均已通过用户验收（2027-01-01）；第 3 阶段达到“可日用版”，第 4 阶段完成官方精选与更新。**当前进入第 5 阶段：打磨、补测与发布。**
+**把本地视频、图片和 GIF 变成桌面图标后方的动态壁纸。** 免费开源 · Windows 10/11 x64 · 简体中文 · GNU GPL v3.0
 
-> `LiveWall` 目前仍是工作代号，正式名称待用户确认。用户已确认主程序许可证为 GPL-3.0；发布前需补全 GPL-3.0 许可证文本、第三方合规材料和 README，并按确认的时机公开源码。
+![LiveWall 壁纸库](docs/evidence/stage-4/library-official-final.png)
 
-## 当前状态
+## 下载与安装
 
-- 需求基线已确认（2027-01-01）。
-- 技术路线：C# + .NET Framework 4.8 + WPF；视频使用 LibVLCSharp/LibVLC；本地数据库使用 SQLite；素材库、播放列表和设置都只保存在本机。
-- 第 1 阶段：可行性原型已通过用户验收，用户确认“第 1 阶段通过，内存目标按 ≤550MB 校准”。长跑 10 分钟、桌面层、资源管理器重启恢复和清理均已验证。
-- 第 2 阶段：已通过用户验收（用户反馈“第 2 阶段通过”）。已实现五种格式导入复制、去重、缩略图与元数据、素材库与详情界面、图片/GIF/视频主屏播放、播放列表管理、深色/浅色/跟随系统主题、托盘隐藏、单实例唤回和本地持久化。
-- 第 2 阶段性能实测（托盘隐藏、1080p/60fps 视频、3 分钟采样）：整机 CPU 平均 0.53%，GPU 视频解码平均 12.6%，工作集平均 546.3 MB，满足校准后的平均 ≤550 MB 目标；内存余量约 3.7 MB，后续需继续关注。
-- 第 3 阶段：已通过用户验收（2027-01-01，用户反馈“第 3 阶段通过”）。已新增按显示器保存和分配壁纸、显示器页面、适应/填充/拉伸、视频与 GIF 0.25×—3.00× 调速、按间隔和每日时刻的播放列表轮换（顺序/随机）、全屏自动暂停（仅受影响显示器/全部）、手动暂停/继续/停止、托盘操作、当前用户开机自启动与隐藏启动、启动恢复。界面与版本更新为 0.3.0。
-- 第 3 阶段性能实测（最终候选构建、托盘隐藏、1080p 视频、3 分钟采样）：整机 CPU 平均 0.462%，GPU 视频解码平均 12.7%，工作集平均 544.5 MB（开始 546.1、最大 549.1、结束 548.0 MB），满足平均 ≤550 MB 目标，平均余量 5.5 MB。GIF 1×/2× 另做 6 秒补充采样，整机 CPU 约 2.0%/4.1%。
-- 第 4 阶段：已通过用户验收（2027-01-01，用户反馈“第 4 阶段通过”）。已启用“官方精选”页面，内置 3 个壁纸包/7 张素材（2 个原创 CC0 包与 1 个 CC BY 3.0 大雄兔动画包）；实现静态目录与包清单、HTTP/HTTPS/本地源下载、整体与逐文件 SHA-256 校验、安全解压、原子回滚、离线包/目录缓存、增量式壁纸包更新、程序更新检查与浏览器下载页跳转，无账号或后端。壁纸库新增“官方”筛选与角标；版本更新为 0.4.0。
-- 第 4 阶段性能实测（最终构建、从托盘隐藏恢复 1080p 官方视频、3 分钟采样）：整机 CPU 平均 0.417%，GPU 视频解码平均 12.8%；关闭到托盘时释放官方页卡片并裁剪未使用工作集，工作集平均 101.5 MB，专用字节平均 537.5 MB（最大 541.6 MB），均在 550 MB 以内。优化前同会话批量导入后曾测得工作集平均 646.8 MB，失败数据已保留并记录在报告中。
-- 公网官方源托管尚未配置：第 4 阶段用随程序内置离线目录和本机 loopback HTTP 源验证实际下载/更新路径；真实 GitHub Pages/Release HTTPS 地址属于第 5 阶段发布准备。
-- 本机为单屏 Windows 10；真实多显示器、Windows 11、不同 DPI/GPU 与真实系统托盘菜单点击仍需用户或后续真机补测，未标记为真机已验证。
-- 开源与许可证检查点已确认（2027-01-01）：第 4 阶段源码保持私有；主程序许可证按 GPL-3.0 推进。第 5 阶段需补齐许可证文本、第三方声明与 README，并在正式发布前确认公开源码和发布地址；在此之前不进行公开发布。
+首次正式发布后，安装包、免安装便携版与 SHA-256 校验值位于 [Releases](/releases/latest)。官方静态目录和更新说明页由 GitHub Pages 提供。
+
+- **安装版**：运行 `LiveWall-1.0.0-setup.exe`，当前用户安装，不需要管理员权限；默认目录为 `%LocalAppData%\Programs\LiveWall`。
+- **便携版**：解压 ZIP，保留完整目录后运行 `LiveWall.exe`；不要遗漏 `libvlc`、`x64`、`OfficialFeed` 等目录。
+- **卸载**：Windows“设置 → 应用”中卸载 LiveWall；默认保留 `%LocalAppData%\LiveWall` 中的素材库与设置，细见[安装说明](docs/18-stage-5-run-instructions.md)。
+
+> 首版未购买代码签名证书，安装包、卸载程序和 `LiveWall.exe` 未签名，Windows 可能提示“未知发布者”。请从官方发布页下载并在运行前核对 SHA-256。
+
+## 主要功能
+
+- **本地素材库**：导入 JPG、PNG、GIF、MP4、WebM 并复制到软件自己的素材库；SHA-256 去重、缩略图、分辨率/时长/帧率；搜索、类型/官方筛选、排序与详情。
+- **桌面播放**：图片、GIF、静音循环视频显示在桌面图标后方；图片/GIF/视频适应、填充、拉伸；GIF/视频 0.25×—3.00×。
+- **显示器管理**：每块显示器独立保存当前壁纸、播放列表、缩放、速度与轮换；适配、填充、拉伸可在显示器页即时切换。
+- **自动轮换**：按分钟间隔与多个每日固定时刻；顺序或随机；每日触发重置间隔；手动暂停期间不轮换，继续后逾期只切换一次。
+- **专注播放**：全屏应用出现时自动暂停（默认仅暂停受影响显示器，可切换全部暂停），退出全屏后恢复。
+- **托盘与自启动**：关闭窗口继续托盘运行；托盘打开、暂停/继续、下一张、开机自启动开关、退出；再次启动唤回已有窗口；自动启动隐藏到托盘并恢复壁纸。
+- **官方精选**：内置 3 个官方包/7 张素材；静态目录与包清单、HTTP/HTTPS/本地源、SHA-256 校验、安全解压、失败回滚、离线缓存、增量更新、来源与许可证显示。
+- **程序更新检查**：显示当前/最新版本与说明、发现新版本时提示并打开下载页；不静默安装。
+
+![官方精选](docs/evidence/stage-4/featured-installed.png)
+
+## 已知限制
+
+- 当前真机验证环境为 **Windows 10 22H2 单屏 1920×1080**。Windows 11、多显示器、不同 DPI/GPU 尚未完成真机验证；自动规则测试不能替代硬件验证。首次发布按已验证范围提供支持。
+- 首版未签名，没有发布者数字签名或证书固定；官方精选/更新完整性依赖 HTTPS、静态清单 SHA-256 与发布仓库权限。
+- 官方包更新采用增量保留策略，不自动删除旧素材；程序更新只打开下载页，不自动下载/安装。
+- 暂无账号、云同步、社区上传、官方内容后台、32 位或 ARM64 构建。
+- 更多限制与验证边界见 [第 5 阶段验收与发布计划](docs/16-stage-5-acceptance.md) 和后续发布报告。
+
+## 从源码构建
+
+需要 Windows 10/11 x64、.NET Framework 4.8 与 .NET SDK 10（见 `global.json`）。从仓库根目录：
+
+```powershell
+dotnet restore src\LiveWall.App\LiveWall.App.csproj
+dotnet build src\LiveWall.App\LiveWall.App.csproj -c Release --no-restore
+```
+
+测试、生成官方目录内容、运行发布构建脚本的完整说明见 [CONTRIBUTING.md](CONTRIBUTING.md)。仓库包含固定的 `tests/fixtures`、可移植的测试工程和 CC0/CC BY 来源清晰的素材说明；不需要维护者本机个人目录。
+
+## 许可证与合规
+
+- LiveWall 主体源代码采用 **GNU GPL v3.0**，全文见 [LICENSE](LICENSE)。
+- 第三方运行时许可证文本见 [licenses/](licenses/README.md)，组件与素材来源、署名与修改说明见 [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md)。
+- 官方原创壁纸为 CC0 1.0；官方与示例中的 Big Buck Bunny 片段为 © 2008 Blender Foundation，CC BY 3.0；4:3 MP4 测试片段为 mp4.to 免费测试样本（注明来源，不声称为原创）。
+- 官方精选与程序更新不要求账号，不上传用户素材，不运行自建后端；初始使用随程序提供的离线目录，联网后使用官方静态源并在无法联网时回退。
 
 ## 文档
 
-- [V1 需求基线](docs/01-requirements-baseline.md)
-- [全流程路线图](docs/02-roadmap.md)
-- [第 1 阶段验收标准](docs/03-stage-1-acceptance.md)
-- [第 1 阶段验收报告](docs/04-stage-1-report.md)
-- [第 1 阶段运行说明](docs/05-run-instructions.md)
-- [第 1 阶段证据索引](docs/evidence/stage-1/README.md)
-- [第 2 阶段界面与信息架构设计（已确认）](docs/06-stage-2-ui-design.md)
-- [第 2 阶段验收标准](docs/07-stage-2-acceptance.md)
-- [第 2 阶段验收报告](docs/08-stage-2-report.md)
-- [第 2 阶段运行与人工验收说明](docs/09-stage-2-run-instructions.md)
-- [第 2 阶段证据索引](docs/evidence/stage-2/README.md)
-- [第 3 阶段验收标准](docs/10-stage-3-acceptance.md)
-- [第 3 阶段验收报告](docs/11-stage-3-report.md)
-- [第 3 阶段运行与人工验收说明](docs/12-stage-3-run-instructions.md)
-- [第 3 阶段证据索引](docs/evidence/stage-3/README.md)
-- [第 4 阶段验收标准](docs/13-stage-4-acceptance.md)
-- [第 4 阶段验收报告](docs/14-stage-4-report.md)
-- [第 4 阶段运行与人工验收说明](docs/15-stage-4-run-instructions.md)
-- [第 4 阶段证据索引](docs/evidence/stage-4/README.md)
-- [第三方组件与素材说明](THIRD-PARTY-NOTICES.md)
+- [1.0.0 发布说明](docs/17-release-notes-1.0.0.md)
+- [安装、升级、卸载与验收说明](docs/18-stage-5-run-instructions.md)
+- [第 5 阶段验收与发布计划](docs/16-stage-5-acceptance.md)
+- [需求基线](docs/01-requirements-baseline.md) · [全流程路线图](docs/02-roadmap.md)
+- 历史阶段：[需求与第 1 阶段](docs/04-stage-1-report.md) · [第 2 阶段报告](docs/08-stage-2-report.md) · [第 3 阶段报告](docs/11-stage-3-report.md) · [第 4 阶段报告](docs/14-stage-4-report.md)
+- [贡献指南](CONTRIBUTING.md) · [安全说明](SECURITY.md)
 
-界面设计源文件与预览图位于 `docs/design/stage2/`，包含深色/浅色壁纸库、播放列表、设置页和对应的 HTML/CSS。
+## 项目状态
 
-## 立即试用（第 4 阶段）
+- 第 1–4 阶段均已通过用户验收（2027-01-01）：原型、素材库与界面、可日用核心闭环、官方精选与更新。
+- 第 5 阶段“打磨、补测与发布”正在进行：安装包/便携版、开源许可与仓库材料、官方静态源与最终公网发布正在准备。
+- 产品正式名称为 **LiveWall**。开发历史、逐项验收结果和证据保存在 `docs/` 与 `docs/evidence/`。
 
-1. 解压 [第 4 阶段交付包](<artifacts/stage4/LiveWall-Stage4-win64.zip>)，或打开项目中的 `artifacts/stage4/LiveWall-Stage4-win64`。
-2. 双击 `LiveWall.exe`。无需安装或管理员权限。
-3. 打开左侧“官方精选”。默认使用程序目录中 `OfficialFeed` 的内置离线目录；点击“检查更新”，可看到 3 个壁纸包和程序版本 0.4.0。
-4. 点击壁纸包的“下载并导入”，核对进度与完成摘要；壁纸库会新增带“官方”角标的素材。也可以从 `Samples` 导入七个验收示例，或使用第 3 阶段的显示器、轮换与全屏设置。详细步骤与人工验收清单见 [第 4 阶段运行说明](docs/15-stage-4-run-instructions.md)。
+## 测试环境
 
-## 本阶段交付
-
-- 应用源码：`src/LiveWall.App/`
-- 数据核心：`src/LiveWall.Core/`
-- 自动化测试：`tests/LiveWall.Stage4Harness/`（目录/下载/校验/缓存/更新/回滚，87 项）；`tests/LiveWall.Stage3Harness/`（第 3 阶段回归，64 项）；`tests/LiveWall.Stage2Harness/`（第 2 阶段回归，68 项）；`tests/LiveWall.FullscreenProbe/`（仅开发测试）
-- 普通权限可直接运行的交付文件夹：`artifacts/stage4/LiveWall-Stage4-win64/`
-- 可复制分发的压缩包：`artifacts/stage4/LiveWall-Stage4-win64.zip`
-- 构建、样例与性能测量脚本：`scripts/`
-- 全部证据：`docs/evidence/stage-4/`
-
-第 1–3 阶段的原型、源码、文档和交付包 `artifacts/stage1/`、`artifacts/stage2/`、`artifacts/stage3/` 保持保留，供对照和回归。
-
-## 第 4 阶段范围外
-
-真实公网静态托管/HTTPS 地址、发布者数字签名、安装包与代码签名、正式 GPL-3.0 许可证文本与公开源码、真实多显示器/Windows 11/不同 DPI 真机验收和长跑。官方内容源目前使用随包内置离线目录及本机 HTTP 测试源；多显示器逻辑由规则测试覆盖，但不能替代真实硬件验收。
-
-## 目录规划
-
-- `src/`：应用与数据核心源码，以及第 1 阶段原型
-- `tests/`：自动化测试
-- `assets/`：保留给图标和正式素材
-- `docs/`：需求、设计、验收、报告和证据
-- `scripts/`：样例生成、图标生成、构建和性能测量
-- `artifacts/`：本机生成的阶段交付包（不纳入 Git）
-
-## 本机验证环境
-
-Windows 10 专业版 22H2、Intel Core i3-12100、Intel UHD Graphics 730、单显示器 1920×1080。Windows 11 与多显示器暂无真机，发布前需补测；未实测的能力不会标记为“已验证”。
+Windows 10 专业版 22H2（Build 19045.6456）· Intel Core i3-12100 · Intel UHD Graphics 730 · 单屏 1920×1080 · .NET Framework 4.8。Windows 11、多显示器及其他显卡需后续真机补测。

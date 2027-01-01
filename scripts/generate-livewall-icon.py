@@ -4,7 +4,8 @@ from pathlib import Path
 from PIL import Image, ImageDraw
 
 
-OUT = Path(r"E:\AI\src\LiveWall.App\Assets\livewall.ico")
+ROOT = Path(__file__).resolve().parents[1]
+OUT = ROOT / "src/LiveWall.App/Assets/livewall.ico"
 
 
 def make_icon(size):

@@ -183,7 +183,7 @@
                      Margin="12,0,12,0"
                      FontSize="11"
                      Foreground="{DynamicResource Text3Brush}" />
-          <TextBlock Text="v0.4.0 · 第 4 阶段"
+          <TextBlock Text="v1.0.0"
                      Margin="12,4,12,0"
                      FontSize="11"
                      Foreground="{DynamicResource Text3Brush}" />

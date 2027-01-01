@@ -12,6 +12,7 @@ using System.Windows.Threading;
 using LiveWall.App.Converters;
 using LiveWall.App.Dialogs;
 using LiveWall.App.Displays;
+using LiveWall.App.Official;
 using LiveWall.App.Playback;
 using LiveWall.Core;
 using LiveWall.Core.Models;
@@ -96,6 +97,8 @@ namespace LiveWall.App
         internal WallpaperPlaybackService Playback { get { return _playback; } }
         internal ThemeManager Themes { get { return _themes; } }
         internal OfficialContentService Official { get { return _official; } }
+        internal string BundledOfficialFeedPath { get { return OfficialFeedConfiguration.BundledFeedPath; } }
+        internal string DefaultOfficialFeedUrl { get { return OfficialFeedConfiguration.DefaultRemoteFeedUrl; } }
         internal IReadOnlyList<DisplayDescriptor> Displays { get { return _displays; } }
         internal string SelectedDisplayId { get { return _selectedDisplayId; } }
         internal bool IsAutoStartEnabled { get { return StartupRegistration.IsEnabled(); } }
