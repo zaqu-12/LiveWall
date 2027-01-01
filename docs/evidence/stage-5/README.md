@@ -15,9 +15,10 @@
 | `public-pages-verification.txt` | 公网 GitHub Pages 核验：首页/发布页、GPL 许可证、官方 feed（3 包/7 项）与包/封面哈希、`gallery.json`（17 项）、17 张图片大小/SHA-256 与 17 张缩略图、公开 CREDITS；**TOTAL failures: 0** |
 | `public-release-asset-download.txt` | 公开 GitHub Release 三个资产的 Range 分块完整下载与逐文件 SHA-256 核对日志（安装包 39 块、便携 ZIP 65 块、校验清单 1 块） |
 | `public-release-verification.txt` | 公开仓库/Release 元数据、GPL-3.0、公开内容核对、标签指向与下载资产哈希核验；结果见文件末尾 |
+| `public-pages-mirror-verification.txt` | GitHub Pages 备用下载验证：Actions 运行 `53125512645` 的镜像下载/校验步骤成功；首页与发布页含备用下载区块与三条直链；从公网 Pages 完整下载安装包、便携 ZIP 与校验清单并核对 SHA-256 与 Release 一致；**TOTAL failures: 0** |
 | `ui-feed-source-session.txt` | 上一候选 FF7B 的默认在线源测试会话：回环测试 feed 读取与停止服务后的内置目录回退；回退时的 1 条 WARN 是预期行为，测试 feed 不是正式源 |
 | `ui-final-observation.txt` | 长跑结束后的 FF7B 界面核对记录（UI Automation 读取；非截图） |
-| `release-site-integrity.txt` | 最终 `release-site/` 核对：官方 feed（3 包/7 项/包内文件/封面）、在线图库（17 项图片大小与 SHA-256、缩略图存在）、必需文件；**TOTAL failures: 0**，共 51 个文件 |
+| `release-site-integrity.txt` | 最终本地 `release-site/` 核对：官方 feed（3 包/7 项/包内文件/封面）、在线图库（17 项图片大小与 SHA-256、缩略图存在）、必需文件；**TOTAL failures: 0**，共 51 个文件（部署时工作流另加 `downloads/` 下 3 个镜像文件） |
 | `final-candidate-package-sha256.txt` | 最终候选包：安装包、便携 ZIP、校验清单、exe/Core 的字节数、SHA-256、版本与签名状态 |
 | `longrun-summary.txt` / `longrun-samples.csv` | FF7B 构建的单屏 1080p 官方视频托盘隐藏 2 小时长跑：**232 个样本**、实际 7,222.8 秒（120.4 分钟）、30 秒设定间隔 |
 | `app-longrun-session.txt` | FF7B 长跑应用完整日志（含结束后的界面查看与正常退出）：**1,480 行、0 ERROR、0 WARN**，退出码 0，恢复原 Windows 壁纸 |
@@ -47,7 +48,7 @@
 
 仓库可复现性检查：从本地仓库全新克隆最终提交 `b4917513384a2da50f9ae86ebf1f1e8e24e46303` 到 `logs/stage5/clean-clone-check`，使用隔离 NuGet 缓存按文档还原/重建。应用 Release 构建 0 警告/0 错误；克隆内重建 Pages（17 图片/17 缩略图）后，Stage 4/3/2 与在线图库回归分别以 **87/64/68/19 项**全部通过。完整日志见 `clean-clone-check.txt`；克隆可执行文件哈希因提交/构建元数据与发布包不同，发布资产以单独验证的打包产物为准。测试媒体来自仓库 `tests/fixtures`，脚本不依赖维护者个人目录。
 
-公开发布验证（2027-01-01）：公开仓库 `https://github.com/zaqu-12/LiveWall` 的 `main` 为 `e846ace6449ebc9e1b49f2775ff779351889930e`，`v1.0.0` 标签指向该提交；GitHub Pages 工作流运行 `53119411350` 成功；公网 Pages 与 Release 三个资产逐项核对结果分别见 `public-pages-verification.txt`、`public-release-verification.txt`、`public-release-asset-download.txt`。
+公开发布验证（2027-01-01）：公开仓库 `https://github.com/zaqu-12/LiveWall` 的发布提交为 `e846ace6449ebc9e1b49f2775ff779351889930e`（`v1.0.0` 标签指向该提交）；GitHub Pages 工作流运行 `53119411350` 成功；公网 Pages 与 Release 三个资产逐项核对结果分别见 `public-pages-verification.txt`、`public-release-verification.txt`、`public-release-asset-download.txt`。随后针对 `github.com` 访问不稳定，在提交 `985236b811e9b12248730b64bc788f2075b12e0c` 为发布页增加了 GitHub Pages 直接下载镜像；Actions 运行 `53125512645` 全部步骤成功，公网镜像完整下载与 SHA-256 核对见 `public-pages-mirror-verification.txt`。
 
 ## 4. 长跑与内存（构建 FF7B）
 

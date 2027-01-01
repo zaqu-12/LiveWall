@@ -1,0 +1,50 @@
+LiveWall 1.0.0 GitHub Pages direct-download mirror verification
+Timestamp (UTC): 2027-01-01T10:28:02Z
+Pages base: https://zaqu-12.github.io/LiveWall/
+Deployment: Actions run 53125512645 (push to main, commit 985236b811e9b12248730b64bc788f2075b12e0c)
+PASS  Actions deployment run completed successfully (status=completed, conclusion=success)
+PASS  Workflow downloaded the v1.0.0 Release assets into the Pages artifact
+PASS  Workflow verified mirror file sizes and SHA-256 before deployment
+PASS  Workflow uploaded and deployed the Pages artifact with mirrors
+PASS  index.html returns HTTP 200 (7964 bytes)
+PASS  index.html contains the GitHub Pages direct-download section
+PASS  index.html contains all three mirror links
+PASS  index.html retains the GitHub Release/source links
+PASS  release.html returns HTTP 200 (7964 bytes)
+PASS  release.html contains the GitHub Pages direct-download section
+PASS  release.html contains all three mirror links
+PASS  release.html retains the GitHub Release/source links
+
+--- Downloading LiveWall-1.0.0-setup.exe (40579434 bytes) from https://zaqu-12.github.io/LiveWall/downloads/ ---
+PASS  LiveWall-1.0.0-setup.exe URL returns HTTP 206 with expected Content-Range (status=206, content-range=bytes 0-1023/40579434)
+  LiveWall-1.0.0-setup.exe: 8/39 chunks, 8388608/40579434 bytes
+  LiveWall-1.0.0-setup.exe: 16/39 chunks, 16777216/40579434 bytes
+  LiveWall-1.0.0-setup.exe: 24/39 chunks, 25165824/40579434 bytes
+  LiveWall-1.0.0-setup.exe: 32/39 chunks, 33554432/40579434 bytes
+  LiveWall-1.0.0-setup.exe: 39/39 chunks, 40579434/40579434 bytes
+PASS  Mirror file downloaded from GitHub Pages matches Release size/SHA-256: LiveWall-1.0.0-setup.exe (40579434 bytes, sha256=a92d1e27cad1feaf0bfabbeefe9e4562176bc8fee7fa902f4a032a12499a84fe, elapsed=44.8s)
+
+--- Downloading LiveWall-1.0.0-win64.zip (67272244 bytes) from https://zaqu-12.github.io/LiveWall/downloads/ ---
+PASS  LiveWall-1.0.0-win64.zip URL returns HTTP 206 with expected Content-Range (status=206, content-range=bytes 0-1023/67272244)
+  LiveWall-1.0.0-win64.zip: 8/65 chunks, 8388608/67272244 bytes
+  LiveWall-1.0.0-win64.zip: 16/65 chunks, 16777216/67272244 bytes
+  LiveWall-1.0.0-win64.zip: 24/65 chunks, 25165824/67272244 bytes
+  LiveWall-1.0.0-win64.zip: 32/65 chunks, 33554432/67272244 bytes
+  LiveWall-1.0.0-win64.zip: 40/65 chunks, 41943040/67272244 bytes
+  LiveWall-1.0.0-win64.zip: 48/65 chunks, 50331648/67272244 bytes
+  LiveWall-1.0.0-win64.zip: 56/65 chunks, 58720256/67272244 bytes
+  LiveWall-1.0.0-win64.zip: 64/65 chunks, 67108864/67272244 bytes
+  LiveWall-1.0.0-win64.zip: 65/65 chunks, 67272244/67272244 bytes
+PASS  Mirror file downloaded from GitHub Pages matches Release size/SHA-256: LiveWall-1.0.0-win64.zip (67272244 bytes, sha256=fdf63e505ec718ab0e1f794fc0257d506941fa813c54a5c34f1d70e4e5c20c06, elapsed=84.9s)
+
+--- Downloading SHA256SUMS.txt (261 bytes) from https://zaqu-12.github.io/LiveWall/downloads/ ---
+PASS  SHA256SUMS.txt URL returns HTTP 206 with expected Content-Range (status=206, content-range=bytes 0-260/261)
+  SHA256SUMS.txt: 1/1 chunks, 261/261 bytes
+PASS  Mirror file downloaded from GitHub Pages matches Release size/SHA-256: SHA256SUMS.txt (261 bytes, sha256=03b9cbddc1e5df2630de091b81dc5b1f483759e490bc1fbd4e614588c48d9cb6, elapsed=5.9s)
+  SHA256SUMS.txt content:
+a92d1e27cad1feaf0bfabbeefe9e4562176bc8fee7fa902f4a032a12499a84fe  LiveWall-1.0.0-setup.exe
+fdf63e505ec718ab0e1f794fc0257d506941fa813c54a5c34f1d70e4e5c20c06  LiveWall-1.0.0-win64.zip
+cd3b180b084a7a38a19aec48177b162aeee66b01cbb3b1e60105a7019d2a1fb3  LiveWall.exe
+
+TOTAL failures: 0
+GitHub Pages direct-download mirror verified: YES

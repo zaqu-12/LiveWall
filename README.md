@@ -14,6 +14,8 @@
 
 > 首版未购买代码签名证书，安装包、卸载程序和 `LiveWall.exe` 未签名，Windows 可能提示“未知发布者”。请从官方发布页下载并在运行前核对 SHA-256。
 
+> 如果 `github.com` 访问缓慢或无法连接，可打开 [GitHub Pages 备用下载](https://zaqu-12.github.io/LiveWall/release.html#pages-downloads)：发布页由 Pages 直接托管安装版、便携 ZIP 与 `SHA256SUMS.txt`，无需先打开 GitHub Releases 页面。
+
 ## 主要功能
 
 - **本地素材库**：导入 JPG、PNG、GIF、MP4、WebM 并复制到软件自己的素材库；SHA-256 去重、缩略图、分辨率/时长/帧率；搜索、类型/官方筛选、排序与详情。

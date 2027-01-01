@@ -21,7 +21,7 @@
 7. 构建并部署 GitHub Pages 静态站点：发布页、官方 feed（3 个官方包/7 项）、在线图库 `gallery.json` 与 **17 张开放许可静态壁纸**（`nature/` 10 张、`cosmos/` 7 张）及缩略图、许可文件与发布说明。
 8. 增加官方源配置：默认读取 `https://zaqu-12.github.io/LiveWall/feed.json`，网络不可用时自动回退内置离线目录；设置页提供“仅使用内置离线目录”与自定义静态源。
 9. 根据用户追加要求，新增应用内**相册式“在线图库”**：从官方 Pages 逐张按需下载、SHA-256 校验、导入壁纸库并可直接设为当前显示器桌面；**17 张图库图片不进入安装包**，安装包保持约 40.6 MB。
-10. 完成公开发布：用户授权后，将 GPL-3.0 源码、许可证、测试、文档与图库素材推送到公开仓库；GitHub Pages 部署成功；`v1.0.0` Release 正式发布并上传安装包、便携 ZIP 与 `SHA256SUMS.txt`；用最终安装版从正式 Pages 实测在线图库下载并设为桌面成功。
+10. 完成公开发布：用户授权后，将 GPL-3.0 源码、许可证、测试、文档与图库素材推送到公开仓库；GitHub Pages 部署成功；`v1.0.0` Release 正式发布并上传安装包、便携 ZIP 与 `SHA256SUMS.txt`；用最终安装版从正式 Pages 实测在线图库下载并设为桌面成功。针对部分网络访问 `github.com` 困难，又为发布页增加了由 GitHub Pages 直接提供安装包/便携 ZIP/校验清单的备用直链。
 11. 开发者完成最终发布验证；当前仅剩用户最终验收（S5-12）。
 
 ## 2. 用户决定与验证环境
@@ -153,18 +153,19 @@
 
 - **内置官方目录**仍为 3 个包/7 项：山海晨昏（CC0，3 图片）、流光夜色（CC0，2 GIF）、开源动画：大雄兔（CC BY 3.0，MP4+WebM），版本 1.0.0；包 ZIP 哈希仍为 `a07aedb0…`、`fc004e93…`、`d61d3221…`。重新生成 feed 只更新了 `generatedAt`、更新说明文字与 feed 哈希（`B72117EA…`）。
 - **在线图库**：`release-assets/OpenGallery/` 中 `catalog.json` + `nature/` 10 张 + `cosmos/` 7 张 + `CREDITS.md`；`scripts/build-gallery.py` 生成 `gallery-site/gallery.json` 与 640×360 缩略图；`scripts/build-pages.ps1` 把 `gallery.json`、缩略图从 `gallery-site` 和 17 张完整图片从 `release-assets/OpenGallery` 复制进 `release-site/`。GitHub Actions 在部署前复制完整图片（`release-site/gallery/images/` 不进入 Git，避免重复存储）。
-- `release-site/` 现共 51 个文件：base 17 个（发布页/首页、feed、gallery.json、许可、发布说明、3 个官方包/封面、licenses）+ 17 张图库缩略图 + 17 张图库完整图片。安装包中不包含这些图库文件。
-- 本地哈希校验：官方 feed 的 3 个 ZIP/7 项/3 个封面与本地哈希一致；在线图库 `gallery.json` 的 17 项图片大小/SHA-256、17 张缩略图存在性由 GalleryHarness 验证；发布前需按第 9 节实测公网 URL。
+- 本地构建的 `release-site/` 共 51 个文件：base 17 个（发布页/首页、feed、gallery.json、许可、发布说明、3 个官方包/封面、licenses）+ 17 张图库缩略图 + 17 张图库完整图片。Pages 部署时工作流再加入 `downloads/` 下的 3 个备用下载文件（安装包、便携 ZIP、`SHA256SUMS.txt`），因此公网站点共 54 个文件；这些文件不进入 Git，安装包中也不包含图库图片。
+- **GitHub Pages 备用下载**：`scripts/pages-download-mirror.html` 提供“本站直接下载”HTML 区块，`scripts/build-pages.ps1` 把它插入 `index.html` 与 `release.html` 的第一张下载卡片之后；镜像二进制不提交到 Git。`tests` 与安装包内容均不变。
+- 本地哈希校验：官方 feed 的 3 个 ZIP/7 项/3 个封面与本地哈希一致；在线图库 `gallery.json` 的 17 项图片大小/SHA-256、17 张缩略图存在性由 GalleryHarness 验证；公网 URL 与备用直链已按第 9 节实测。
 - GitHub Desktop 4.0.1 由用户安装并登录；GitHub CLI 2.108.0 由用户授权安装到工作区工具目录（官方 SHA-256 `fbf16c54…` 与 GitHub, Inc. Authenticode 校验），用户通过浏览器设备码以 `zaqu-12` 登录，仓库权限为 admin/push。当前网络到 `github.com` 间歇性，发布操作需重试/必要时临时本地隧道；凭据不进入仓库/产物。
-- `.github/workflows/pages.yml`：main 分支 `release-site/**` 或工作流变化触发（也支持手动触发）；先在 runner 上从 `release-assets/OpenGallery` 复制 17 张图到 `release-site/gallery/images`，再上传 `release-site` 到 Pages（需要 Pages Source=GitHub Actions、`pages: write`/`id-token: write`）。
+- `.github/workflows/pages.yml`：main 分支 `release-site/**` 或工作流变化触发（也支持手动触发）；先在 runner 上从 `release-assets/OpenGallery` 复制 17 张图到 `release-site/gallery/images`，再从公开的 `v1.0.0` Release 下载安装包、便携 ZIP 与 `SHA256SUMS.txt` 到 `release-site/downloads/` 并逐文件核对大小/SHA-256，最后上传 `release-site` 到 Pages（需要 Pages Source=GitHub Actions 与 `contents: read`、`pages: write`、`id-token: write` 权限）。
 
 ## 9. 公开发布与公网验收
 
-**状态：已完成（2027-01-01，本地时间约 17:28–17:42 推送/部署/发布；证据生成到 18:08）。** 用户授权后完成了公开源码推送、GitHub Pages 部署与 v1.0.0 Release 发布；实测结果如下：
+**状态：已完成（2027-01-01，本地时间约 17:28–17:42 推送/部署/发布；备用下载追加至 18:27；证据生成到 18:29）。** 用户授权后完成了公开源码推送、GitHub Pages 部署与 v1.0.0 Release 发布，并按用户要求追加 GitHub Pages 备用下载；实测结果如下：
 
 1. **公开仓库**：[https://github.com/zaqu-12/LiveWall](https://github.com/zaqu-12/LiveWall)，匿名 GitHub API 确认 `private=false`、默认分支 `main`、许可证识别为 **GPL-3.0**。最终发布提交为 `e846ace6449ebc9e1b49f2775ff779351889930e`；标签 **`v1.0.0`** 指向同一提交。公开内容/树核对包含 README、LICENSE、SECURITY、`docs/`、`src/`、`tests/`、`release-assets/OpenGallery/`（17 张源图与 CREDITS）与 `gallery-site/`；GPL-3.0 LICENSE（35,149 字节）与逐项署名可见。
 2. **GitHub Pages**：已启用，`build_type=workflow`；Actions 运行 `53119411350`（Deploy LiveWall release site）所有步骤 **success**，包括 “Include full-resolution online gallery images” 复制 17 张完整图片。公网基址：[https://zaqu-12.github.io/LiveWall/](https://zaqu-12.github.io/LiveWall/)。
-   - 首页与 `release.html` 返回 HTTP 200（6,924 字节），包含在线图库说明及动态 Release/源码链接脚本（脚本按 GitHub Pages 的 host/path 生成 `https://github.com/zaqu-12/LiveWall` 与 `/releases/latest`）。
+   - 首页与 `release.html` 返回 HTTP 200（初始部署 6,924 字节；追加备用下载区块后为 7,964 字节，见本条下方第 7 项），包含在线图库说明及动态 Release/源码链接脚本（脚本按 GitHub Pages 的 host/path 生成 `https://github.com/zaqu-12/LiveWall` 与 `/releases/latest`）。
    - `feed.json` 返回 200（5,023 字节）：schemaVersion 1、app.latestVersion 1.0.0、**3 个官方包/7 项**；3 个官方包（235,873 / 1,207,311 / 6,288,961 字节）与 3 个封面的下载 SHA-256 全部与清单一致。
    - `gallery.json` 返回 200（9,495 字节）：**17 项**、ID 唯一、每项均有 license/source/author；**17 张缩略图与 17 张完整图片全部 HTTP 200**，每张图片的字节数与 SHA-256 均与清单一致（如 `nature-wilderness` 1,990,661 字节，`07C71783…`）。
    - `LICENSE`（GPL-3.0）与 `THIRD-PARTY-NOTICES.md`（含在线图库许可与署名）可访问。公网核验脚本结果：**TOTAL failures: 0**；证据：`docs/evidence/stage-5/public-pages-verification.txt`。
@@ -180,6 +181,7 @@
    - 离线/仅内置离线模式下的在线图库不可用逻辑已实现（由设置项与远程源可用性控制）；本次公网验收未重新执行断网切换，早先 FF7B 候选的回退/恢复测试见 `ui-feed-source-session.txt`，最终 CD3B 未重复该项真机测试。
 5. **安全与合规**：提交前对 50 个文本候选文件做密钥模式扫描，**0 命中**；公开仓库/Release/Pages 未包含令牌、密码或真实用户素材；证据仅记录隔离测试数据。GPL-3.0、第三方声明与在线图库逐项署名（CC0、公有领域、NASA/JSC、NASA/ESA/CSA/STScI）均已公开。
 6. **网络说明**：本次环境到 `github.com` 的 DNS 解析一度指向不可达地址，且 Release 大文件整文件下载中途停滞；推送使用 `git -c http.curloptResolve=...` 指向可达 GitHub 边缘地址，资产完整性用 Range 分块下载验证，未修改系统 DNS/hosts 或系统代理，也未将令牌写入仓库/证据。
+7. **GitHub Pages 备用下载（2027-01-01 18:25–18:29 追加）**：为无法顺畅访问 `github.com` 的用户，首页与 `release.html` 新增“本站直接下载”区块（`#pages-downloads`），由 `https://zaqu-12.github.io/LiveWall/downloads/` 直接托管安装包、便携 ZIP 与 `SHA256SUMS.txt`，无需先访问 GitHub Releases 页面。提交 `985236b811e9b12248730b64bc788f2075b12e0c` 触发 Actions 运行 `53125512645`，全部步骤 **success**（包括“Include direct-download mirrors from v1.0.0 Release”与“Verify direct-download mirrors”）。公网页面 200（7,964 字节）含三条固定直链；镜像 URL 支持 Range，完整下载后两个大文件及校验清单的大小/SHA-256 与 Release 资产完全一致（安装包 40,579,434 字节 `a92d1e27…`、便携 ZIP 67,272,244 字节 `fdf63e50…`）。镜像文件在部署时从 `v1.0.0` Release 拉取，不进入 Git，安装包、Release 资产及其哈希均未改变。证据：`public-pages-mirror-verification.txt`。
 
 ## 10. 最终发布文件与校验值
 
@@ -206,8 +208,8 @@
 | S5-06 | 卸载与自启动清理 | **通过**：程序/快捷方式/卸载项/模拟自启动项清理、数据保留 |
 | S5-07 | 长跑与可靠性 | **长跑构建 FF7B 通过**（2 小时 232 样本、无崩溃、0 ERROR/0 WARN、无持续增长）；最终 CD3B 未重复 2h 长跑，通过回归/UI/安装验证（范围见第 7 节） |
 | S5-08 | 回归与性能 | **通过**：Stage4/3/2 **87/64/68** + 在线图库 **19**；最终 Release 构建 0 警告/0 错误；2h 长跑 CPU 0.642%、专用字节平均 525.3 MB |
-| S5-09 | 公网官方源 | **通过**：Pages 部署成功；feed 3 包/7 项、gallery.json 17 项、17 张图片与缩略图、官方包/封面哈希全部公网核对通过 |
-| S5-10 | 公开下载/更新页 | **通过**：Release v1.0.0 已发布，三资产公开下载并逐文件 SHA-256 校验通过；发布页动态链接脚本与发布说明可访问 |
+| S5-09 | 公网官方源 | **通过**：Pages 部署成功；feed 3 包/7 项、gallery.json 17 项、17 张图片与缩略图、官方包/封面哈希全部公网核对通过；另提供安装包/便携 ZIP/校验清单的 Pages 备用直链 |
+| S5-10 | 公开下载/更新页 | **通过**：Release v1.0.0 已发布，三资产公开下载并逐文件 SHA-256 校验通过；发布页动态链接脚本与发布说明可访问，并含 GitHub Pages 直接下载镜像 |
 | S5-11 | 开源发布 | **通过**：公开仓库可见 GPL-3.0 LICENSE、完整源码、许可证、测试与在线图库素材 |
 | S5-12 | 用户最终验收 | **待用户确认**：开发者发布与验证已完成，等待用户确认“第 5 阶段通过”/最终发布验收 |
 | S5-13 | 在线图库与精简安装包（追加） | **通过**：17 张静态壁纸、相册式 UI、按需下载/校验/导入/设为桌面与 19 项回归通过；安装包不含图库图片；最终安装版已从正式 Pages 实测下载/校验/入库/设为桌面 |
@@ -228,7 +230,7 @@
 开发者已完成公开部署与最终发布验证（第 9 节）：
 
 1. 公开仓库 [https://github.com/zaqu-12/LiveWall](https://github.com/zaqu-12/LiveWall) 可访问，`main` 最终提交 `e846ace6449ebc9e1b49f2775ff779351889930e`，标签 `v1.0.0` 指向同一提交；GPL-3.0 LICENSE、完整源码、许可证、测试、文档与在线图库素材/署名公开。
-2. [GitHub Pages](https://zaqu-12.github.io/LiveWall/) 已部署；feed（3 官方包/7 项）、`gallery.json`（17 项）、17 张图片与 17 张缩略图返回 200 且哈希匹配；发布页与在线图库说明可访问。
+2. [GitHub Pages](https://zaqu-12.github.io/LiveWall/) 已部署；feed（3 官方包/7 项）、`gallery.json`（17 项）、17 张图片与 17 张缩略图返回 200 且哈希匹配；发布页与在线图库说明可访问，并提供 [GitHub Pages 备用下载](https://zaqu-12.github.io/LiveWall/release.html#pages-downloads)（安装包、便携 ZIP、校验清单，公网下载 SHA-256 与 Release 一致）。
 3. GitHub Release [v1.0.0](https://github.com/zaqu-12/LiveWall/releases/tag/v1.0.0) 已发布安装包、便携 ZIP 与 `SHA256SUMS.txt`；公网下载后的 SHA-256 与本地/清单一致。
 4. 最终安装版 `CD3B` 使用默认正式 Pages 源，在隔离测试数据上确认“官方精选”读取在线 feed（LiveWall 官方在线源、3 个包、版本 1.0.0），并在“在线图库”从正式公网加载 17 张卡片、下载 1,990,661 字节图片、SHA-256 校验、入库并设为桌面成功；日志 0 ERROR/0 WARN。
 5. 开发者已清理测试副本与测试数据，真实默认安装版保持最终 `CD3B`、真实用户壁纸库 21 项不变。
