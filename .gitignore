@@ -10,6 +10,7 @@ artifacts/
 **/bin/
 **/obj/
 release-site/gallery/images/
+release-site/downloads/
 *.user
 *.suo
 .vs/

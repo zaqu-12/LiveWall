@@ -32,6 +32,35 @@ jobs:
           mkdir -p release-site/gallery/images
           cp -R release-assets/OpenGallery/nature release-site/gallery/images/
           cp -R release-assets/OpenGallery/cosmos release-site/gallery/images/
+      - name: Include direct-download mirrors from v1.0.0 Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p release-site/downloads
+          gh release download v1.0.0 --repo "$GITHUB_REPOSITORY" --pattern "LiveWall-1.0.0-setup.exe" --pattern "LiveWall-1.0.0-win64.zip" --pattern "SHA256SUMS.txt" --dir release-site/downloads --clobber
+      - name: Verify direct-download mirrors
+        run: |
+          python3 - <<'PY'
+          import hashlib
+          from pathlib import Path
+          base = Path('release-site/downloads')
+          expected = {}
+          for line in (base / 'SHA256SUMS.txt').read_text(encoding='utf-8-sig').splitlines():
+              parts = line.split(None, 1)
+              if len(parts) == 2:
+                  expected[parts[1].strip()] = parts[0].strip().lower()
+          sizes = {
+              'LiveWall-1.0.0-setup.exe': 40579434,
+              'LiveWall-1.0.0-win64.zip': 67272244,
+          }
+          for name, size in sizes.items():
+              data = (base / name).read_bytes()
+              digest = hashlib.sha256(data).hexdigest()
+              if len(data) != size or digest != expected.get(name):
+                  raise SystemExit(f'FAIL {name}: size={len(data)} sha256={digest} expected={expected.get(name)}')
+              print(f'OK {name}: {len(data)} bytes sha256={digest}')
+          print('Direct-download mirrors verified.')
+          PY
       - name: Configure Pages
         uses: actions/configure-pages@v5
       - name: Upload static site

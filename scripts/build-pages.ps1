@@ -40,6 +40,27 @@ Copy-Item -LiteralPath (Join-Path $repoRoot 'THIRD-PARTY-NOTICES.md') -Destinati
 Copy-Item -LiteralPath (Join-Path $repoRoot 'docs\17-release-notes-1.0.0.md') -Destination (Join-Path $outputRoot 'RELEASE-NOTES.md') -Force
 [System.IO.File]::WriteAllText((Join-Path $outputRoot '.nojekyll'), '', (New-Object System.Text.UTF8Encoding($false)))
 
+# Insert the GitHub Pages direct-download section into both page copies. The
+# section itself is a UTF-8 fragment so this script stays ASCII-only for
+# Windows PowerShell 5.1. The binary downloads are populated from the
+# published v1.0.0 Release by .github/workflows/pages.yml; they are not kept
+# in Git and are not part of the installer.
+$mirrorFragmentPath = Join-Path $PSScriptRoot 'pages-download-mirror.html'
+if (-not (Test-Path -LiteralPath $mirrorFragmentPath)) { throw 'Missing scripts/pages-download-mirror.html.' }
+$mirrorFragment = [System.IO.File]::ReadAllText($mirrorFragmentPath, [System.Text.Encoding]::UTF8)
+foreach ($pageName in @('index.html', 'release.html')) {
+    $pagePath = Join-Path $outputRoot $pageName
+    $html = [System.IO.File]::ReadAllText($pagePath, [System.Text.Encoding]::UTF8)
+    if ($html.Contains('id="pages-downloads"')) { throw "Pages mirror section already present in $pageName." }
+    $cardStart = $html.IndexOf('<section class="card">', [StringComparison]::Ordinal)
+    if ($cardStart -lt 0) { throw "Download card not found in $pageName." }
+    $cardEnd = $html.IndexOf('</section>', $cardStart, [StringComparison]::Ordinal)
+    if ($cardEnd -lt 0) { throw "Download card end not found in $pageName." }
+    $insertAt = $cardEnd + '</section>'.Length
+    $html = $html.Insert($insertAt, "`n" + $mirrorFragment)
+    [System.IO.File]::WriteAllText($pagePath, $html, (New-Object System.Text.UTF8Encoding($false)))
+}
+
 # Online album: manifest and thumbnails are pre-generated into gallery-site; the
 # full-resolution images are copied from release-assets/OpenGallery so they enter
 # the Pages artifact without being committed twice or added to the installer.
@@ -57,6 +78,13 @@ if (@($files | Where-Object { $_.Name -eq 'index.html' }).Count -ne 1) { throw '
 if (@($files | Where-Object { $_.Name -eq 'gallery.json' }).Count -ne 1) { throw 'Pages gallery.json missing.' }
 if (@($files | Where-Object { $_.FullName -match '\\gallery\\thumbs\\' }).Count -ne 17) { throw 'Expected 17 gallery thumbnails in Pages output.' }
 if (@($files | Where-Object { $_.FullName -match '\\gallery\\images\\' }).Count -ne 17) { throw 'Expected 17 gallery images in Pages output.' }
+foreach ($pageName in @('index.html', 'release.html')) {
+    $pageHtml = [System.IO.File]::ReadAllText((Join-Path $outputFull $pageName), [System.Text.Encoding]::UTF8)
+    if (-not $pageHtml.Contains('id="pages-downloads"')) { throw "Pages direct-download section missing in $pageName." }
+    foreach ($asset in @('downloads/LiveWall-1.0.0-setup.exe', 'downloads/LiveWall-1.0.0-win64.zip', 'downloads/SHA256SUMS.txt')) {
+        if (-not $pageHtml.Contains($asset)) { throw "Pages direct-download link missing in $pageName`: $asset" }
+    }
+}
 Write-Output ("Pages site built: $outputFull")
 Write-Output ("Files: $($files.Count)")
 Get-ChildItem -LiteralPath $outputFull -Force | Select-Object Name,Length,Mode | Format-Table -AutoSize
