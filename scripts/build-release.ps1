@@ -93,14 +93,13 @@ Write-Output ("Portable ZIP: $zipPath")
 $setupPath = $null
 if (-not $SkipInstaller) {
     if ([string]::IsNullOrWhiteSpace($Iscc)) {
-        $isccCommand = Get-Command ISCC.exe -ErrorAction SilentlyContinue
-        if ($isccCommand) { $Iscc = $isccCommand.Source }
-        else {
-            foreach ($candidate in @(
-                'C:\Users\Bin\AppData\Local\Programs\InnoSetup6\ISCC.exe',
-                "$env:LOCALAPPDATA\Programs\InnoSetup6\ISCC.exe",
-                'C:\Program Files (x86)\Inno Setup 6\ISCC.exe',
-                'C:\Program Files\Inno Setup 6\ISCC.exe')) {
+            $isccCommand = Get-Command ISCC.exe -ErrorAction SilentlyContinue
+            if ($isccCommand) { $Iscc = $isccCommand.Source }
+            else {
+                foreach ($candidate in @(
+                    "$env:LOCALAPPDATA\Programs\InnoSetup6\ISCC.exe",
+                    'C:\Program Files (x86)\Inno Setup 6\ISCC.exe',
+                    'C:\Program Files\Inno Setup 6\ISCC.exe')) {
                 if (Test-Path -LiteralPath $candidate) { $Iscc = $candidate; break }
             }
         }

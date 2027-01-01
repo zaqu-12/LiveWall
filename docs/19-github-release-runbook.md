@@ -51,7 +51,7 @@ git push -u origin main
 推送后检查：
 
 - GitHub 网页可见 GPL-3.0 `LICENSE`、README、CONTRIBUTING、SECURITY、`licenses/`、`THIRD-PARTY-NOTICES.md`。
-- 不包含 `.tools/`、`logs/`、`artifacts/`、`test-assets/`、`bin/`、`obj/`、本机路径或密钥。
+- 不包含 `.tools/`、`logs/`、`artifacts/`、`test-assets/`、`bin/`、`obj/`、凭据、令牌或个人文件；历史阶段文档中的 `E:\AI` 与测试用户目录是已验收的开发测试环境记录，不代表程序安装位置或运行要求。
 - 新公开仓库默认分支为 `main`，源码可见。
 
 ## 5. 启用 GitHub Pages
@@ -89,7 +89,7 @@ git push -u origin main
 - [ ] 默认官方源读取 Pages 的 `feed.json`：应显示“LiveWall 官方在线源”、3 个官方包，程序 1.0.0 与目录中的最新版本/说明一致；
 - [ ] 断开网络/停用外网后官方页可回退内置目录；官方包可离线重装。
 - [ ] 安装/升级/卸载与用户数据保留、自启动清理复核。
-- [ ] 没有密码、令牌、个人日志或未授权素材进入公开仓库/Release。
+- [ ] 没有密码、令牌、真实用户素材或未授权素材进入公开仓库/Release；测试证据仅记录项目自有测试素材。
 
 ## 8. 回滚
 
