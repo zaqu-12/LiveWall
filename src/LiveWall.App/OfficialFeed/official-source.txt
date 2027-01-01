@@ -1,3 +1,5 @@
-# LiveWall 1.0.0 public static feed URL.
-# The release build fills this file with the GitHub Pages HTTPS feed address.
-# While empty, the application uses the bundled offline OfficialFeed directory.
+# LiveWall 1.0.0 official static feed.
+# GitHub Pages serves this file from the public LiveWall repository.
+# If the online feed is unreachable, the application falls back to the bundled
+# OfficialFeed directory. Users can also opt out of online checks in Settings.
+https://zaqu-12.github.io/LiveWall/feed.json
