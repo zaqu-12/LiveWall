@@ -78,11 +78,9 @@ namespace LiveWall.App.Views
         internal void OnPlaybackStateChanged()
         {
             if (!_ready) return;
-            WallpaperItem current = Main.Playback.IsPlaying ? Main.Playback.CurrentItem : null;
             foreach (PlaylistRowItem row in _rows)
             {
-                row.IsPlaying = current != null
-                    && string.Equals(row.Item.Id, current.Id, StringComparison.OrdinalIgnoreCase);
+                row.IsPlaying = IsWallpaperPlaying(row.Item.Id);
             }
         }
 
@@ -115,19 +113,28 @@ namespace LiveWall.App.Views
         {
             _rows.Clear();
             var items = Main.Library.GetPlaylistItems(playlist.Id);
-            WallpaperItem current = Main.Playback.IsPlaying ? Main.Playback.CurrentItem : null;
             int index = 1;
             foreach (WallpaperItem item in items)
             {
                 var row = new PlaylistRowItem(index++, item)
                 {
-                    IsPlaying = current != null && string.Equals(item.Id, current.Id, StringComparison.OrdinalIgnoreCase)
+                    IsPlaying = IsWallpaperPlaying(item.Id)
                 };
                 _rows.Add(row);
             }
             bool hasItems = _rows.Count > 0;
             PlaylistItemsScroll.Visibility = hasItems ? Visibility.Visible : Visibility.Collapsed;
             PlaylistEmptyItems.Visibility = hasItems ? Visibility.Collapsed : Visibility.Visible;
+        }
+
+        private bool IsWallpaperPlaying(string wallpaperId)
+        {
+            foreach (string displayId in Main.Playback.ActiveDisplayIds)
+            {
+                WallpaperItem current = Main.Playback.GetCurrentItem(displayId);
+                if (current != null && string.Equals(current.Id, wallpaperId, StringComparison.OrdinalIgnoreCase)) return true;
+            }
+            return false;
         }
 
         private Func<string, string> NameValidator(string excludingPlaylistId)

@@ -1,0 +1,24 @@
+LiveWall Stage 3 - GIF playback supplementary CPU sampling
+
+Date (local): 2027-01-01
+Machine: Intel Core i3-12100 / Intel UHD Graphics 730, 8 logical processors
+Display: single 1920x1080
+App copy: C:\Users\Bin\AppData\Local\LiveWall\Stage3Test\LiveWall.exe
+Media: 流光.gif (24-frame loop, about 60 ms frame delay), all visible display area 1920x1080
+Scale mode: Fill
+Sampling method: process TotalProcessorTime delta over 6 seconds while playback animation was running. CPU "total-normalized" is divided by 8 logical processors; "one-core" is equivalent to one logical CPU. This is a short interactive check, not a 3-minute steady-state measurement.
+
+Renderer change:
+- Animated GIF frames now scale with InterpolationMode.NearestNeighbor and CompositingQuality.HighSpeed.
+- Still images keep HighQualityBicubic.
+- Before this change, GDI+ high-quality/bilinear scaling on the UI thread made the UI slow at 2x and consumed close to one full logical core at 1x.
+
+Measurements after the nearest-neighbor change:
+- 1x, main window visible: total-normalized CPU 2.012%, one-core 16.1%, working set 202.9 MB
+- 2x, Displays page visible: total-normalized CPU 4.091%, one-core 32.7%, working set 209.4 MB
+
+Build note:
+These samples were taken on the renderer build at 10:53 local time. The final candidate build later added the bottom-bar Pause/Continue button in MainWindow only; DesktopMediaCanvas GIF rendering was not changed afterward. The final Release build is 0 warnings / 0 errors.
+
+Interpretation:
+At 1x/2x the UI remained responsive in accessibility and screenshot checks. 3x was not sampled and will use more CPU because GIFs are still decoded and drawn frame-by-frame on the UI thread. No audio is played.

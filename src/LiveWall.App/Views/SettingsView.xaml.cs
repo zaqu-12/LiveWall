@@ -1,6 +1,7 @@
 using System;
 using System.Windows;
 using System.Windows.Controls;
+using LiveWall.Core.Models;
 using LiveWall.Core.Settings;
 
 namespace LiveWall.App.Views
@@ -16,6 +17,10 @@ namespace LiveWall.App.Views
             ThemeSystem.Checked += Theme_Checked;
             ThemeDark.Checked += Theme_Checked;
             ThemeLight.Checked += Theme_Checked;
+            PauseAffectedRadio.Checked += PauseMode_Checked;
+            PauseAllRadio.Checked += PauseMode_Checked;
+            AutoStartCheck.Checked += AutoStartCheck_Changed;
+            AutoStartCheck.Unchecked += AutoStartCheck_Changed;
             Loaded += SettingsView_Loaded;
         }
 
@@ -30,6 +35,8 @@ namespace LiveWall.App.Views
             DataPathText.Text = Main.Paths.DataRoot;
             DataPathText.ToolTip = Main.Paths.DataRoot;
             RefreshThemeSelection();
+            RefreshPauseSelection();
+            RefreshStartupSelection();
         }
 
         internal void RefreshThemeSelection()
@@ -51,6 +58,47 @@ namespace LiveWall.App.Views
             else if (ReferenceEquals(sender, ThemeLight)) mode = ThemeMode.Light;
             else mode = ThemeMode.Dark;
             if (Main.Settings.Theme != mode) Main.ChangeTheme(mode);
+        }
+
+        internal void RefreshPauseSelection()
+        {
+            if (!_ready) return;
+            _syncing = true;
+            FullscreenPauseMode mode = Main.Settings.PauseMode;
+            PauseAffectedRadio.IsChecked = mode == FullscreenPauseMode.AffectedDisplay;
+            PauseAllRadio.IsChecked = mode == FullscreenPauseMode.AllDisplays;
+            _syncing = false;
+        }
+
+        internal void RefreshStartupSelection()
+        {
+            if (!_ready) return;
+            _syncing = true;
+            AutoStartCheck.IsChecked = Main.IsAutoStartEnabled;
+            _syncing = false;
+        }
+
+        private void PauseMode_Checked(object sender, RoutedEventArgs e)
+        {
+            if (!_ready || _syncing) return;
+            FullscreenPauseMode mode = ReferenceEquals(sender, PauseAllRadio)
+                ? FullscreenPauseMode.AllDisplays
+                : FullscreenPauseMode.AffectedDisplay;
+            if (Main.Settings.PauseMode == mode) return;
+            Main.Settings.SetPauseMode(mode);
+            Main.Playback.RefreshFullscreenPausesNow();
+        }
+
+        private void AutoStartCheck_Changed(object sender, RoutedEventArgs e)
+        {
+            if (!_ready || _syncing) return;
+            bool target = AutoStartCheck.IsChecked == true;
+            if (!Main.SetAutoStart(target))
+            {
+                _syncing = true;
+                AutoStartCheck.IsChecked = Main.IsAutoStartEnabled;
+                _syncing = false;
+            }
         }
 
         private void OpenLibraryButton_Click(object sender, RoutedEventArgs e)

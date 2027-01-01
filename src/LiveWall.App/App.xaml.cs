@@ -80,12 +80,14 @@ namespace LiveWall.App
                 Library.Initialize();
                 AppLog.Info("Library initialized. Wallpapers: " + Library.Wallpapers.Count + "; playlists: " + Library.GetPlaylists().Count);
 
-                Playback = new WallpaperPlaybackService(Dispatcher);
-                _mainWindow = new MainWindow(Paths, Library, Settings, Playback, Themes);
+                Playback = new WallpaperPlaybackService(Dispatcher, Library, Settings);
+                _mainWindow = new MainWindow(Paths, Library, Settings, Playback, Themes, options.AutoStart);
                 MainWindow = _mainWindow;
-                _mainWindow.Show();
+                if (!options.AutoStart) _mainWindow.Show();
                 _startupCompleted = true;
-                AppLog.Info("Main window Show() called.");
+                AppLog.Info(options.AutoStart
+                    ? "Auto-start launch: main window remains hidden in the notification area."
+                    : "Main window Show() called.");
             }
             catch (Exception ex)
             {

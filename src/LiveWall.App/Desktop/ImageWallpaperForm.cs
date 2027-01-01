@@ -9,7 +9,7 @@ namespace LiveWall.App.Desktop
     {
         public DesktopMediaCanvas Canvas { get; private set; }
 
-        public ImageWallpaperForm(string filePath, MediaKind kind)
+        public ImageWallpaperForm(string filePath, MediaKind kind, WallpaperScaleMode scaleMode, double speed)
         {
             Text = "LiveWall wallpaper host";
             FormBorderStyle = FormBorderStyle.None;
@@ -19,8 +19,23 @@ namespace LiveWall.App.Desktop
             Size = new Size(320, 180);
             BackColor = Color.Black;
             AutoScaleMode = AutoScaleMode.None;
-            Canvas = new DesktopMediaCanvas(filePath, kind == MediaKind.Gif) { Dock = DockStyle.Fill };
+            Canvas = new DesktopMediaCanvas(filePath, kind == MediaKind.Gif, scaleMode, speed) { Dock = DockStyle.Fill };
             Controls.Add(Canvas);
+        }
+
+        public void SetScaleMode(WallpaperScaleMode scaleMode)
+        {
+            if (Canvas != null) Canvas.SetScaleMode(scaleMode);
+        }
+
+        public void SetSpeed(double speed)
+        {
+            if (Canvas != null) Canvas.SetSpeed(speed);
+        }
+
+        public void SetPaused(bool paused)
+        {
+            if (Canvas != null) Canvas.SetPaused(paused);
         }
 
         protected override bool ShowWithoutActivation

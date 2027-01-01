@@ -1,0 +1,66 @@
+===== LiveWall Stage 3 rule harness =====
+PASS  daily parser accepts comma and Chinese comma
+PASS  daily parser sorts and deduplicates times
+PASS  daily parser accepts one-digit hour and semicolon
+PASS  empty daily time is valid (disabled)
+PASS  daily parser rejects 25:00
+PASS  daily parser rejects 08:60
+PASS  daily parser rejects non HH:mm text
+PASS  daily parser formats sorted HH:mm
+PASS  interval schedule starts from reset time
+PASS  interval not due early
+PASS  interval due at N minutes
+PASS  interval advances after trigger
+PASS  duplicate daily times are removed
+PASS  daily due is today when still ahead
+PASS  daily not due early
+PASS  daily trigger fires once
+PASS  daily trigger advances to tomorrow
+PASS  daily does not fire twice in the same minute
+PASS  daily takes precedence when interval is also due
+PASS  daily trigger resets interval timer
+PASS  old interval due time no longer triggers after daily reset
+PASS  interval resumes after reset period
+PASS  daily wins when interval and daily are exactly simultaneous
+PASS  simultaneous daily resets interval to now plus interval
+PASS  paused schedule does not fire
+PASS  paused schedule keeps overdue time pending
+PASS  overdue daily fires once after resume
+PASS  overdue daily advances after firing
+PASS  daily time already passed schedules tomorrow
+PASS  disabled schedule never fires
+PASS  sequential next A -> B
+PASS  sequential next B -> C
+PASS  sequential wraps C -> A
+PASS  sequential starts at first when current is absent
+PASS  single-item playlist returns same item
+PASS  empty playlist returns null
+PASS  random next never chooses current item when alternatives exist
+PASS  random next returns an item
+PASS  no windows leads to no fullscreen pauses
+PASS  desktop shell window is ignored
+PASS  taskbar shell window is ignored
+PASS  own process window is ignored
+PASS  cloaked UWP window is ignored
+PASS  borderless fullscreen pauses only its display by default
+PASS  unaffected second display keeps playing by default
+PASS  pause-all mode pauses every connected display
+PASS  browser fullscreen on display 2 pauses display 2 only
+PASS  maximized window leaving taskbar space is not fullscreen
+PASS  window spanning both displays pauses both affected displays
+PASS  default fullscreen pause mode affects only the active display
+PASS  new settings have no per-display records
+PASS  per-display settings persist after restart
+PASS  wallpaper and playlist assignment persist
+PASS  scale mode and speed persist
+PASS  rotation settings persist
+PASS  fullscreen pause mode persists
+PASS  selected target display persists
+PASS  speed is clamped to 3.0 on save
+PASS  negative interval is clamped to zero on save
+PASS  clearing a deleted wallpaper reference updates display settings
+PASS  clearing a deleted playlist reference updates display settings
+PASS  Stage 2 theme-only settings remain readable
+PASS  legacy settings get safe Stage 3 defaults
+PASS  settings with a UTF-8 BOM remain readable
+RESULT: ALL CHECKS PASSED

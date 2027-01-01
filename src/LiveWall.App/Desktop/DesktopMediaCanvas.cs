@@ -4,6 +4,7 @@ using System.Drawing.Drawing2D;
 using System.Drawing.Imaging;
 using System.IO;
 using System.Windows.Forms;
+using LiveWall.Core.Models;
 
 namespace LiveWall.App.Desktop
 {
@@ -20,10 +21,15 @@ namespace LiveWall.App.Desktop
         private readonly int _frameCount;
         private readonly int[] _frameDelays;
         private int _frameIndex;
+        private WallpaperScaleMode _scaleMode;
+        private double _speed;
+        private bool _isPaused;
         private bool _disposed;
 
-        public DesktopMediaCanvas(string filePath, bool animateGif)
+        public DesktopMediaCanvas(string filePath, bool animateGif, WallpaperScaleMode scaleMode, double speed)
         {
+            _scaleMode = scaleMode;
+            _speed = Math.Max(0.25, Math.Min(3.0, speed));
             SetStyle(
                 ControlStyles.UserPaint
                 | ControlStyles.AllPaintingInWmPaint
@@ -49,7 +55,7 @@ namespace LiveWall.App.Desktop
                         if (_frameCount > 1)
                         {
                             _frameDelays = ReadFrameDelays(_image, _frameCount);
-                            _timer = new Timer { Interval = _frameDelays[0] };
+                            _timer = new Timer { Interval = CurrentDelayForFrame(0) };
                             _timer.Tick += Timer_Tick;
                         }
                     }
@@ -67,6 +73,56 @@ namespace LiveWall.App.Desktop
         }
 
         public int FrameCount { get { return _frameCount; } }
+
+        public void SetScaleMode(WallpaperScaleMode scaleMode)
+        {
+            if (_scaleMode == scaleMode) return;
+            _scaleMode = scaleMode;
+            Invalidate();
+        }
+
+        public void SetSpeed(double speed)
+        {
+            double clean = Math.Max(0.25, Math.Min(3.0, speed));
+            if (Math.Abs(_speed - clean) < 0.0001) return;
+            _speed = clean;
+            if (_timer == null || _frameCount <= 1) return;
+            try
+            {
+                _timer.Interval = CurrentDelayForFrame(_frameIndex);
+                if (!_isPaused && !_disposed && IsHandleCreated)
+                {
+                    _timer.Stop();
+                    _timer.Start();
+                }
+            }
+            catch
+            {
+                // A timer close to disposal may reject an interval update.
+            }
+        }
+
+        public void SetPaused(bool paused)
+        {
+            _isPaused = paused;
+            if (_timer == null || _frameCount <= 1 || _disposed) return;
+            try
+            {
+                if (paused) _timer.Stop();
+                else if (IsHandleCreated) _timer.Start();
+            }
+            catch
+            {
+                // A host whose handle was destroyed with Explorer is retired by the engine.
+            }
+        }
+
+        private int CurrentDelayForFrame(int frameIndex)
+        {
+            if (_frameDelays == null || _frameDelays.Length == 0) return 100;
+            int safeIndex = Math.Max(0, Math.Min(_frameDelays.Length - 1, frameIndex));
+            return Math.Max(10, (int)Math.Round(_frameDelays[safeIndex] / Math.Max(0.25, _speed)));
+        }
 
         private static int[] ReadFrameDelays(Image image, int frameCount)
         {
@@ -96,7 +152,7 @@ namespace LiveWall.App.Desktop
         protected override void OnHandleCreated(EventArgs e)
         {
             base.OnHandleCreated(e);
-            if (_timer != null && _frameCount > 1) _timer.Start();
+            if (_timer != null && _frameCount > 1 && !_isPaused) _timer.Start();
         }
 
         protected override void OnHandleDestroyed(EventArgs e)
@@ -107,12 +163,12 @@ namespace LiveWall.App.Desktop
 
         private void Timer_Tick(object sender, EventArgs e)
         {
-            if (_disposed || IsDisposed || _image == null || _frameCount <= 1) return;
+            if (_disposed || IsDisposed || _isPaused || _image == null || _frameCount <= 1) return;
             try
             {
                 _frameIndex = (_frameIndex + 1) % _frameCount;
                 _image.SelectActiveFrame(FrameDimension.Time, _frameIndex);
-                _timer.Interval = _frameDelays[_frameIndex];
+                _timer.Interval = CurrentDelayForFrame(_frameIndex);
                 Invalidate();
             }
             catch
@@ -137,15 +193,35 @@ namespace LiveWall.App.Desktop
 
             try
             {
-                graphics.InterpolationMode = InterpolationMode.HighQualityBicubic;
-                graphics.SmoothingMode = SmoothingMode.HighQuality;
-                graphics.PixelOffsetMode = PixelOffsetMode.HighQuality;
-                graphics.CompositingQuality = CompositingQuality.HighQuality;
+                if (_frameCount > 1)
+                {
+                    // Animated GIFs repaint many times per second on the UI thread. Scaling
+                    // with the nearest-neighbour filter is dramatically cheaper than GDI+
+                    // bicubic/bilinear filtering and keeps the UI responsive at 1x..3x.
+                    graphics.InterpolationMode = InterpolationMode.NearestNeighbor;
+                    graphics.SmoothingMode = SmoothingMode.None;
+                    graphics.PixelOffsetMode = PixelOffsetMode.Half;
+                    graphics.CompositingQuality = CompositingQuality.HighSpeed;
+                }
+                else
+                {
+                    graphics.InterpolationMode = InterpolationMode.HighQualityBicubic;
+                    graphics.SmoothingMode = SmoothingMode.HighQuality;
+                    graphics.PixelOffsetMode = PixelOffsetMode.HighQuality;
+                    graphics.CompositingQuality = CompositingQuality.HighQuality;
+                }
 
-                // Default Stage 2 behavior is centered cover. Crop/scale choices arrive in Stage 3.
-                double scale = Math.Max((double)width / _image.Width, (double)height / _image.Height);
-                int drawWidth = (int)Math.Ceiling(_image.Width * scale) + 1;
-                int drawHeight = (int)Math.Ceiling(_image.Height * scale) + 1;
+                if (_scaleMode == WallpaperScaleMode.Stretch)
+                {
+                    graphics.DrawImage(_image, new Rectangle(0, 0, width, height));
+                    return;
+                }
+
+                double scale = _scaleMode == WallpaperScaleMode.Fit
+                    ? Math.Min((double)width / _image.Width, (double)height / _image.Height)
+                    : Math.Max((double)width / _image.Width, (double)height / _image.Height);
+                int drawWidth = (int)Math.Ceiling(_image.Width * scale);
+                int drawHeight = (int)Math.Ceiling(_image.Height * scale);
                 int x = (width - drawWidth) / 2;
                 int y = (height - drawHeight) / 2;
                 graphics.DrawImage(

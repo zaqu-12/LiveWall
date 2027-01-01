@@ -1,3 +1,4 @@
+using System.Collections.Generic;
 using System.Runtime.Serialization;
 
 namespace LiveWall.Core.Settings
@@ -15,9 +16,21 @@ namespace LiveWall.Core.Settings
         [DataMember(Name = "theme")]
         public string Theme { get; set; }
 
+        [DataMember(Name = "fullscreenPauseMode")]
+        public string FullscreenPauseModeName { get; set; }
+
+        [DataMember(Name = "displays")]
+        public List<DisplaySettings> Displays { get; set; }
+
+        [DataMember(Name = "selectedDisplayId")]
+        public string SelectedDisplayId { get; set; }
+
         public AppSettings()
         {
             Theme = "Dark";
+            FullscreenPauseModeName = "AffectedDisplay";
+            Displays = new List<DisplaySettings>();
+            SelectedDisplayId = string.Empty;
         }
     }
 }

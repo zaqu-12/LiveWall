@@ -6,6 +6,7 @@ namespace LiveWall.App
     internal sealed class StartupOptions
     {
         public string DataDirectory { get; private set; }
+        public bool AutoStart { get; private set; }
 
         public static StartupOptions Parse(string[] args)
         {
@@ -21,6 +22,10 @@ namespace LiveWall.App
                 else if (argument.StartsWith("--data-dir=", StringComparison.OrdinalIgnoreCase))
                 {
                     options.DataDirectory = Path.GetFullPath(argument.Substring("--data-dir=".Length));
+                }
+                else if (string.Equals(argument, "--autostart", StringComparison.OrdinalIgnoreCase))
+                {
+                    options.AutoStart = true;
                 }
             }
             return options;

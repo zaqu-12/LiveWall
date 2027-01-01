@@ -12,7 +12,7 @@
       <TextBlock Text="设置"
                  FontSize="26"
                  FontWeight="Bold" />
-      <TextBlock Text="调整界面外观，管理本地素材与诊断信息。"
+      <TextBlock Text="调整外观、启动行为、全屏暂停和本地数据。"
                  Margin="0,6,0,0"
                  FontSize="12.5"
                  Foreground="{DynamicResource Text2Brush}" />
@@ -129,6 +129,119 @@
                     VerticalAlignment="Top"
                     CornerRadius="10"
                     Background="{DynamicResource AccentSoftBrush}">
+              <TextBlock Text="&#xE769;"
+                         FontFamily="Segoe MDL2 Assets"
+                         FontSize="17"
+                         Foreground="{DynamicResource AccentTextBrush}"
+                         HorizontalAlignment="Center"
+                         VerticalAlignment="Center" />
+            </Border>
+            <StackPanel Grid.Column="1" Margin="14,0,0,0">
+              <TextBlock Text="全屏自动暂停"
+                         FontSize="15"
+                         FontWeight="SemiBold" />
+              <TextBlock Text="检测到全屏游戏或视频时自动暂停壁纸，退出全屏后继续播放。桌面、任务栏和 LiveWall 自己的窗口不会触发暂停。"
+                         Margin="0,6,0,0"
+                         FontSize="12.5"
+                         LineHeight="20"
+                         Foreground="{DynamicResource Text2Brush}"
+                         TextWrapping="Wrap" />
+              <Border Margin="0,14,0,0"
+                      HorizontalAlignment="Left"
+                      Background="{DynamicResource Surface2Brush}"
+                      BorderBrush="{DynamicResource BorderBrush}"
+                      BorderThickness="1"
+                      CornerRadius="11"
+                      Padding="2">
+                <StackPanel Orientation="Horizontal">
+                  <RadioButton x:Name="PauseAffectedRadio"
+                               Content="仅暂停出现全屏应用的显示器"
+                               GroupName="FullscreenPauseModeGroup"
+                               Style="{StaticResource SegmentRadioButton}"
+                               Height="36"
+                               Padding="14,0"
+                               AutomationProperties.AutomationId="PauseAffectedRadio" />
+                  <RadioButton x:Name="PauseAllRadio"
+                               Content="暂停全部显示器"
+                               GroupName="FullscreenPauseModeGroup"
+                               Style="{StaticResource SegmentRadioButton}"
+                               Height="36"
+                               Padding="14,0"
+                               AutomationProperties.AutomationId="PauseAllRadio" />
+                </StackPanel>
+              </Border>
+              <TextBlock Text="默认只暂停受影响的显示器；选择“暂停全部显示器”后，任意显示器出现全屏应用时全部壁纸都会暂停。"
+                         Margin="0,10,0,0"
+                         FontSize="11.5"
+                         LineHeight="18"
+                         Foreground="{DynamicResource Text3Brush}"
+                         TextWrapping="Wrap" />
+            </StackPanel>
+          </Grid>
+        </Border>
+
+        <Border Margin="0,14,0,0"
+                Padding="22"
+                Background="{DynamicResource SurfaceBrush}"
+                BorderBrush="{DynamicResource BorderBrush}"
+                BorderThickness="1"
+                CornerRadius="14">
+          <Grid>
+            <Grid.ColumnDefinitions>
+              <ColumnDefinition Width="Auto" />
+              <ColumnDefinition Width="*" />
+            </Grid.ColumnDefinitions>
+            <Border Width="38"
+                    Height="38"
+                    VerticalAlignment="Top"
+                    CornerRadius="10"
+                    Background="{DynamicResource AccentSoftBrush}">
+              <TextBlock Text="&#xE8AB;"
+                         FontFamily="Segoe MDL2 Assets"
+                         FontSize="17"
+                         Foreground="{DynamicResource AccentTextBrush}"
+                         HorizontalAlignment="Center"
+                         VerticalAlignment="Center" />
+            </Border>
+            <StackPanel Grid.Column="1" Margin="14,0,0,0">
+              <TextBlock Text="启动与托盘"
+                         FontSize="15"
+                         FontWeight="SemiBold" />
+              <TextBlock Text="关闭主窗口时继续在系统托盘运行。自动启动使用当前用户范围，不需要管理员权限；后台启动时主窗口保持隐藏，并恢复已保存的显示器壁纸。"
+                         Margin="0,6,0,0"
+                         FontSize="12.5"
+                         LineHeight="20"
+                         Foreground="{DynamicResource Text2Brush}"
+                         TextWrapping="Wrap" />
+              <CheckBox x:Name="AutoStartCheck"
+                        Margin="0,13,0,0"
+                        Content="登录 Windows 后自动启动 LiveWall"
+                        AutomationProperties.AutomationId="AutoStartCheck" />
+              <TextBlock Margin="0,11,0,0"
+                         FontSize="11.5"
+                         Foreground="{DynamicResource Text3Brush}"
+                         TextWrapping="Wrap"
+                         Text="壁纸声音：V1 始终静音，不输出音频。" />
+            </StackPanel>
+          </Grid>
+        </Border>
+
+        <Border Margin="0,14,0,0"
+                Padding="22"
+                Background="{DynamicResource SurfaceBrush}"
+                BorderBrush="{DynamicResource BorderBrush}"
+                BorderThickness="1"
+                CornerRadius="14">
+          <Grid>
+            <Grid.ColumnDefinitions>
+              <ColumnDefinition Width="Auto" />
+              <ColumnDefinition Width="*" />
+            </Grid.ColumnDefinitions>
+            <Border Width="38"
+                    Height="38"
+                    VerticalAlignment="Top"
+                    CornerRadius="10"
+                    Background="{DynamicResource AccentSoftBrush}">
               <TextBlock Text="&#xE8B7;"
                          FontFamily="Segoe MDL2 Assets"
                          FontSize="17"
@@ -223,7 +336,7 @@
               <TextBlock Margin="0,6,0,0"
                          FontSize="12.5"
                          Foreground="{DynamicResource Text2Brush}"
-                         Text="版本 0.2.0 · 第 2 阶段：素材库与界面骨架" />
+                         Text="版本 0.3.0 · 第 3 阶段：可日用核心闭环" />
               <TextBlock Margin="0,5,0,0"
                          FontSize="11.5"
                          Foreground="{DynamicResource Text3Brush}"
@@ -287,7 +400,7 @@
                          LineHeight="21"
                          Foreground="{DynamicResource Text2Brush}"
                          TextWrapping="Wrap"
-                         Text="显示器独立壁纸、裁剪 / 缩放 / 播放速度、间隔与每日定时轮换、全屏自动暂停、开机自启动、官方精选包和更新检查将在后续阶段提供。" />
+                         Text="官方精选壁纸包、在线更新检查、便携版和安装包、更多视觉打磨将在后续阶段提供。" />
             </StackPanel>
           </Grid>
         </Border>

@@ -2,6 +2,7 @@ using System;
 using System.Collections.ObjectModel;
 using System.Linq;
 using System.Windows;
+using System.Windows.Automation;
 using System.Windows.Controls;
 using System.Windows.Media;
 using LiveWall.App.Converters;
@@ -17,6 +18,7 @@ namespace LiveWall.App.Views
         private bool _subscribed;
         private bool _suppressRefresh;
         private bool _sortByName;
+        private bool _syncingDisplayTarget;
 
         public LibraryView()
         {
@@ -29,6 +31,7 @@ namespace LiveWall.App.Views
             SortRecentOption.Checked += SortOption_Checked;
             SortNameOption.Checked += SortOption_Checked;
             SortPopup.PlacementTarget = SortButton;
+            DisplayTargetPopup.PlacementTarget = DisplayTargetButton;
             Loaded += LibraryView_Loaded;
         }
 
@@ -48,6 +51,7 @@ namespace LiveWall.App.Views
                     _subscribed = true;
                 }
                 RefreshFromLibrary();
+                RefreshDisplayTargets();
             }
         }
 
@@ -183,15 +187,90 @@ namespace LiveWall.App.Views
             DurationRow.Visibility = item.DurationMs > 0 ? Visibility.Visible : Visibility.Collapsed;
             FrameRateRow.Visibility = !string.IsNullOrEmpty(item.FrameRateText) ? Visibility.Visible : Visibility.Collapsed;
 
-            bool inUse = Main.Playback.IsPlaying && Main.Playback.CurrentItem != null
-                && string.Equals(Main.Playback.CurrentItem.Id, item.Id, StringComparison.OrdinalIgnoreCase);
+            UpdateDisplayTargetLabel();
+            string targetId = Main.SelectedDisplayId;
+            WallpaperItem currentOnTarget = string.IsNullOrEmpty(targetId) ? null : Main.Playback.GetCurrentItem(targetId);
+            bool inUse = currentOnTarget != null
+                && string.Equals(currentOnTarget.Id, item.Id, StringComparison.OrdinalIgnoreCase);
             ApplyButton.Content = inUse ? "正在使用" : "设为壁纸";
-            ApplyButton.IsEnabled = !inUse;
+            ApplyButton.IsEnabled = !inUse && !string.IsNullOrEmpty(targetId);
         }
 
         internal void OnPlaybackStateChanged()
         {
             if (_ready) UpdateInspector();
+        }
+
+        internal void OnDisplayContextChanged()
+        {
+            if (!_ready) return;
+            RefreshDisplayTargets();
+            UpdateInspector();
+        }
+
+        private void RefreshDisplayTargets()
+        {
+            if (!_ready) return;
+            _syncingDisplayTarget = true;
+            DisplayTargetStack.Children.Clear();
+            var displays = Main.Displays;
+            int index = 0;
+            foreach (DisplayDescriptor display in displays)
+            {
+                index++;
+                var option = new RadioButton
+                {
+                    Content = display.Label,
+                    Tag = display.Id,
+                    GroupName = "ApplyDisplayTargetGroup",
+                    Style = FindResource("FilterRadioButton") as Style,
+                    Height = 34,
+                    Margin = new Thickness(0, 0, 0, 3),
+                    IsChecked = string.Equals(display.Id, Main.SelectedDisplayId, StringComparison.OrdinalIgnoreCase)
+                };
+                AutomationProperties.SetAutomationId(option, "DisplayTargetOption_" + index);
+                AutomationProperties.SetName(option, display.Label);
+                option.Checked += DisplayTarget_Checked;
+                DisplayTargetStack.Children.Add(option);
+            }
+            if (displays.Count == 0)
+            {
+                DisplayTargetStack.Children.Add(new TextBlock
+                {
+                    Text = "没有检测到显示器",
+                    Margin = new Thickness(8, 6, 8, 6),
+                    FontSize = 12,
+                    Foreground = FindResource("Text3Brush") as Brush
+                });
+            }
+            _syncingDisplayTarget = false;
+            UpdateDisplayTargetLabel();
+        }
+
+        private void UpdateDisplayTargetLabel()
+        {
+            if (!_ready) return;
+            DisplayDescriptor selected = Main.Displays.FirstOrDefault(d =>
+                string.Equals(d.Id, Main.SelectedDisplayId, StringComparison.OrdinalIgnoreCase));
+            DisplayTargetLabel.Text = selected == null ? "未检测到显示器" : selected.Label;
+            DisplayTargetButton.IsEnabled = selected != null;
+        }
+
+        private void DisplayTargetButton_Click(object sender, RoutedEventArgs e)
+        {
+            if (Main.Displays.Count == 0) return;
+            DisplayTargetPopup.IsOpen = !DisplayTargetPopup.IsOpen;
+        }
+
+        private void DisplayTarget_Checked(object sender, RoutedEventArgs e)
+        {
+            if (_syncingDisplayTarget) return;
+            var option = sender as RadioButton;
+            string id = option == null ? null : option.Tag as string;
+            if (string.IsNullOrEmpty(id)) return;
+            DisplayTargetPopup.IsOpen = false;
+            Main.SelectDisplay(id);
+            UpdateInspector();
         }
 
         internal void FocusSearch()

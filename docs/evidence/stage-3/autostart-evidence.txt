@@ -1,0 +1,40 @@
+LiveWall Stage 3 - current-user auto-start verification record
+
+Environment:
+- Test copy: C:\Users\Bin\AppData\Local\LiveWall\Stage3Test\LiveWall.exe (Medium integrity, ordinary user)
+- Test data: E:\AI\logs\stage3\ui-data
+- Settings switch: "登录 Windows 后自动启动 LiveWall"
+- Registry location: HKCU\Software\Microsoft\Windows\CurrentVersion\Run, value name LiveWall
+
+1. Enabled through Settings (2027-01-01 10:56 local)
+Observed registry value:
+"C:\Users\Bin\AppData\Local\LiveWall\Stage3Test\LiveWall.exe" --autostart --data-dir "E:\AI\logs\stage3\ui-data"
+App log:
+2027-01-01 10:56:14.074 [INFO] [T1] Windows startup entry enabled.
+UI check: AutoStartCheck changed from false to true.
+
+2. Hidden auto-start launch (11:00:40 local)
+Launched a test-only shortcut with arguments: --autostart --data-dir "E:\AI\logs\stage3\ui-data"
+Selected app log lines:
+2027-01-01 11:00:40.065 [INFO] [T1] ===== LiveWall session start =====
+2027-01-01 11:00:40.103 [INFO] [T1] Settings loaded. Theme mode: Dark
+2027-01-01 11:00:40.386 [INFO] [T1] Applying wallpaper '大雄兔-轻量' (Video) to 主显示器: E:\AI\logs\stage3\ui-data\Library\6b2afedd9fa041fdff5d9e1d6d909c393268669005041c572abcc5923c939c58.webm
+2027-01-01 11:00:40.683 [INFO] [T1] Wallpaper playback started on 主显示器: 大雄兔-轻量
+2027-01-01 11:00:40.724 [INFO] [T1] Main window initialized. Library items: 6; displays: 1; startup visibility: tray
+2027-01-01 11:00:40.724 [INFO] [T1] Auto-start launch: main window remains hidden in the notification area.
+
+3. Second normal launch while hidden (11:00:46 local)
+App log:
+2027-01-01 11:00:46.473 [INFO] [T1] Main window restored by a second launch request.
+Process check: one LiveWall process remained.
+
+4. Disabled through Settings (11:12:58 local)
+UI check: AutoStartCheck changed from true to false.
+App log:
+2027-01-01 11:12:58.292 [INFO] [T1] Windows startup entry disabled.
+Registry check immediately afterward and at cleanup: HKCU Run LiveWall value removed.
+
+Notes:
+- A real sign-out/sign-in of Windows was not performed; hidden launch was exercised with the same --autostart argument and data directory written to the registry.
+- The test start entry was removed before the final test instance exited. No product auto-start entry remains on this machine.
+- The final graceful exit from Settings at 11:17:30 is recorded in stage3-session.txt and restored the original Windows wallpaper.

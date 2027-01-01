@@ -111,16 +111,14 @@
 
           <RadioButton x:Name="NavDisplays"
                        GroupName="MainNav"
-                       IsEnabled="False"
                        Style="{StaticResource NavRadioButton}"
                        Tag="Displays"
                        AutomationProperties.AutomationId="NavDisplays"
-                       AutomationProperties.Name="显示器（即将推出）">
+                       AutomationProperties.Name="显示器">
             <Grid>
               <Grid.ColumnDefinitions>
                 <ColumnDefinition Width="Auto" />
                 <ColumnDefinition Width="*" />
-                <ColumnDefinition Width="Auto" />
               </Grid.ColumnDefinitions>
               <TextBlock Text="&#xE7F4;"
                          FontFamily="Segoe MDL2 Assets"
@@ -130,16 +128,6 @@
                          Text="显示器"
                          Margin="12,0,0,0"
                          VerticalAlignment="Center" />
-              <Border Grid.Column="2"
-                      BorderBrush="{DynamicResource BorderStrongBrush}"
-                      BorderThickness="1"
-                      CornerRadius="7"
-                      Padding="6,2"
-                      VerticalAlignment="Center">
-                <TextBlock Text="即将推出"
-                           FontSize="10"
-                           Foreground="{DynamicResource Text3Brush}" />
-              </Border>
             </Grid>
           </RadioButton>
 
@@ -207,7 +195,7 @@
                      Margin="12,0,12,0"
                      FontSize="11"
                      Foreground="{DynamicResource Text3Brush}" />
-          <TextBlock Text="v0.2.0 · 第 2 阶段"
+          <TextBlock Text="v0.3.0 · 第 3 阶段"
                      Margin="12,4,12,0"
                      FontSize="11"
                      Foreground="{DynamicResource Text3Brush}" />
@@ -224,6 +212,7 @@
       <Grid Grid.Row="0" ClipToBounds="True">
         <views:LibraryView x:Name="LibraryPage" />
         <views:PlaylistsView x:Name="PlaylistsPage" Visibility="Collapsed" />
+        <views:DisplaysView x:Name="DisplaysPage" Visibility="Collapsed" />
         <views:SettingsView x:Name="SettingsPage" Visibility="Collapsed" />
       </Grid>
 
@@ -268,6 +257,17 @@
                        VerticalAlignment="Center"
                        FontSize="11.5"
                        Foreground="{DynamicResource Text3Brush}" />
+            <Button x:Name="NowPauseButton"
+                    Content="暂停"
+                    Style="{StaticResource SecondaryButton}"
+                    Height="34"
+                    MinWidth="68"
+                    Padding="13,0"
+                    Margin="0,0,8,0"
+                    FontSize="12.5"
+                    FontWeight="Normal"
+                    AutomationProperties.AutomationId="NowPauseButton"
+                    Click="NowPauseButton_Click" />
             <Button x:Name="NowStopButton"
                     Content="停止"
                     Style="{StaticResource SecondaryButton}"

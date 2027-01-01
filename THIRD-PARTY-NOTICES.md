@@ -1,6 +1,6 @@
-# 第三方组件与素材说明（第 2 阶段）
+# 第三方组件与素材说明（第 3 阶段）
 
-本项目主体源代码的许可证尚未最终确定，计划在公开源码前完成选择（当前倾向 GPL-3.0）。以下为截至第 2 阶段使用的第三方组件和测试素材。当前交付包仅用于本机阶段验收，不是正式公开发行版。
+本项目主体源代码的许可证尚未最终确定，计划在公开源码前完成选择（当前倾向 GPL-3.0）。以下为截至第 3 阶段使用的第三方组件和测试素材。当前交付包仅用于本机阶段验收，不是正式公开发行版。
 
 ## 运行时组件
 
@@ -43,6 +43,14 @@
   - 原作授权同上（© 2008 Blender Foundation，CC BY 3.0）。
   - 从 Test-Videos.co.uk 的 VP9 WebM 转码获取：https://test-videos.co.uk/vids/bigbuckbunny/webm/vp9/360/Big_Buck_Bunny_360_10s_1MB.webm
   - 交付包和仓库测试目录中的 `大雄兔-轻量.webm`、`sample-video.webm` 均为该测试片，仅用于验证，不属于正式壁纸内容包。
+- **4:3 缩放测试图片**
+  - 交付包中的 `4x3-scale-test.jpg`（1200×900）；仓库源文件为 `test-assets/stage3/4x3-scale-test.jpg`。
+  - 由本项目脚本 `scripts/generate-stage3-scale-sample.py` 使用 Pillow 原创绘制（渐变、边条、圆形和比例标记），以 CC0 1.0 公共领域贡献发布（https://creativecommons.org/publicdomain/zero/1.0/）。
+  - 仅用于观察裁剪与缩放，不属于正式官方壁纸包。
+- **4:3 MP4 测试视频**
+  - 交付包中的 `4x3-video-test.mp4`（640×480，5 秒，30fps）来自 mp4.to 的免费测试样本页面：https://mp4.to/samples/mp4/ ，原文件为 `sample-640x480.mp4`，下载地址为 https://mp4.to/static/samples/mp4/sample-640x480.mp4 。
+  - 该页面说明样本文件由程序生成，可免费用于个人、商业或教育等任何用途；本项目仅将其作为缩放/裁剪与调速验证用测试素材，不声称为本项目原创，也不将其视为正式壁纸内容。原始文件大小 179,698 字节，SHA-256 `58E898751C8C9A91895A7BF89E2D1A1F2601976FD957DD4F0442C2B69BA760C2`。
+  - 仓库测试副本位于 `test-assets/stage3/sample-640x480.mp4`；交付包中已重命名为 `4x3-video-test.mp4`，内容未改动。
 
 ## 尚未包含
 

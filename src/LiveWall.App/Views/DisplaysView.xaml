@@ -1,0 +1,511 @@
+<UserControl x:Class="LiveWall.App.Views.DisplaysView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             FontFamily="Microsoft YaHei UI"
+             Foreground="{DynamicResource TextBrush}">
+  <Grid Margin="32,24,32,24">
+    <Grid.ColumnDefinitions>
+      <ColumnDefinition Width="286" />
+      <ColumnDefinition Width="24" />
+      <ColumnDefinition Width="*" />
+    </Grid.ColumnDefinitions>
+
+    <Grid Grid.Column="0">
+      <Grid.RowDefinitions>
+        <RowDefinition Height="Auto" />
+        <RowDefinition Height="*" />
+      </Grid.RowDefinitions>
+      <StackPanel Margin="0,0,0,18">
+        <TextBlock Text="显示器"
+                   FontSize="26"
+                   FontWeight="Bold" />
+        <TextBlock Text="为每块显示器单独选择壁纸、适配方式和轮换规则。"
+                   Margin="0,6,0,0"
+                   FontSize="12.5"
+                   LineHeight="19"
+                   Foreground="{DynamicResource Text2Brush}"
+                   TextWrapping="Wrap" />
+      </StackPanel>
+
+      <Border Grid.Row="1"
+              Background="{DynamicResource SurfaceBrush}"
+              BorderBrush="{DynamicResource BorderBrush}"
+              BorderThickness="1"
+              CornerRadius="14"
+              Padding="12">
+        <Grid>
+          <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="*" />
+          </Grid.RowDefinitions>
+          <Grid Margin="4,0,2,12">
+            <Grid.ColumnDefinitions>
+              <ColumnDefinition Width="*" />
+              <ColumnDefinition Width="Auto" />
+            </Grid.ColumnDefinitions>
+            <TextBlock Text="已连接"
+                       FontSize="13"
+                       FontWeight="SemiBold"
+                       VerticalAlignment="Center" />
+            <TextBlock x:Name="DisplayCountLabel"
+                       Grid.Column="1"
+                       FontSize="11.5"
+                       Foreground="{DynamicResource Text3Brush}"
+                       VerticalAlignment="Center" />
+          </Grid>
+          <Grid Grid.Row="1">
+            <ListBox x:Name="DisplayList"
+                     Background="Transparent"
+                     BorderThickness="0"
+                     Padding="0"
+                     FocusVisualStyle="{x:Null}"
+                     ScrollViewer.HorizontalScrollBarVisibility="Disabled"
+                     ScrollViewer.VerticalScrollBarVisibility="Auto"
+                     ItemContainerStyle="{StaticResource PlaylistListItem}"
+                     AutomationProperties.AutomationId="DisplayList"
+                     SelectionChanged="DisplayList_SelectionChanged">
+              <ListBox.ItemTemplate>
+                <DataTemplate>
+                  <StackPanel>
+                    <TextBlock Text="{Binding Label}"
+                               FontSize="13.5"
+                               FontWeight="SemiBold"
+                               TextTrimming="CharacterEllipsis" />
+                    <TextBlock Text="{Binding StatusText}"
+                               Margin="0,4,0,0"
+                               FontSize="11.5"
+                               Foreground="{DynamicResource Text3Brush}"
+                               TextTrimming="CharacterEllipsis" />
+                  </StackPanel>
+                </DataTemplate>
+              </ListBox.ItemTemplate>
+            </ListBox>
+            <TextBlock x:Name="DisplayListEmpty"
+                       HorizontalAlignment="Center"
+                       VerticalAlignment="Center"
+                       Text="没有检测到已连接的显示器"
+                       FontSize="12.5"
+                       Foreground="{DynamicResource Text3Brush}"
+                       Visibility="Collapsed" />
+          </Grid>
+        </Grid>
+      </Border>
+    </Grid>
+
+    <Border Grid.Column="2"
+            Background="{DynamicResource SurfaceBrush}"
+            BorderBrush="{DynamicResource BorderBrush}"
+            BorderThickness="1"
+            CornerRadius="14"
+            Padding="24,22,20,18">
+      <Grid>
+        <StackPanel x:Name="DisplayDetailEmpty"
+                    HorizontalAlignment="Center"
+                    VerticalAlignment="Center">
+          <TextBlock Text="没有可配置的显示器"
+                     HorizontalAlignment="Center"
+                     FontSize="17"
+                     FontWeight="SemiBold" />
+          <TextBlock Text="请确认显示器已连接，然后等待 Windows 完成显示设置。"
+                     Margin="0,8,0,0"
+                     HorizontalAlignment="Center"
+                     FontSize="12.5"
+                     Foreground="{DynamicResource Text2Brush}" />
+        </StackPanel>
+
+        <ScrollViewer x:Name="DisplayDetailScroll"
+                      HorizontalScrollBarVisibility="Disabled"
+                      VerticalScrollBarVisibility="Auto">
+          <StackPanel x:Name="DisplayDetailContent"
+                      Margin="0,0,10,0">
+            <Grid>
+              <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*" />
+                <ColumnDefinition Width="Auto" />
+                <ColumnDefinition Width="Auto" />
+              </Grid.ColumnDefinitions>
+              <StackPanel>
+                <TextBlock x:Name="DisplayDetailTitle"
+                           FontSize="22"
+                           FontWeight="Bold"
+                           TextTrimming="CharacterEllipsis" />
+                <TextBlock x:Name="DisplayDetailMeta"
+                           Margin="0,6,0,0"
+                           FontSize="12"
+                           Foreground="{DynamicResource Text3Brush}" />
+              </StackPanel>
+              <Button x:Name="NextButton"
+                      Grid.Column="1"
+                      Style="{StaticResource SmallButton}"
+                      Height="32"
+                      Margin="10,0,8,0"
+                      Content="下一张"
+                      VerticalAlignment="Center"
+                      AutomationProperties.AutomationId="DisplayNextButton"
+                      Click="NextButton_Click" />
+              <Button x:Name="ChooseWallpaperButton"
+                      Grid.Column="2"
+                      Style="{StaticResource SecondaryButton}"
+                      Height="32"
+                      Padding="12,0"
+                      FontSize="12"
+                      Content="去壁纸库选择"
+                      VerticalAlignment="Center"
+                      AutomationProperties.AutomationId="ChooseWallpaperButton"
+                      Click="ChooseWallpaperButton_Click" />
+            </Grid>
+
+            <Border Margin="0,16,0,0"
+                    Padding="14"
+                    Background="{DynamicResource Surface2Brush}"
+                    BorderBrush="{DynamicResource BorderBrush}"
+                    BorderThickness="1"
+                    CornerRadius="12">
+              <Grid>
+                <Grid.ColumnDefinitions>
+                  <ColumnDefinition Width="180" />
+                  <ColumnDefinition Width="*" />
+                </Grid.ColumnDefinitions>
+                <Border Width="180"
+                        Height="101"
+                        Background="{DynamicResource Surface3Brush}"
+                        CornerRadius="8"
+                        ClipToBounds="True">
+                  <Image x:Name="CurrentThumb" Stretch="UniformToFill" />
+                </Border>
+                <StackPanel Grid.Column="1"
+                            Margin="16,0,0,0"
+                            VerticalAlignment="Center">
+                  <TextBlock x:Name="CurrentTitle"
+                             FontSize="17"
+                             FontWeight="SemiBold"
+                             TextTrimming="CharacterEllipsis" />
+                  <TextBlock x:Name="CurrentMeta"
+                             Margin="0,5,0,0"
+                             FontSize="12"
+                             Foreground="{DynamicResource Text2Brush}"
+                             TextWrapping="Wrap" />
+                  <TextBlock x:Name="PlaybackStateText"
+                             Margin="0,5,0,0"
+                             FontSize="11.5"
+                             Foreground="{DynamicResource Text3Brush}" />
+                </StackPanel>
+              </Grid>
+            </Border>
+
+            <Button x:Name="StopDisplayButton"
+                    Margin="0,8,0,0"
+                    HorizontalAlignment="Left"
+                    Style="{StaticResource GhostButton}"
+                    Height="32"
+                    Padding="10,0"
+                    FontSize="12"
+                    Foreground="{DynamicResource DangerBrush}"
+                    Content="停止此显示器"
+                    AutomationProperties.AutomationId="StopDisplayButton"
+                    Click="StopDisplayButton_Click" />
+
+            <Border Height="1"
+                    Margin="0,14,0,16"
+                    Background="{DynamicResource BorderBrush}" />
+
+            <TextBlock Text="播放与缩放"
+                       FontSize="15"
+                       FontWeight="SemiBold" />
+            <TextBlock Margin="0,6,0,0"
+                       FontSize="12"
+                       LineHeight="19"
+                       Foreground="{DynamicResource Text2Brush}"
+                       TextWrapping="Wrap"
+                       Text="这些设置按显示器独立保存；切换后会立即应用到这块显示器上。" />
+            <Border Margin="0,12,0,0"
+                    Padding="14"
+                    Background="{DynamicResource Surface2Brush}"
+                    BorderBrush="{DynamicResource BorderBrush}"
+                    BorderThickness="1"
+                    CornerRadius="10">
+              <StackPanel>
+                <Grid>
+                  <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="92" />
+                    <ColumnDefinition Width="*" />
+                  </Grid.ColumnDefinitions>
+                  <TextBlock Text="缩放与裁剪"
+                             VerticalAlignment="Center"
+                             FontSize="12.5"
+                             Foreground="{DynamicResource Text2Brush}" />
+                  <StackPanel Grid.Column="1" Orientation="Horizontal">
+                    <RadioButton x:Name="FitRadio"
+                                 Content="适应"
+                                 GroupName="DisplayScaleGroup"
+                                 Style="{StaticResource SegmentRadioButton}"
+                                 Height="32"
+                                 Padding="13,0"
+                                 AutomationProperties.AutomationId="DisplayScaleFit" />
+                    <RadioButton x:Name="FillRadio"
+                                 Content="填充（裁剪）"
+                                 GroupName="DisplayScaleGroup"
+                                 Style="{StaticResource SegmentRadioButton}"
+                                 Height="32"
+                                 Padding="13,0"
+                                 AutomationProperties.AutomationId="DisplayScaleFill" />
+                    <RadioButton x:Name="StretchRadio"
+                                 Content="拉伸"
+                                 GroupName="DisplayScaleGroup"
+                                 Style="{StaticResource SegmentRadioButton}"
+                                 Height="32"
+                                 Padding="13,0"
+                                 AutomationProperties.AutomationId="DisplayScaleStretch" />
+                  </StackPanel>
+                </Grid>
+                <TextBlock Margin="92,8,0,0"
+                           FontSize="11.5"
+                           LineHeight="18"
+                           Foreground="{DynamicResource Text3Brush}"
+                           TextWrapping="Wrap"
+                           Text="填充会裁剪超出屏幕的部分；适应会完整显示并留下黑边；拉伸会改变画面比例。" />
+
+                <Grid Margin="0,14,0,0">
+                  <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="92" />
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="56" />
+                  </Grid.ColumnDefinitions>
+                  <TextBlock Text="播放速度"
+                             VerticalAlignment="Center"
+                             FontSize="12.5"
+                             Foreground="{DynamicResource Text2Brush}" />
+                  <Slider x:Name="SpeedSlider"
+                          Grid.Column="1"
+                          Style="{StaticResource ThemedSlider}"
+                          Minimum="0.25"
+                          Maximum="3"
+                          TickFrequency="0.25"
+                          SmallChange="0.25"
+                          LargeChange="0.5"
+                          AutomationProperties.AutomationId="DisplaySpeedSlider"
+                          ValueChanged="SpeedSlider_ValueChanged" />
+                  <TextBlock x:Name="SpeedValueText"
+                             Grid.Column="2"
+                             Text="1.00×"
+                             HorizontalAlignment="Right"
+                             VerticalAlignment="Center"
+                             FontSize="12.5"
+                             FontWeight="SemiBold" />
+                </Grid>
+                <TextBlock x:Name="SpeedHint"
+                           Margin="92,6,0,0"
+                           FontSize="11.5"
+                           Foreground="{DynamicResource Text3Brush}"
+                           TextWrapping="Wrap"
+                           Text="GIF 调速按帧延迟换算；视频调速由 LibVLC 实现；图片不受速度影响。" />
+              </StackPanel>
+            </Border>
+
+            <TextBlock Text="自动轮换"
+                       Margin="0,18,0,0"
+                       FontSize="15"
+                       FontWeight="SemiBold" />
+            <TextBlock Margin="0,6,0,0"
+                       FontSize="12"
+                       LineHeight="19"
+                       Foreground="{DynamicResource Text2Brush}"
+                       TextWrapping="Wrap"
+                       Text="为这块显示器指定播放列表，并选择按间隔或每日固定时刻切换。修改后请点击“保存轮换设置”。" />
+            <Border Margin="0,12,0,0"
+                    Padding="14"
+                    Background="{DynamicResource Surface2Brush}"
+                    BorderBrush="{DynamicResource BorderBrush}"
+                    BorderThickness="1"
+                    CornerRadius="10">
+              <StackPanel>
+                <Grid>
+                  <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="92" />
+                    <ColumnDefinition Width="*" />
+                  </Grid.ColumnDefinitions>
+                  <TextBlock Text="播放列表"
+                             VerticalAlignment="Center"
+                             FontSize="12.5"
+                             Foreground="{DynamicResource Text2Brush}" />
+                  <Button x:Name="PlaylistChooseButton"
+                          Grid.Column="1"
+                          HorizontalAlignment="Left"
+                          MinWidth="220"
+                          Height="34"
+                          Padding="11,0"
+                          Style="{StaticResource SecondaryButton}"
+                          FontSize="12"
+                          FontWeight="Normal"
+                          AutomationProperties.AutomationId="DisplayPlaylistButton"
+                          Click="PlaylistChooseButton_Click">
+                    <Grid>
+                      <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*" />
+                        <ColumnDefinition Width="Auto" />
+                      </Grid.ColumnDefinitions>
+                      <TextBlock x:Name="PlaylistLabel"
+                                 Text="不使用播放列表"
+                                 VerticalAlignment="Center"
+                                 TextTrimming="CharacterEllipsis" />
+                      <TextBlock Grid.Column="1"
+                                 Text="&#xE70D;"
+                                 Margin="10,0,0,0"
+                                 FontFamily="Segoe MDL2 Assets"
+                                 FontSize="9"
+                                 Foreground="{DynamicResource Text3Brush}"
+                                 VerticalAlignment="Center" />
+                    </Grid>
+                  </Button>
+                  <Popup x:Name="PlaylistPopup"
+                         Placement="Bottom"
+                         StaysOpen="False"
+                         AllowsTransparency="True"
+                         PopupAnimation="Fade">
+                    <Border Width="240"
+                            Margin="0,6,0,0"
+                            Padding="4"
+                            Background="{DynamicResource Surface2Brush}"
+                            BorderBrush="{DynamicResource BorderBrush}"
+                            BorderThickness="1"
+                            CornerRadius="10">
+                      <StackPanel x:Name="PlaylistStack" />
+                    </Border>
+                  </Popup>
+                </Grid>
+
+                <Grid Margin="0,12,0,0">
+                  <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="92" />
+                    <ColumnDefinition Width="*" />
+                  </Grid.ColumnDefinitions>
+                  <TextBlock Text="切换顺序"
+                             VerticalAlignment="Center"
+                             FontSize="12.5"
+                             Foreground="{DynamicResource Text2Brush}" />
+                  <StackPanel Grid.Column="1" Orientation="Horizontal">
+                    <RadioButton x:Name="OrderSequentialRadio"
+                                 Content="顺序"
+                                 GroupName="DisplayOrderGroup"
+                                 Style="{StaticResource SegmentRadioButton}"
+                                 Height="32"
+                                 Padding="15,0"
+                                 AutomationProperties.AutomationId="DisplayOrderSequential" />
+                    <RadioButton x:Name="OrderRandomRadio"
+                                 Content="随机"
+                                 GroupName="DisplayOrderGroup"
+                                 Style="{StaticResource SegmentRadioButton}"
+                                 Height="32"
+                                 Padding="15,0"
+                                 AutomationProperties.AutomationId="DisplayOrderRandom" />
+                  </StackPanel>
+                </Grid>
+
+                <Grid Margin="0,12,0,0">
+                  <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="92" />
+                    <ColumnDefinition Width="*" />
+                  </Grid.ColumnDefinitions>
+                  <TextBlock Text="间隔切换"
+                             VerticalAlignment="Center"
+                             FontSize="12.5"
+                             Foreground="{DynamicResource Text2Brush}" />
+                  <StackPanel Grid.Column="1" Orientation="Horizontal">
+                    <CheckBox x:Name="IntervalCheck"
+                              Content="启用"
+                              VerticalAlignment="Center"
+                              AutomationProperties.AutomationId="DisplayIntervalEnabled" />
+                    <Border Width="72"
+                            Height="32"
+                            Margin="12,0,0,0"
+                            Background="{DynamicResource SurfaceBrush}"
+                            BorderBrush="{DynamicResource BorderStrongBrush}"
+                            BorderThickness="1"
+                            CornerRadius="7">
+                      <TextBox x:Name="IntervalTextBox"
+                               Style="{StaticResource PlainTextBox}"
+                               MaxLength="4"
+                               TextAlignment="Center"
+                               AutomationProperties.AutomationId="DisplayIntervalMinutes" />
+                    </Border>
+                    <TextBlock Text="分钟"
+                               Margin="8,0,0,0"
+                               VerticalAlignment="Center"
+                               FontSize="12"
+                               Foreground="{DynamicResource Text3Brush}" />
+                  </StackPanel>
+                </Grid>
+
+                <Grid Margin="0,10,0,0">
+                  <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="92" />
+                    <ColumnDefinition Width="*" />
+                  </Grid.ColumnDefinitions>
+                  <TextBlock Text="每日时刻"
+                             VerticalAlignment="Center"
+                             FontSize="12.5"
+                             Foreground="{DynamicResource Text2Brush}" />
+                  <StackPanel Grid.Column="1">
+                    <CheckBox x:Name="DailyCheck"
+                              Content="启用"
+                              HorizontalAlignment="Left"
+                              AutomationProperties.AutomationId="DisplayDailyEnabled" />
+                    <Border Width="250"
+                            Height="32"
+                            Margin="0,8,0,0"
+                            HorizontalAlignment="Left"
+                            Background="{DynamicResource SurfaceBrush}"
+                            BorderBrush="{DynamicResource BorderStrongBrush}"
+                            BorderThickness="1"
+                            CornerRadius="7">
+                      <TextBox x:Name="DailyTimesTextBox"
+                               Style="{StaticResource PlainTextBox}"
+                               MaxLength="120"
+                               AutomationProperties.AutomationId="DisplayDailyTimes" />
+                    </Border>
+                    <TextBlock Text="HH:mm，多个时刻用逗号分隔，例如 08:00, 20:30。"
+                               Margin="0,6,0,0"
+                               FontSize="11.5"
+                               Foreground="{DynamicResource Text3Brush}"
+                               TextWrapping="Wrap" />
+                  </StackPanel>
+                </Grid>
+
+                <TextBlock Margin="0,11,0,0"
+                           FontSize="11.5"
+                           LineHeight="18"
+                           Foreground="{DynamicResource Text3Brush}"
+                           TextWrapping="Wrap"
+                           Text="同时启用间隔与每日时刻时，每日时刻触发后会重置间隔计时，避免同一分钟重复切换。" />
+
+                <StackPanel Margin="0,14,0,0" Orientation="Horizontal">
+                  <Button x:Name="SaveRotationButton"
+                          Style="{StaticResource PrimaryButton}"
+                          Height="34"
+                          Padding="14,0"
+                          FontSize="12"
+                          Content="保存轮换设置"
+                          AutomationProperties.AutomationId="DisplaySaveRotationButton"
+                          Click="SaveRotationButton_Click" />
+                  <TextBlock x:Name="RotationStatusText"
+                             Margin="12,0,0,0"
+                             VerticalAlignment="Center"
+                             FontSize="11.5"
+                             Foreground="{DynamicResource Text3Brush}"
+                             TextTrimming="CharacterEllipsis" />
+                </StackPanel>
+              </StackPanel>
+            </Border>
+
+            <TextBlock Margin="0,14,0,4"
+                       FontSize="11.5"
+                       LineHeight="18"
+                       Foreground="{DynamicResource Text3Brush}"
+                       TextWrapping="Wrap"
+                       Text="显示器断开后保留原配置；重新连接后按保存的当前壁纸或轮换规则恢复。" />
+          </StackPanel>
+        </ScrollViewer>
+      </Grid>
+    </Border>
+  </Grid>
+</UserControl>
