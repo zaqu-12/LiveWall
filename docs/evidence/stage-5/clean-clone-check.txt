@@ -1,10 +1,33 @@
-LiveWall 1.0.0 - clean-clone reproducibility check
-Recorded: 2027-01-01 16:12:52
-Clone source: local repository E:\AI
+LiveWall 1.0.0 - clean-clone reproducibility check (final release commit)
+Recorded: 2027-01-01 17:16:57 (local time)
+Clone source: local Git repository E:\AI (contains the committed release tree; untracked/ignored build outputs are not copied)
 Clone path: E:\AI\logs\stage5\clean-clone-check (ignored test directory)
-Clone HEAD: 3108d3c316689537a75c399efaba56ff18675e74
-Restore: performed in the clone with the isolated NuGet cache; exit 0 (app, Core, and all three harness projects).
-Commands below: Release rebuild with --no-restore, then three harness runs. Clone exe hash differs from release FF7B because embedded source-revision/build metadata differs; release artifacts remain the validated FF7B package.
+Clone HEAD: b4917513384a2da50f9ae86ebf1f1e8e24e46303
+Working tree clean immediately after clone: True
+Pages site prepared in the clone with scripts\build-pages.ps1 from committed gallery-site/gallery.json, thumbnails and release-assets/OpenGallery images.
+The clone executable hash may differ from the published package because embedded build/source metadata differs; published assets are the separately verified artifacts.
+
+--- restore (isolated NuGet cache) ---
+restore src\LiveWall.App\LiveWall.App.csproj exit=0
+  正在确定要还原的项目…
+  已还原 E:\AI\logs\stage5\clean-clone-check\src\LiveWall.Core\LiveWall.Core.csproj (用时 161 毫秒)。
+  已还原 E:\AI\logs\stage5\clean-clone-check\src\LiveWall.App\LiveWall.App.csproj (用时 199 毫秒)。
+restore tests\LiveWall.Stage4Harness\LiveWall.Stage4Harness.csproj exit=0
+  正在确定要还原的项目…
+  已还原 E:\AI\logs\stage5\clean-clone-check\tests\LiveWall.Stage4Harness\LiveWall.Stage4Harness.csproj (用时 160 毫秒)。
+  1 个项目(共 2 个)是最新的，无法还原。
+restore tests\LiveWall.Stage3Harness\LiveWall.Stage3Harness.csproj exit=0
+  正在确定要还原的项目…
+  已还原 E:\AI\logs\stage5\clean-clone-check\tests\LiveWall.Stage3Harness\LiveWall.Stage3Harness.csproj (用时 160 毫秒)。
+  1 个项目(共 2 个)是最新的，无法还原。
+restore tests\LiveWall.Stage2Harness\LiveWall.Stage2Harness.csproj exit=0
+  正在确定要还原的项目…
+  已还原 E:\AI\logs\stage5\clean-clone-check\tests\LiveWall.Stage2Harness\LiveWall.Stage2Harness.csproj (用时 157 毫秒)。
+  1 个项目(共 2 个)是最新的，无法还原。
+restore tests\LiveWall.GalleryHarness\LiveWall.GalleryHarness.csproj exit=0
+  正在确定要还原的项目…
+  已还原 E:\AI\logs\stage5\clean-clone-check\tests\LiveWall.GalleryHarness\LiveWall.GalleryHarness.csproj (用时 162 毫秒)。
+  1 个项目(共 2 个)是最新的，无法还原。
 
 --- App Release rebuild ---
   LiveWall.Core -> E:\AI\logs\stage5\clean-clone-check\src\LiveWall.Core\bin\Release\net48\LiveWall.Core.dll
@@ -14,9 +37,11 @@ Commands below: Release rebuild with --no-restore, then three harness runs. Clon
     0 个警告
     0 个错误
 
-已用时间 00:00:09.14
+已用时间 00:00:14.82
 EXIT: 0
-Clone LiveWall.exe SHA256: 098B030AC711FCCADD80C711C030705F717B5493C6BBD071985D7094A6678F0C
+Clone LiveWall.exe SHA256: 0C3940FAAC4C048FAB5870D4D4F280E91009E91D8A54DE7974FA66169B40C1DE
+Clone LiveWall.Core.dll SHA256: 34189D59144664DA8CA26B2C7A839C7E1557BE6219451BD5C1818B733FF259C1
+
 --- Stage4Harness rebuild ---
   LiveWall.Core -> E:\AI\logs\stage5\clean-clone-check\src\LiveWall.Core\bin\Release\net48\LiveWall.Core.dll
   LiveWall.Stage4Harness -> E:\AI\logs\stage5\clean-clone-check\tests\LiveWall.Stage4Harness\bin\Release\net48\LiveWall.Stage4Harness.exe
@@ -25,8 +50,9 @@ Clone LiveWall.exe SHA256: 098B030AC711FCCADD80C711C030705F717B5493C6BBD071985D7
     0 个警告
     0 个错误
 
-已用时间 00:00:00.85
+已用时间 00:00:01.21
 EXIT: 0
+
 --- Stage3Harness rebuild ---
   LiveWall.Core -> E:\AI\logs\stage5\clean-clone-check\src\LiveWall.Core\bin\Release\net48\LiveWall.Core.dll
   LiveWall.Stage3Harness -> E:\AI\logs\stage5\clean-clone-check\tests\LiveWall.Stage3Harness\bin\Release\net48\LiveWall.Stage3Harness.exe
@@ -35,8 +61,9 @@ EXIT: 0
     0 个警告
     0 个错误
 
-已用时间 00:00:17.18
+已用时间 00:00:01.22
 EXIT: 0
+
 --- Stage2Harness rebuild ---
   LiveWall.Core -> E:\AI\logs\stage5\clean-clone-check\src\LiveWall.Core\bin\Release\net48\LiveWall.Core.dll
   LiveWall.Stage2Harness -> E:\AI\logs\stage5\clean-clone-check\tests\LiveWall.Stage2Harness\bin\Release\net48\LiveWall.Stage2Harness.exe
@@ -45,8 +72,43 @@ EXIT: 0
     0 个警告
     0 个错误
 
-已用时间 00:00:02.44
+已用时间 00:00:01.43
 EXIT: 0
+
+--- GalleryHarness rebuild ---
+  LiveWall.Core -> E:\AI\logs\stage5\clean-clone-check\src\LiveWall.Core\bin\Release\net48\LiveWall.Core.dll
+  LiveWall.GalleryHarness -> E:\AI\logs\stage5\clean-clone-check\tests\LiveWall.GalleryHarness\bin\Release\net48\LiveWall.GalleryHarness.exe
+
+已成功生成。
+    0 个警告
+    0 个错误
+
+已用时间 00:00:02.40
+EXIT: 0
+
+--- build-pages.ps1 in clone ---
+Pages site built: E:\AI\logs\stage5\clean-clone-check\release-site
+Files: 51
+
+Name                   Length Mode
+----                   ------ ----
+covers                        d-----
+gallery                       d-----
+licenses                      d-----
+packs                         d-----
+.nojekyll              0      -a----
+feed.json              5023   -a----
+gallery.json           9495   -a----
+index.html             6924   -a----
+LICENSE                35149  -a----
+RELEASE-NOTES.md       3515   -a----
+release.html           6924   -a----
+THIRD-PARTY-NOTICES.md 8588   -a----
+
+
+EXIT: 0
+
+Clone release-site gallery images: 17; thumbs: 17
 --- Stage4Harness run ---
 ===== LiveWall Stage 4 pack/update harness =====
 PASS  valid feed parses with two items
@@ -137,8 +199,9 @@ PASS  bundled archive contains pack.json and declared items only: open-animation
 PASS  bundled open-animation pack records CC BY 3.0 attribution
 PASS  bundled original packs record CC0 and include animated GIF content
 RESULT: ALL CHECKS PASSED (87 checks)
-Data directory kept for inspection: E:\AI\logs\stage5\clean-clone-harness-data-2\stage4
+Data directory kept for inspection: E:\AI\logs\stage5\clean-clone-harness-data\stage4
 EXIT: 0
+
 --- Stage3Harness run ---
 ===== LiveWall Stage 3 rule harness =====
 PASS  daily parser accepts comma and Chinese comma
@@ -207,6 +270,7 @@ PASS  legacy settings get safe Stage 3 defaults
 PASS  settings with a UTF-8 BOM remain readable
 RESULT: ALL CHECKS PASSED
 EXIT: 0
+
 --- Stage2Harness run ---
 PASS  required sample media present (png/jpg/gif/mp4)
 PASS  fresh library starts empty
@@ -280,6 +344,38 @@ PASS  SetPlaylistWallpapers adds selected items
 PASS  SetPlaylistWallpapers removes unchecked items
 PASS  default theme is dark
 PASS  theme setting persists
-Data directory kept for inspection: E:\AI\logs\stage5\clean-clone-harness-data-2\stage2
+Data directory kept for inspection: E:\AI\logs\stage5\clean-clone-harness-data\stage2
 RESULT: ALL CHECKS PASSED
 EXIT: 0
+
+--- GalleryHarness run ---
+PASS  pages gallery.json exists
+PASS  online gallery exposes 17 items
+PASS  every item records license, source and author
+PASS  catalog uses relative same-site asset URLs
+PASS  all 17 image files and thumbnails exist; images match declared size and SHA-256
+PASS  CC0 nature item is present
+PASS  Webb Cosmic Cliffs records NASA/ESA/CSA/STScI credit
+PASS  unsupported gallery schema is rejected
+PASS  invalid image SHA-256 is rejected
+PASS  duplicate gallery item id is rejected
+PASS  remote gallery cannot point an image at a local file
+PASS  remote gallery images must stay on the same site
+PASS  download imports an item with its title and official-gallery source
+PASS  imported item has a thumbnail and appears in the library
+PASS  second item downloads and imports
+PASS  duplicate request resolves to the existing library item
+PASS  imported item is found by SHA-256
+PASS  SHA-256 mismatch rejects a download before import
+PASS  rejected download did not add an item to the library
+RESULT: ALL CHECKS PASSED (19 checks)
+EXIT: 0
+
+--- Summary ---
+App Release build: exit 0
+Stage 4 RESULT: ALL CHECKS PASSED (87 checks)
+Stage 3 RESULT: ALL CHECKS PASSED (64 checks)
+Stage 2 RESULT: ALL CHECKS PASSED (68 checks)
+Gallery RESULT: ALL CHECKS PASSED (19 checks)
+Clone working tree after build/test (build outputs are ignored):
+Elapsed seconds: 70.2
