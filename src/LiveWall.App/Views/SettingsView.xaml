@@ -12,7 +12,7 @@
       <TextBlock Text="设置"
                  FontSize="26"
                  FontWeight="Bold" />
-      <TextBlock Text="调整外观、启动行为、全屏暂停和本地数据。"
+      <TextBlock Text="调整外观、启动行为、全屏暂停、更新源和本地数据。"
                  Margin="0,6,0,0"
                  FontSize="12.5"
                  Foreground="{DynamicResource Text2Brush}" />
@@ -109,6 +109,89 @@
                   </RadioButton>
                 </StackPanel>
               </Border>
+            </StackPanel>
+          </Grid>
+        </Border>
+
+        <Border Margin="0,14,0,0"
+                Padding="22"
+                Background="{DynamicResource SurfaceBrush}"
+                BorderBrush="{DynamicResource BorderBrush}"
+                BorderThickness="1"
+                CornerRadius="14">
+          <Grid>
+            <Grid.ColumnDefinitions>
+              <ColumnDefinition Width="Auto" />
+              <ColumnDefinition Width="*" />
+            </Grid.ColumnDefinitions>
+            <Border Width="38"
+                    Height="38"
+                    VerticalAlignment="Top"
+                    CornerRadius="10"
+                    Background="{DynamicResource AccentSoftBrush}">
+              <TextBlock Text="&#xE896;"
+                         FontFamily="Segoe MDL2 Assets"
+                         FontSize="17"
+                         Foreground="{DynamicResource AccentTextBrush}"
+                         HorizontalAlignment="Center"
+                         VerticalAlignment="Center" />
+            </Border>
+            <StackPanel Grid.Column="1" Margin="14,0,0,0">
+              <TextBlock Text="官方精选与更新源"
+                         FontSize="15"
+                         FontWeight="SemiBold" />
+              <TextBlock Text="留空时使用随程序提供的离线目录。也可以填写静态 feed.json 地址（HTTPS、HTTP 或本地文件）；不会使用账号，也不会连接自建服务器。"
+                         Margin="0,6,0,0"
+                         FontSize="12.5"
+                         LineHeight="20"
+                         Foreground="{DynamicResource Text2Brush}"
+                         TextWrapping="Wrap" />
+              <Grid Margin="0,13,0,0">
+                <Grid.ColumnDefinitions>
+                  <ColumnDefinition Width="*" />
+                  <ColumnDefinition Width="Auto" />
+                  <ColumnDefinition Width="Auto" />
+                </Grid.ColumnDefinitions>
+                <Border Background="{DynamicResource Surface2Brush}"
+                        BorderBrush="{DynamicResource BorderBrush}"
+                        BorderThickness="1"
+                        CornerRadius="8">
+                  <TextBox x:Name="OfficialFeedUrlBox"
+                           Style="{StaticResource PlainTextBox}"
+                           Height="38"
+                           AutomationProperties.AutomationId="OfficialFeedUrlBox"
+                           AutomationProperties.Name="官方精选更新源"
+                           TextChanged="OfficialFeedUrlBox_TextChanged" />
+                </Border>
+                <Button x:Name="SaveOfficialFeedUrlButton"
+                        Grid.Column="1"
+                        Margin="8,0,0,0"
+                        Style="{StaticResource SecondaryButton}"
+                        Height="38"
+                        Padding="13,0"
+                        FontSize="12"
+                        FontWeight="Normal"
+                        Content="保存更新源"
+                        AutomationProperties.AutomationId="SaveOfficialFeedUrlButton"
+                        Click="SaveOfficialFeedUrlButton_Click" />
+                <Button x:Name="ResetOfficialFeedUrlButton"
+                        Grid.Column="2"
+                        Margin="6,0,0,0"
+                        Style="{StaticResource GhostButton}"
+                        Height="38"
+                        Padding="12,0"
+                        FontSize="12"
+                        FontWeight="Normal"
+                        Content="恢复内置源"
+                        AutomationProperties.AutomationId="ResetOfficialFeedUrlButton"
+                        Click="ResetOfficialFeedUrlButton_Click" />
+              </Grid>
+              <TextBlock x:Name="OfficialFeedUrlStatusText"
+                         Margin="0,8,0,0"
+                         FontSize="11.5"
+                         Foreground="{DynamicResource Text3Brush}"
+                         TextWrapping="Wrap"
+                         Text="当前使用：内置离线目录" />
             </StackPanel>
           </Grid>
         </Border>
@@ -336,7 +419,7 @@
               <TextBlock Margin="0,6,0,0"
                          FontSize="12.5"
                          Foreground="{DynamicResource Text2Brush}"
-                         Text="版本 0.3.0 · 第 3 阶段：可日用核心闭环" />
+                          Text="版本 0.4.0 · 第 4 阶段：官方精选包与更新" />
               <TextBlock Margin="0,5,0,0"
                          FontSize="11.5"
                          Foreground="{DynamicResource Text3Brush}"
@@ -381,7 +464,7 @@
             </Border>
             <StackPanel Grid.Column="1" Margin="14,0,0,0">
               <StackPanel Orientation="Horizontal">
-                <TextBlock Text="更多桌面能力"
+                <TextBlock Text="后续发布准备"
                            FontSize="15"
                            FontWeight="SemiBold" />
                 <Border Margin="10,0,0,0"
@@ -400,7 +483,7 @@
                          LineHeight="21"
                          Foreground="{DynamicResource Text2Brush}"
                          TextWrapping="Wrap"
-                         Text="官方精选壁纸包、在线更新检查、便携版和安装包、更多视觉打磨将在后续阶段提供。" />
+                         Text="安装包与代码签名、更多视觉打磨、Windows 11/多显示器真机补测将在阶段 5 提供；官方精选与更新已在本阶段接入。" />
             </StackPanel>
           </Grid>
         </Border>

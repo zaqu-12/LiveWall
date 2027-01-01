@@ -3,6 +3,8 @@ using System.Collections.Generic;
 using System.IO;
 using System.Linq;
 using System.Reflection;
+using System.Runtime;
+using System.Runtime.InteropServices;
 using System.Windows;
 using System.Windows.Controls;
 using System.Windows.Input;
@@ -13,6 +15,7 @@ using LiveWall.App.Displays;
 using LiveWall.App.Playback;
 using LiveWall.Core;
 using LiveWall.Core.Models;
+using LiveWall.Core.Official;
 using LiveWall.Core.Services;
 using LiveWall.Core.Settings;
 using Microsoft.Win32;
@@ -28,6 +31,7 @@ namespace LiveWall.App
         private readonly SettingsService _settings;
         private readonly WallpaperPlaybackService _playback;
         private readonly ThemeManager _themes;
+        private readonly OfficialContentService _official;
         private WinForms.NotifyIcon _trayIcon;
         private WinForms.ContextMenuStrip _trayMenu;
         private WinForms.ToolStripMenuItem _trayPauseItem;
@@ -42,12 +46,16 @@ namespace LiveWall.App
         private string _selectedDisplayId;
         private string _nowBarDisplayId;
 
+        [DllImport("kernel32.dll", SetLastError = true)]
+        private static extern bool SetProcessWorkingSetSize(IntPtr processHandle, IntPtr minimumWorkingSetSize, IntPtr maximumWorkingSetSize);
+
         internal MainWindow(
             AppPaths paths,
             LibraryService library,
             SettingsService settings,
             WallpaperPlaybackService playback,
             ThemeManager themes,
+            OfficialContentService official,
             bool startHidden)
         {
             _paths = paths;
@@ -55,11 +63,13 @@ namespace LiveWall.App
             _settings = settings;
             _playback = playback;
             _themes = themes;
+            _official = official;
             InitializeComponent();
 
             NavLibrary.Checked += Nav_Checked;
             NavPlaylists.Checked += Nav_Checked;
             NavDisplays.Checked += Nav_Checked;
+            NavFeatured.Checked += Nav_Checked;
             NavSettings.Checked += Nav_Checked;
             _playback.StateChanged += Playback_StateChanged;
             SystemEvents.DisplaySettingsChanged += SystemEvents_DisplaySettingsChanged;
@@ -85,9 +95,15 @@ namespace LiveWall.App
         internal SettingsService Settings { get { return _settings; } }
         internal WallpaperPlaybackService Playback { get { return _playback; } }
         internal ThemeManager Themes { get { return _themes; } }
+        internal OfficialContentService Official { get { return _official; } }
         internal IReadOnlyList<DisplayDescriptor> Displays { get { return _displays; } }
         internal string SelectedDisplayId { get { return _selectedDisplayId; } }
         internal bool IsAutoStartEnabled { get { return StartupRegistration.IsEnabled(); } }
+
+        internal void OnOfficialFeedSourceChanged()
+        {
+            if (FeaturedPage != null) FeaturedPage.OnFeedSourceChanged();
+        }
 
         internal void ImportFromDialog()
         {
@@ -363,6 +379,34 @@ namespace LiveWall.App
             if (!IsVisible) Show();
             if (WindowState == WindowState.Minimized) WindowState = WindowState.Normal;
             Activate();
+            if (FeaturedPage.Visibility == Visibility.Visible) FeaturedPage.OnShown();
+        }
+
+        internal void CollectTemporaryMemory(string reason)
+        {
+            try
+            {
+                GCSettings.LargeObjectHeapCompactionMode = GCLargeObjectHeapCompactionMode.CompactOnce;
+                GC.Collect(GC.MaxGeneration, GCCollectionMode.Forced, true, true);
+                GC.WaitForPendingFinalizers();
+                GC.Collect(GC.MaxGeneration, GCCollectionMode.Forced, true, false);
+                System.Diagnostics.Process process = System.Diagnostics.Process.GetCurrentProcess();
+                bool trimmed = false;
+                if (string.Equals(reason, "close to tray", StringComparison.OrdinalIgnoreCase))
+                {
+                    // Once the window is hidden, paging out unused UI pages is a normal tray
+                    // optimization. Video playback continues and active pages fault back in.
+                    trimmed = SetProcessWorkingSetSize(process.Handle, new IntPtr(-1), new IntPtr(-1));
+                }
+                process.Refresh();
+                AppLog.Info("Memory maintenance after " + reason + ": managed heap "
+                    + (GC.GetTotalMemory(false) / 1048576.0).ToString("0.0") + " MB; working set "
+                    + (process.WorkingSet64 / 1048576.0).ToString("0.0") + " MB; trimmed=" + trimmed + ".");
+            }
+            catch (Exception ex)
+            {
+                AppLog.Warn("Temporary memory maintenance failed after " + reason + ": " + ex.Message);
+            }
         }
 
         internal void ExitApplication()
@@ -478,9 +522,12 @@ namespace LiveWall.App
             LibraryPage.Visibility = page == "Library" ? Visibility.Visible : Visibility.Collapsed;
             PlaylistsPage.Visibility = page == "Playlists" ? Visibility.Visible : Visibility.Collapsed;
             DisplaysPage.Visibility = page == "Displays" ? Visibility.Visible : Visibility.Collapsed;
+            FeaturedPage.Visibility = page == "Featured" ? Visibility.Visible : Visibility.Collapsed;
             SettingsPage.Visibility = page == "Settings" ? Visibility.Visible : Visibility.Collapsed;
+            if (page != "Featured") FeaturedPage.OnHidden();
             if (page == "Playlists") PlaylistsPage.RefreshAll();
             if (page == "Displays") DisplaysPage.RefreshAll();
+            if (page == "Featured") FeaturedPage.OnShown();
             if (page == "Settings")
             {
                 SettingsPage.RefreshThemeSelection();
@@ -628,6 +675,8 @@ namespace LiveWall.App
             }
             e.Cancel = true;
             Hide();
+            FeaturedPage.OnHidden();
+            CollectTemporaryMemory("close to tray");
             if (!_trayTipShown && _trayIcon != null)
             {
                 _trayTipShown = true;

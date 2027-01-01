@@ -1,0 +1,49 @@
+2027-01-01 12:14:20.652 [INFO] [T1] ===== LiveWall session start =====
+2027-01-01 12:14:20.654 [INFO] [T1] OS: Microsoft Windows NT 10.0.19045.0; CLR: 4.0.30319.42000; 64-bit process: True; logical CPUs: 8
+2027-01-01 12:14:20.654 [INFO] [T1] Process ID: 2372; executable: C:\Users\Bin\AppData\Local\LiveWall\Stage4Test\LiveWall.exe
+2027-01-01 12:14:20.654 [INFO] [T1] Data directory: E:\AI\logs\stage4\ui-data; log directory: E:\AI\logs\stage4\ui-data\Logs
+2027-01-01 12:14:20.656 [INFO] [T1] Monitors: \\.\DISPLAY1 primary=True bounds=(0,0) 1920x1080
+2027-01-01 12:14:20.659 [INFO] [T1] Settings loaded. Theme mode: Dark
+2027-01-01 12:14:20.661 [INFO] [T1] Theme applied: mode=Dark; effective=Dark
+2027-01-01 12:14:21.065 [INFO] [T1] Library initialized. Wallpapers: 0; playlists: 0
+2027-01-01 12:14:21.262 [INFO] [T1] Tray icon created.
+2027-01-01 12:14:21.308 [INFO] [T1] Showing page: Library
+2027-01-01 12:14:21.308 [INFO] [T1] Main window initialized. Library items: 0; displays: 1; startup visibility: window
+2027-01-01 12:14:21.407 [INFO] [T1] Main window Show() called.
+2027-01-01 12:14:36.507 [INFO] [T1] Showing page: Featured
+2027-01-01 12:14:36.541 [INFO] [T1] Official catalog checked. Packs: 3; usedCache: False; appLatest: 0.4.0; source: feed
+2027-01-01 12:15:14.717 [INFO] [T1] Imported wallpaper '极光山脉' as bd2fda535d8b141f8704f304f0ae41709caed525e92055fb05626c70d06e85f6.png
+2027-01-01 12:15:14.864 [INFO] [T1] Imported wallpaper '海面晨光' as e654bb60af4281e56a569a35db47f91c01b61827ef7ff50f9e12f026018f0f16.jpg
+2027-01-01 12:15:14.997 [INFO] [T1] Imported wallpaper '晨雾山谷' as 514e7290dd824d4daf740e5195353e475cfe313b851dcc2138845e2c18ab1e27.jpg
+2027-01-01 12:15:15.046 [INFO] [T1] Official pack installed: originals-horizons 1.0.0; imported=3; duplicates=0; cache=False
+2027-01-01 12:15:15.067 [INFO] [T1] Official pack UI import completed: originals-horizons 1.0.0; imported=3; duplicates=0; updated=False; cached=False
+2027-01-01 12:15:21.399 [INFO] [T1] Showing page: Library
+2027-01-01 12:15:27.486 [INFO] [T1] Showing page: Featured
+2027-01-01 12:15:29.279 [INFO] [T1] Official pack installed: originals-horizons 1.0.0; imported=0; duplicates=3; cache=True
+2027-01-01 12:15:29.284 [INFO] [T1] Official pack UI import completed: originals-horizons 1.0.0; imported=0; duplicates=3; updated=False; cached=True
+2027-01-01 12:15:35.978 [INFO] [T1] Imported wallpaper '流光' as 55d704a7f64936db703e2563b02fbca8cb496eb869829fdc5bbb2cee019de7e6.gif
+2027-01-01 12:15:36.082 [INFO] [T1] Imported wallpaper '霓虹潮汐' as 1bb65dc5002b17d1b18ea88a1fb3296ef0dedeee926ac38e0c8330951fbd04da.gif
+2027-01-01 12:15:36.093 [INFO] [T1] Official pack installed: originals-motion 1.0.0; imported=2; duplicates=0; cache=False
+2027-01-01 12:15:36.161 [INFO] [T1] Official pack UI import completed: originals-motion 1.0.0; imported=2; duplicates=0; updated=False; cached=False
+2027-01-01 12:15:41.063 [INFO] [T1] Imported wallpaper '大雄兔·1080p' as e131ad42621442758a3acb899bfbdfeeab0b40c7e2f7c7e66683f58a09a99aee.mp4
+2027-01-01 12:15:41.111 [INFO] [T1] WebM container metadata used for 'E:\AI\logs\stage4\ui-data\Library\6b2afedd9fa041fdff5d9e1d6d909c393268669005041c572abcc5923c939c58.webm': 640x360 @ 30 fps, 10000 ms.
+2027-01-01 12:15:41.559 [INFO] [T1] Imported wallpaper '大雄兔·轻量' as 6b2afedd9fa041fdff5d9e1d6d909c393268669005041c572abcc5923c939c58.webm
+2027-01-01 12:15:41.571 [INFO] [T1] Official pack installed: open-animation-bunny 1.0.0; imported=2; duplicates=0; cache=False
+2027-01-01 12:15:41.688 [INFO] [T1] Official pack UI import completed: open-animation-bunny 1.0.0; imported=2; duplicates=0; updated=False; cached=False
+2027-01-01 12:15:57.981 [INFO] [T1] Showing page: Settings
+2027-01-01 12:16:05.621 [INFO] [T1] Showing page: Featured
+2027-01-01 12:16:05.632 [INFO] [T1] Official catalog checked. Packs: 1; usedCache: False; appLatest: 0.5.0; source: feed
+2027-01-01 12:16:41.316 [INFO] [T1] Imported wallpaper '第一张' as d5e93b442bdc622dbdb381a8fd52ba2823e9a5946c1fe2fba2faedb928cd47b3.png
+2027-01-01 12:16:41.408 [INFO] [T1] Imported wallpaper '第二张' as 89a644c649b397a934328bb28583dddbf51d20c4f6bc2d3008afc522720c8ced.jpg
+2027-01-01 12:16:41.437 [INFO] [T1] Official pack installed: motion-demo 1.1.0; imported=2; duplicates=0; cache=False
+2027-01-01 12:16:41.513 [INFO] [T1] Official pack UI import completed: motion-demo 1.1.0; imported=2; duplicates=0; updated=False; cached=False
+2027-01-01 12:16:48.392 [INFO] [T1] Opened app download page: http://127.0.0.1:8765/release.html
+2027-01-01 12:17:10.481 [INFO] [T1] Showing page: Settings
+2027-01-01 12:17:13.963 [INFO] [T1] Showing page: Featured
+2027-01-01 12:17:13.983 [INFO] [T1] Official catalog checked. Packs: 3; usedCache: False; appLatest: 0.4.0; source: feed
+2027-01-01 12:17:21.486 [INFO] [T1] Opened app download page: file:///C:/Users/Bin/AppData/Local/LiveWall/Stage4Test/OfficialFeed/release.html
+2027-01-01 12:18:49.019 [INFO] [T1] Showing page: Settings
+2027-01-01 12:18:50.080 [INFO] [T1] Exit requested by user.
+2027-01-01 12:18:50.095 [INFO] [T1] Playback service disposed.
+2027-01-01 12:18:50.097 [INFO] [T1] Application exiting. Exit code: 0; startupCompleted: True
+2027-01-01 12:18:50.097 [INFO] [T1] ===== LiveWall session end =====

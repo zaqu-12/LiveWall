@@ -28,6 +28,7 @@ namespace LiveWall.App.Views
             FilterVideo.Checked += Filter_Checked;
             FilterImage.Checked += Filter_Checked;
             FilterGif.Checked += Filter_Checked;
+            FilterOfficial.Checked += Filter_Checked;
             SortRecentOption.Checked += SortOption_Checked;
             SortNameOption.Checked += SortOption_Checked;
             SortPopup.PlacementTarget = SortButton;
@@ -79,6 +80,7 @@ namespace LiveWall.App.Views
                     || Contains(item.Source, term));
             }
             if (kind.HasValue) query = query.Where(item => item.Kind == kind.Value);
+            if (FilterOfficial.IsChecked == true) query = query.Where(item => item.IsOfficial);
             var ordered = _sortByName
                 ? query.OrderBy(item => item.Title, StringComparer.CurrentCultureIgnoreCase).ThenByDescending(item => item.ImportedAt)
                 : query.OrderByDescending(item => item.ImportedAt).ThenBy(item => item.Title, StringComparer.CurrentCultureIgnoreCase);
@@ -111,6 +113,7 @@ namespace LiveWall.App.Views
             FilterVideo.Content = "视频  " + Main.Library.Wallpapers.Count(i => i.Kind == MediaKind.Video);
             FilterImage.Content = "图片  " + Main.Library.Wallpapers.Count(i => i.Kind == MediaKind.Image);
             FilterGif.Content = "GIF  " + Main.Library.Wallpapers.Count(i => i.Kind == MediaKind.Gif);
+            FilterOfficial.Content = "官方  " + Main.Library.Wallpapers.Count(i => i.IsOfficial);
         }
 
         private static bool Contains(string value, string term)

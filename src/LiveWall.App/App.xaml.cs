@@ -6,6 +6,7 @@ using System.Windows;
 using System.Windows.Threading;
 using LiveWall.App.Playback;
 using LiveWall.Core;
+using LiveWall.Core.Official;
 using LiveWall.Core.Services;
 using LiveWall.Core.Settings;
 using WinForms = System.Windows.Forms;
@@ -81,7 +82,8 @@ namespace LiveWall.App
                 AppLog.Info("Library initialized. Wallpapers: " + Library.Wallpapers.Count + "; playlists: " + Library.GetPlaylists().Count);
 
                 Playback = new WallpaperPlaybackService(Dispatcher, Library, Settings);
-                _mainWindow = new MainWindow(Paths, Library, Settings, Playback, Themes, options.AutoStart);
+                var official = new OfficialContentService(Paths, Library);
+                _mainWindow = new MainWindow(Paths, Library, Settings, Playback, Themes, official, options.AutoStart);
                 MainWindow = _mainWindow;
                 if (!options.AutoStart) _mainWindow.Show();
                 _startupCompleted = true;

@@ -1,0 +1,74 @@
+PASS  required sample media present (png/jpg/gif/mp4)
+PASS  fresh library starts empty
+Import summary: imported=5, duplicates=1, failures=2
+  duplicate: sample-image-1-copy.png
+  failure: corrupt-video.mp4 => 无法解析视频文件。
+  failure: unsupported.txt => 不支持的文件类型：.txt
+PASS  all supported non-duplicate files imported
+PASS  duplicate copy skipped and reported
+PASS  corrupt video and unsupported text reported as failures
+PASS  unsupported file reason is clear
+PASS  library count matches imports
+PASS  managed copy exists: 6b2afedd9fa041fdff5d9e1d6d909c393268669005041c572abcc5923c939c58.webm
+PASS  thumbnail exists: sample-video
+PASS  dimensions read: sample-video
+PASS  size/source recorded: sample-video
+PASS  video duration read: sample-video (10000 ms)
+PASS  video frame rate read: sample-video (30)
+PASS  WebM frame rate parsed as 30 fps (stored 30)
+PASS  WebM frame rate label is 30 fps
+PASS  sha256 stored: sample-video
+PASS  managed copy exists: e131ad42621442758a3acb899bfbdfeeab0b40c7e2f7c7e66683f58a09a99aee.mp4
+PASS  thumbnail exists: sample-video
+PASS  dimensions read: sample-video
+PASS  size/source recorded: sample-video
+PASS  video duration read: sample-video (10000 ms)
+PASS  video frame rate read: sample-video (60)
+PASS  MP4 frame rate normalized to 60 fps (stored 60)
+PASS  MP4 frame rate label is 60 fps
+PASS  sha256 stored: sample-video
+PASS  managed copy exists: 55d704a7f64936db703e2563b02fbca8cb496eb869829fdc5bbb2cee019de7e6.gif
+PASS  thumbnail exists: sample-animation
+PASS  dimensions read: sample-animation
+PASS  size/source recorded: sample-animation
+PASS  gif duration read: sample-animation (1440 ms)
+PASS  sha256 stored: sample-animation
+PASS  managed copy exists: d9817303e02efb5e04cfcf5d0c98c460a3ad479ea1f4d6b170ecf02db788ef07.jpg
+PASS  thumbnail exists: sample-image-2
+PASS  dimensions read: sample-image-2
+PASS  size/source recorded: sample-image-2
+PASS  sha256 stored: sample-image-2
+PASS  managed copy exists: 3bfef96516f4a8d34a6748b94236c28505fbf0dbfcceaa7e28e879729308b60a.png
+PASS  thumbnail exists: sample-image-1
+PASS  dimensions read: sample-image-1
+PASS  size/source recorded: sample-image-1
+PASS  sha256 stored: sample-image-1
+PASS  managed files survive deleting original files
+PASS  library persists after restart
+PASS  wallpaper metadata persists after restart
+PASS  re-importing existing library yields no imports
+PASS  re-importing existing library reports duplicates
+PASS  fresh library has no playlists
+PASS  two playlists created
+PASS  playlist names are trimmed
+PASS  duplicate playlist name rejected
+PASS  empty playlist name rejected
+PASS  three distinct wallpapers added to playlist
+PASS  playlist item count persisted
+PASS  playlist rename persisted
+PASS  playlist item removal persisted
+PASS  removed item absent from playlist
+PASS  wallpaper can belong to multiple playlists
+PASS  playlist membership can be adjusted
+PASS  playlist deletion persisted
+PASS  wallpaper deletion updates library
+PASS  wallpaper deletion removes managed file
+PASS  wallpaper deletion removes thumbnail
+PASS  wallpaper deletion cascades playlist items
+PASS  playlist count updates after wallpaper deletion
+PASS  SetPlaylistWallpapers adds selected items
+PASS  SetPlaylistWallpapers removes unchecked items
+PASS  default theme is dark
+PASS  theme setting persists
+Data directory kept for inspection: E:\AI\logs\stage4\stage2-regression-data
+RESULT: ALL CHECKS PASSED

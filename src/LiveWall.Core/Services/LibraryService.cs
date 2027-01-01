@@ -5,6 +5,7 @@ using System.Linq;
 using System.Security.Cryptography;
 using LiveWall.Core.Importing;
 using LiveWall.Core.Models;
+using LiveWall.Core.Official;
 
 namespace LiveWall.Core.Services
 {
@@ -104,7 +105,68 @@ namespace LiveWall.Core.Services
             return result;
         }
 
-        private void ImportOne(string sourceFile, ImportResult result, HashSet<string> importedHashes)
+        /// <summary>
+        /// Imports the files of a verified official pack with manifest titles and a pack source.
+        /// If any file fails, newly imported items are removed so the operation is all-or-nothing.
+        /// Existing duplicates are left untouched.
+        /// </summary>
+        public ImportResult ImportOfficialPackFiles(string packName, IEnumerable<OfficialPackImportFile> files)
+        {
+            if (files == null) throw new ArgumentNullException("files");
+            var result = new ImportResult();
+            var importedHashes = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
+            string sourceLabel = "官方精选 · " + (string.IsNullOrWhiteSpace(packName) ? "未命名壁纸包" : packName.Trim());
+
+            foreach (OfficialPackImportFile file in files)
+            {
+                if (file == null || string.IsNullOrWhiteSpace(file.FilePath))
+                {
+                    result.Failures.Add(new ImportFailure(file == null ? "(null)" : file.FilePath, "壁纸包内的文件路径为空。"));
+                    continue;
+                }
+                string path;
+                try { path = Path.GetFullPath(file.FilePath); }
+                catch (Exception ex)
+                {
+                    result.Failures.Add(new ImportFailure(file.FilePath, "文件路径无效：" + ex.Message));
+                    continue;
+                }
+                if (!File.Exists(path))
+                {
+                    result.Failures.Add(new ImportFailure(path, "壁纸包解压后的文件不存在。"));
+                    continue;
+                }
+                ImportOne(path, result, importedHashes, file.Title, sourceLabel);
+            }
+
+            if (result.FailureCount > 0)
+            {
+                // Roll back only items created by this call. Files that were already in the library
+                // are reported as duplicates and remain exactly as they were before the pack attempt.
+                foreach (WallpaperItem item in result.Imported.ToList())
+                {
+                    try { DeleteWallpaper(item); }
+                    catch (Exception ex) { AppLog.Error("Rolling back official pack item '" + item.Title + "' failed", ex); }
+                }
+                result.Imported.Clear();
+                AppLog.Warn("Official pack import rolled back; failures=" + result.FailureCount + ". " + result.Failures[0].Reason);
+                return result;
+            }
+
+            if (result.ImportedCount > 0)
+            {
+                ReloadWallpapers();
+                RaiseLibraryChanged();
+            }
+            return result;
+        }
+
+        private void ImportOne(
+            string sourceFile,
+            ImportResult result,
+            HashSet<string> importedHashes,
+            string titleOverride = null,
+            string sourceOverride = null)
         {
             string extension = Path.GetExtension(sourceFile);
             MediaKind kind;
@@ -136,7 +198,9 @@ namespace LiveWall.Core.Services
                 File.Copy(sourceFile, copiedFile, true);
                 MediaInfo mediaInfo = MediaMetadataReader.Read(copiedFile, kind, thumbnailPath);
 
-                string title = Path.GetFileNameWithoutExtension(sourceFile);
+                string title = string.IsNullOrWhiteSpace(titleOverride)
+                    ? Path.GetFileNameWithoutExtension(sourceFile)
+                    : titleOverride.Trim();
                 if (string.IsNullOrWhiteSpace(title)) title = "未命名壁纸";
                 var item = new WallpaperItem
                 {
@@ -155,7 +219,7 @@ namespace LiveWall.Core.Services
                     ImportedAt = DateTime.Now,
                     ThumbnailFile = thumbnailFileName,
                     ThumbnailPath = thumbnailPath,
-                    Source = "本地导入"
+                    Source = string.IsNullOrWhiteSpace(sourceOverride) ? "本地导入" : sourceOverride
                 };
 
                 try

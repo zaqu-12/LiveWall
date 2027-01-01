@@ -26,6 +26,11 @@ namespace LiveWall.Core.Models
         public string ThumbnailPath { get; set; }
         public string Source { get; set; }
 
+        public bool IsOfficial
+        {
+            get { return !string.IsNullOrEmpty(Source) && Source.StartsWith("官方精选", StringComparison.Ordinal); }
+        }
+
         public event PropertyChangedEventHandler PropertyChanged;
 
         public bool IsSelected

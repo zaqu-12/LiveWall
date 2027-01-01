@@ -1,0 +1,11 @@
+LiveWall Stage 4 official static feed - SHA-256 inventory
+Generated: 2027-01-01 12:45:38 (local)
+
+1ee8e2dce39659f336b7f5d057a06ff5c285049dec9fb1b52a7e4db9bf2d1665  4816  feed.json
+48714856550fbffcd4f8e88daa1d8a41bbcb2f597f9e1cd7d33a16fe531f3ae2  3602  release.html
+51dffe4d526a959065124ddb67cd342599b87c1a5ec881419d73d02a02cea812  26115  covers\originals-horizons.jpg
+c7b26989cd656008836e71c1e0d156fc88293b2c7b1b7ba494ab7db9a10af73d  19838  covers\originals-motion.jpg
+8da53fd080aaf6c12d8bb599e2f44d81d38aa4909969571eeb644937a8388395  20661  covers\open-animation-bunny.jpg
+a07aedb0b8059a1b44b829b9665747adc6ae49450675061057d5cc7ff46a2812  235873  packs\originals-horizons-1.0.0.zip
+fc004e9381a61f01790744ea7c9e9be8a983af5a3be00d3a2590dc723f17278d  1207311  packs\originals-motion-1.0.0.zip
+d61d3221f43d140ab996a0e5babf50809f84d5f3842cec7a4a3b1a1173233a94  6288961  packs\open-animation-bunny-1.0.0.zip

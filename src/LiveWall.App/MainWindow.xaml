@@ -133,16 +133,14 @@
 
           <RadioButton x:Name="NavFeatured"
                        GroupName="MainNav"
-                       IsEnabled="False"
                        Style="{StaticResource NavRadioButton}"
                        Tag="Featured"
                        AutomationProperties.AutomationId="NavFeatured"
-                       AutomationProperties.Name="官方精选（即将推出）">
+                       AutomationProperties.Name="官方精选">
             <Grid>
               <Grid.ColumnDefinitions>
                 <ColumnDefinition Width="Auto" />
                 <ColumnDefinition Width="*" />
-                <ColumnDefinition Width="Auto" />
               </Grid.ColumnDefinitions>
               <TextBlock Text="&#xE734;"
                          FontFamily="Segoe MDL2 Assets"
@@ -152,16 +150,6 @@
                          Text="官方精选"
                          Margin="12,0,0,0"
                          VerticalAlignment="Center" />
-              <Border Grid.Column="2"
-                      BorderBrush="{DynamicResource BorderStrongBrush}"
-                      BorderThickness="1"
-                      CornerRadius="7"
-                      Padding="6,2"
-                      VerticalAlignment="Center">
-                <TextBlock Text="即将推出"
-                           FontSize="10"
-                           Foreground="{DynamicResource Text3Brush}" />
-              </Border>
             </Grid>
           </RadioButton>
         </StackPanel>
@@ -195,7 +183,7 @@
                      Margin="12,0,12,0"
                      FontSize="11"
                      Foreground="{DynamicResource Text3Brush}" />
-          <TextBlock Text="v0.3.0 · 第 3 阶段"
+          <TextBlock Text="v0.4.0 · 第 4 阶段"
                      Margin="12,4,12,0"
                      FontSize="11"
                      Foreground="{DynamicResource Text3Brush}" />
@@ -213,6 +201,7 @@
         <views:LibraryView x:Name="LibraryPage" />
         <views:PlaylistsView x:Name="PlaylistsPage" Visibility="Collapsed" />
         <views:DisplaysView x:Name="DisplaysPage" Visibility="Collapsed" />
+        <views:FeaturedView x:Name="FeaturedPage" Visibility="Collapsed" />
         <views:SettingsView x:Name="SettingsPage" Visibility="Collapsed" />
       </Grid>
 

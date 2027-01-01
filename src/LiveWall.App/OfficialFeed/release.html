@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LiveWall 0.4.0 · 下载与更新说明</title>
+  <style>
+    :root { color-scheme: dark; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; min-height: 100vh; padding: 56px 24px;
+      background: radial-gradient(circle at 20% 10%, #15324c 0, #0b1626 42%, #070d17 100%);
+      color: #e9f0fa; font-family: "Microsoft YaHei UI", "Segoe UI", sans-serif;
+    }
+    main { max-width: 820px; margin: 0 auto; }
+    .brand { display: flex; align-items: center; gap: 14px; color: #9bc8ff; font-weight: 600; }
+    .mark { width: 42px; height: 42px; border-radius: 13px; display: grid; place-items: center;
+      background: linear-gradient(135deg, #4ea7ff, #7164ff); color: white; font-size: 20px; }
+    h1 { margin: 34px 0 10px; font-size: 40px; line-height: 1.2; }
+    .lead { margin: 0; color: #a9bbd1; font-size: 16px; line-height: 1.8; }
+    .card { margin-top: 30px; padding: 26px 28px; border-radius: 18px;
+      border: 1px solid rgba(151, 185, 226, .18); background: rgba(15, 28, 47, .82); }
+    h2 { margin: 0 0 14px; font-size: 19px; }
+    ul { margin: 0; padding-left: 22px; color: #cddaea; line-height: 1.9; }
+    .pill { display: inline-block; margin-bottom: 12px; padding: 5px 11px; border-radius: 99px;
+      color: #8ed8c7; background: rgba(67, 193, 164, .12); font-size: 12px; }
+    .download { display: inline-block; margin-top: 8px; padding: 12px 20px; border-radius: 10px;
+      background: #3f95f5; color: #061321; font-weight: 700; text-decoration: none; }
+    .muted { margin-top: 20px; color: #8da2bb; font-size: 13px; line-height: 1.8; }
+    code { color: #a7cdff; }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="brand"><span class="mark">▶</span> LiveWall</div>
+    <h1>0.4.0 · 官方精选与更新</h1>
+    <p class="lead">当前页面是随程序提供的离线下载页示例。官方内容与应用更新都使用静态清单，不需要账号，也没有后端服务器。</p>
+
+    <section class="card">
+      <span class="pill">第 4 阶段 · 验收版本</span>
+      <h2>本版本内容</h2>
+      <ul>
+        <li>官方精选页面：内置 3 个原创或明确授权的壁纸包，共 7 张壁纸。</li>
+        <li>下载前核对清单，下载后校验整个壁纸包与每个文件的 SHA-256。</li>
+        <li>校验失败、未声明的压缩包条目或导入失败时不会留下半成品。</li>
+        <li>已验证的壁纸包保存在本地缓存，断网时仍可重新导入。</li>
+        <li>支持检查程序更新、查看版本说明并打开下载页；不会静默安装。</li>
+        <li>整体保留第 3 阶段的多显示器设置、轮换、全屏暂停、托盘和开机自启动能力。</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>获取 LiveWall 0.4.0</h2>
+      <p class="lead">本阶段交付的是免安装便携版。请使用验收交付包中的 <code>LiveWall-Stage4-win64.zip</code>；解压后运行 <code>LiveWall.exe</code>。</p>
+      <p class="muted">正式公网下载地址、安装包和代码签名将在第 5 阶段发布准备时配置。本页不提供静默安装或自动覆盖程序的下载。</p>
+    </section>
+
+    <p class="muted">官方壁纸包素材说明：原创壁纸由本项目脚本生成并以 CC0 1.0 贡献；《大雄兔》片段 © 2008 Blender Foundation，CC BY 3.0，转码来源 Test-Videos.co.uk。完整说明见应用目录中的 THIRD-PARTY-NOTICES.md。</p>
+  </main>
+</body>
+</html>

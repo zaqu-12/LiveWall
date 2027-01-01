@@ -118,6 +118,11 @@
                          GroupName="LibraryType"
                          Style="{StaticResource FilterRadioButton}"
                          AutomationProperties.AutomationId="FilterGif" />
+            <RadioButton x:Name="FilterOfficial"
+                         Content="官方"
+                         GroupName="LibraryType"
+                         Style="{StaticResource FilterRadioButton}"
+                         AutomationProperties.AutomationId="FilterOfficial" />
           </StackPanel>
         </Border>
 
@@ -238,6 +243,19 @@
                                    FontSize="10"
                                    Foreground="#FFFFFF" />
                       </StackPanel>
+                    </Border>
+                    <Border HorizontalAlignment="Left"
+                            VerticalAlignment="Top"
+                            Margin="8,8,0,0"
+                            Padding="7,3"
+                            Background="{DynamicResource AccentSoftBrush}"
+                            BorderBrush="{DynamicResource AccentBorderBrush}"
+                            BorderThickness="1"
+                            CornerRadius="6"
+                            Visibility="{Binding IsOfficial, Converter={StaticResource BoolToVisibility}}">
+                      <TextBlock Text="官方"
+                                 FontSize="10"
+                                 Foreground="{DynamicResource AccentTextBrush}" />
                     </Border>
                   </Grid>
                   <TextBlock Text="{Binding Title}"

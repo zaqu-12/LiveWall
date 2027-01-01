@@ -17,9 +17,9 @@
     <AssemblyTitle>LiveWall</AssemblyTitle>
     <Product>LiveWall</Product>
     <Description>Windows 桌面动态壁纸</Description>
-    <Version>0.3.0</Version>
-    <AssemblyVersion>0.3.0.0</AssemblyVersion>
-    <FileVersion>0.3.0.0</FileVersion>
+    <Version>0.4.0</Version>
+    <AssemblyVersion>0.4.0.0</AssemblyVersion>
+    <FileVersion>0.4.0.0</FileVersion>
   </PropertyGroup>
   <ItemGroup>
     <ProjectReference Include="..\LiveWall.Core\LiveWall.Core.csproj" />
@@ -30,5 +30,8 @@
   </ItemGroup>
   <ItemGroup>
     <Resource Include="Assets\livewall.ico" />
+    <Content Include="OfficialFeed\**\*">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
   </ItemGroup>
 </Project>

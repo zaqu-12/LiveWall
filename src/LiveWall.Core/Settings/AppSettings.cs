@@ -25,12 +25,16 @@ namespace LiveWall.Core.Settings
         [DataMember(Name = "selectedDisplayId")]
         public string SelectedDisplayId { get; set; }
 
+        [DataMember(Name = "officialFeedUrl")]
+        public string OfficialFeedUrl { get; set; }
+
         public AppSettings()
         {
             Theme = "Dark";
             FullscreenPauseModeName = "AffectedDisplay";
             Displays = new List<DisplaySettings>();
             SelectedDisplayId = string.Empty;
+            OfficialFeedUrl = string.Empty;
         }
     }
 }

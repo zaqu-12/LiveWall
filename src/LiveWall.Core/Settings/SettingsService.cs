@@ -45,6 +45,11 @@ namespace LiveWall.Core.Settings
             get { return Settings.Displays; }
         }
 
+        public string OfficialFeedUrl
+        {
+            get { return Settings.OfficialFeedUrl ?? string.Empty; }
+        }
+
         public void Load()
         {
             Settings = new AppSettings();
@@ -85,6 +90,12 @@ namespace LiveWall.Core.Settings
         public void SetSelectedDisplay(string monitorId)
         {
             Settings.SelectedDisplayId = monitorId ?? string.Empty;
+            Save();
+        }
+
+        public void SetOfficialFeedUrl(string url)
+        {
+            Settings.OfficialFeedUrl = (url ?? string.Empty).Trim();
             Save();
         }
 
@@ -182,6 +193,7 @@ namespace LiveWall.Core.Settings
             }
             Settings.Displays = unique;
             Settings.SelectedDisplayId = Settings.SelectedDisplayId ?? string.Empty;
+            Settings.OfficialFeedUrl = Settings.OfficialFeedUrl ?? string.Empty;
         }
     }
 }

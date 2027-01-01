@@ -1,7 +1,9 @@
 using System;
 using System.Windows;
 using System.Windows.Controls;
+using LiveWall.App.Dialogs;
 using LiveWall.Core.Models;
+using LiveWall.Core.Official;
 using LiveWall.Core.Settings;
 
 namespace LiveWall.App.Views
@@ -37,6 +39,7 @@ namespace LiveWall.App.Views
             RefreshThemeSelection();
             RefreshPauseSelection();
             RefreshStartupSelection();
+            RefreshOfficialFeedUrlSetting();
         }
 
         internal void RefreshThemeSelection()
@@ -76,6 +79,74 @@ namespace LiveWall.App.Views
             _syncing = true;
             AutoStartCheck.IsChecked = Main.IsAutoStartEnabled;
             _syncing = false;
+        }
+
+        internal void RefreshOfficialFeedUrlSetting()
+        {
+            if (!_ready || Main == null) return;
+            string url = Main.Settings.OfficialFeedUrl ?? string.Empty;
+            if (!string.Equals(OfficialFeedUrlBox.Text, url, StringComparison.Ordinal))
+            {
+                OfficialFeedUrlBox.Text = url;
+            }
+            UpdateOfficialFeedUrlStatus(url.Length == 0 ? "当前使用：内置离线目录（随程序提供）" : "当前使用：" + url);
+        }
+
+        private void UpdateOfficialFeedUrlStatus(string text)
+        {
+            OfficialFeedUrlStatusText.Text = text;
+            OfficialFeedUrlStatusText.SetResourceReference(
+                TextBlock.ForegroundProperty,
+                text.StartsWith("当前使用", StringComparison.Ordinal) ? "Text3Brush" : "AccentTextBrush");
+        }
+
+        private void OfficialFeedUrlBox_TextChanged(object sender, TextChangedEventArgs e)
+        {
+            if (!_ready || Main == null) return;
+            string current = Main.Settings.OfficialFeedUrl ?? string.Empty;
+            string typed = (OfficialFeedUrlBox.Text ?? string.Empty).Trim();
+            if (string.Equals(typed, current, StringComparison.OrdinalIgnoreCase))
+            {
+                UpdateOfficialFeedUrlStatus(current.Length == 0 ? "当前使用：内置离线目录（随程序提供）" : "当前使用：" + current);
+            }
+            else
+            {
+                UpdateOfficialFeedUrlStatus("有未保存的更改。保存后请到“官方精选”重新检查更新。");
+            }
+        }
+
+        private void SaveOfficialFeedUrlButton_Click(object sender, RoutedEventArgs e)
+        {
+            string typed = (OfficialFeedUrlBox.Text ?? string.Empty).Trim();
+            string stored = string.Empty;
+            if (typed.Length > 0)
+            {
+                try
+                {
+                    Uri uri = OfficialFeedValidator.NormalizeFeedUri(typed);
+                    stored = uri.IsFile ? uri.LocalPath : uri.AbsoluteUri;
+                }
+                catch (Exception ex)
+                {
+                    MessageDialog.ShowError(Main, "更新源无效", ex.Message);
+                    return;
+                }
+            }
+            Main.Settings.SetOfficialFeedUrl(stored);
+            if (!string.Equals(OfficialFeedUrlBox.Text, stored, StringComparison.Ordinal))
+            {
+                OfficialFeedUrlBox.Text = stored;
+            }
+            Main.OnOfficialFeedSourceChanged();
+            UpdateOfficialFeedUrlStatus("已保存：" + (stored.Length == 0 ? "内置离线目录" : stored) + "。请到“官方精选”重新检查更新。");
+        }
+
+        private void ResetOfficialFeedUrlButton_Click(object sender, RoutedEventArgs e)
+        {
+            Main.Settings.SetOfficialFeedUrl(string.Empty);
+            if (!string.IsNullOrEmpty(OfficialFeedUrlBox.Text)) OfficialFeedUrlBox.Text = string.Empty;
+            Main.OnOfficialFeedSourceChanged();
+            UpdateOfficialFeedUrlStatus("已恢复：内置离线目录（随程序提供）。请到“官方精选”重新检查更新。");
         }
 
         private void PauseMode_Checked(object sender, RoutedEventArgs e)

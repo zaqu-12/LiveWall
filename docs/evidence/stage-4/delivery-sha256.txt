@@ -1,0 +1,17 @@
+LiveWall Stage 4 final delivery - SHA-256 inventory
+Recorded: 2027-01-01 12:45:38 (local)
+
+ZIP SHA-256:  bb77be0cf156342859febeb9721ed3a1253508dabbfc4fb9c582cbd6cbc7b7ec
+ZIP bytes:    67224264
+ZIP entries:  454 (450 files + 4 directory entries)
+
+c610a3c17e14e44ae3c884be29b811872550be0be23c2d5878e3d811892c796c     330752  LiveWall.exe
+6fb04514acdca119869abf004918573db5c5491c038be1d9a8bf9b1a52aab36e     113152  LiveWall.Core.dll
+051099983b896673909e01a1f631b6652abb88da95c9f06f3efef4be033091fa        174  LiveWall.exe.config
+f9023c2a37641a1abce0352dc6ae868961278fe81e0f8a46db7dcbfebc229f8e       8563  README.md
+037ff968e9dc739c9f045b57d09d8e75af19b1b079f6f1b7d08e38d362928800       6593  THIRD-PARTY-NOTICES.md
+1ee8e2dce39659f336b7f5d057a06ff5c285049dec9fb1b52a7e4db9bf2d1665       4816  OfficialFeed\feed.json
+48714856550fbffcd4f8e88daa1d8a41bbcb2f597f9e1cd7d33a16fe531f3ae2       3602  OfficialFeed\release.html
+a07aedb0b8059a1b44b829b9665747adc6ae49450675061057d5cc7ff46a2812     235873  OfficialFeed\packs\originals-horizons-1.0.0.zip
+fc004e9381a61f01790744ea7c9e9be8a983af5a3be00d3a2590dc723f17278d    1207311  OfficialFeed\packs\originals-motion-1.0.0.zip
+d61d3221f43d140ab996a0e5babf50809f84d5f3842cec7a4a3b1a1173233a94    6288961  OfficialFeed\packs\open-animation-bunny-1.0.0.zip

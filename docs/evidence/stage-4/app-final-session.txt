@@ -1,0 +1,290 @@
+2027-01-01 12:19:47.654 [INFO] [T1] ===== LiveWall session start =====
+2027-01-01 12:19:47.655 [INFO] [T1] OS: Microsoft Windows NT 10.0.19045.0; CLR: 4.0.30319.42000; 64-bit process: True; logical CPUs: 8
+2027-01-01 12:19:47.655 [INFO] [T1] Process ID: 548; executable: C:\Users\Bin\AppData\Local\LiveWall\Stage4Test\LiveWall.exe
+2027-01-01 12:19:47.655 [INFO] [T1] Data directory: E:\AI\logs\stage4\ui-final-data; log directory: E:\AI\logs\stage4\ui-final-data\Logs
+2027-01-01 12:19:47.656 [INFO] [T1] Monitors: \\.\DISPLAY1 primary=True bounds=(0,0) 1920x1080
+2027-01-01 12:19:47.660 [INFO] [T1] Settings loaded. Theme mode: Dark
+2027-01-01 12:19:47.661 [INFO] [T1] Theme applied: mode=Dark; effective=Dark
+2027-01-01 12:19:47.996 [INFO] [T1] Library initialized. Wallpapers: 0; playlists: 0
+2027-01-01 12:19:48.157 [INFO] [T1] Tray icon created.
+2027-01-01 12:19:48.201 [INFO] [T1] Showing page: Library
+2027-01-01 12:19:48.201 [INFO] [T1] Main window initialized. Library items: 0; displays: 1; startup visibility: window
+2027-01-01 12:19:48.315 [INFO] [T1] Main window Show() called.
+2027-01-01 12:19:58.390 [INFO] [T1] Showing page: Featured
+2027-01-01 12:19:58.421 [INFO] [T1] Official catalog checked. Packs: 3; usedCache: False; appLatest: 0.4.0; source: feed
+2027-01-01 12:20:01.991 [INFO] [T1] Imported wallpaper '极光山脉' as bd2fda535d8b141f8704f304f0ae41709caed525e92055fb05626c70d06e85f6.png
+2027-01-01 12:20:02.109 [INFO] [T1] Imported wallpaper '海面晨光' as e654bb60af4281e56a569a35db47f91c01b61827ef7ff50f9e12f026018f0f16.jpg
+2027-01-01 12:20:02.225 [INFO] [T1] Imported wallpaper '晨雾山谷' as 514e7290dd824d4daf740e5195353e475cfe313b851dcc2138845e2c18ab1e27.jpg
+2027-01-01 12:20:02.251 [INFO] [T1] Official pack installed: originals-horizons 1.0.0; imported=3; duplicates=0; cache=False
+2027-01-01 12:20:02.271 [INFO] [T1] Official pack UI import completed: originals-horizons 1.0.0; imported=3; duplicates=0; updated=False; cached=False
+2027-01-01 12:20:06.368 [INFO] [T1] Imported wallpaper '流光' as 55d704a7f64936db703e2563b02fbca8cb496eb869829fdc5bbb2cee019de7e6.gif
+2027-01-01 12:20:06.467 [INFO] [T1] Imported wallpaper '霓虹潮汐' as 1bb65dc5002b17d1b18ea88a1fb3296ef0dedeee926ac38e0c8330951fbd04da.gif
+2027-01-01 12:20:06.494 [INFO] [T1] Official pack installed: originals-motion 1.0.0; imported=2; duplicates=0; cache=False
+2027-01-01 12:20:06.545 [INFO] [T1] Official pack UI import completed: originals-motion 1.0.0; imported=2; duplicates=0; updated=False; cached=False
+2027-01-01 12:20:11.428 [INFO] [T1] Imported wallpaper '大雄兔·1080p' as e131ad42621442758a3acb899bfbdfeeab0b40c7e2f7c7e66683f58a09a99aee.mp4
+2027-01-01 12:20:11.467 [INFO] [T1] WebM container metadata used for 'E:\AI\logs\stage4\ui-final-data\Library\6b2afedd9fa041fdff5d9e1d6d909c393268669005041c572abcc5923c939c58.webm': 640x360 @ 30 fps, 10000 ms.
+2027-01-01 12:20:11.937 [INFO] [T1] Imported wallpaper '大雄兔·轻量' as 6b2afedd9fa041fdff5d9e1d6d909c393268669005041c572abcc5923c939c58.webm
+2027-01-01 12:20:11.946 [INFO] [T1] Official pack installed: open-animation-bunny 1.0.0; imported=2; duplicates=0; cache=False
+2027-01-01 12:20:12.031 [INFO] [T1] Official pack UI import completed: open-animation-bunny 1.0.0; imported=2; duplicates=0; updated=False; cached=False
+2027-01-01 12:20:46.721 [INFO] [T1] Showing page: Library
+2027-01-01 12:21:21.181 [INFO] [T1] Showing page: Settings
+2027-01-01 12:21:56.907 [INFO] [T1] Showing page: Library
+2027-01-01 12:22:00.136 [INFO] [T1] Applying wallpaper '大雄兔·1080p' (Video) to 主显示器: E:\AI\logs\stage4\ui-final-data\Library\e131ad42621442758a3acb899bfbdfeeab0b40c7e2f7c7e66683f58a09a99aee.mp4
+2027-01-01 12:22:00.149 [INFO] [T1] LibVLC core initialized.
+2027-01-01 12:22:00.406 [INFO] [T1] Desktop video attached: progman=0x68076A, workerW=0x30C06E8, messages=0x052C(0xD,0x1)->ret=0x1,lastErr=0; hostHwnd=0x1C1B053C; bounds=(0,0) 1920x1080
+2027-01-01 12:22:00.408 [INFO] [T1] Video playback requested on 主显示器: state=NothingSpecial; length=0ms; screen=(0,0) 1920x1080; scale=Fill; speed=1x
+2027-01-01 12:22:00.410 [INFO] [T1] Wallpaper playback started on 主显示器: 大雄兔·1080p
+2027-01-01 12:22:00.433 [INFO] [T1] Player state changed on 主显示器: NothingSpecial -> Playing
+2027-01-01 12:22:05.680 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=4651ms; length=10000ms; paused=False; host=0x1C1B053C
+2027-01-01 12:22:10.930 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=9804ms; length=10000ms; paused=False; host=0x1C1B053C
+2027-01-01 12:22:16.181 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=5401ms; length=10000ms; paused=False; host=0x1C1B053C
+2027-01-01 12:22:21.434 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=401ms; length=10000ms; paused=False; host=0x1C1B053C
+2027-01-01 12:22:26.687 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=5902ms; length=10000ms; paused=False; host=0x1C1B053C
+2027-01-01 12:22:31.935 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=1151ms; length=10000ms; paused=False; host=0x1C1B053C
+2027-01-01 12:22:37.188 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=6400ms; length=10000ms; paused=False; host=0x1C1B053C
+2027-01-01 12:22:42.435 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=1651ms; length=10000ms; paused=False; host=0x1C1B053C
+2027-01-01 12:22:44.358 [INFO] [T1] Main window closed to tray.
+2027-01-01 12:22:47.687 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=6900ms; length=10000ms; paused=False; host=0x1C1B053C
+2027-01-01 12:22:52.934 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=2151ms; length=10000ms; paused=False; host=0x1C1B053C
+2027-01-01 12:22:58.194 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=7151ms; length=10000ms; paused=False; host=0x1C1B053C
+2027-01-01 12:23:03.441 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=2400ms; length=10000ms; paused=False; host=0x1C1B053C
+2027-01-01 12:23:08.682 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=7650ms; length=10000ms; paused=False; host=0x1C1B053C
+2027-01-01 12:23:13.934 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=2902ms; length=10000ms; paused=False; host=0x1C1B053C
+2027-01-01 12:23:19.179 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=7902ms; length=10000ms; paused=False; host=0x1C1B053C
+2027-01-01 12:23:24.434 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=3400ms; length=10000ms; paused=False; host=0x1C1B053C
+2027-01-01 12:23:29.688 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=8651ms; length=10000ms; paused=False; host=0x1C1B053C
+2027-01-01 12:23:34.932 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=3652ms; length=10000ms; paused=False; host=0x1C1B053C
+2027-01-01 12:23:40.197 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=9200ms; length=10000ms; paused=False; host=0x1C1B053C
+2027-01-01 12:23:45.445 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=4400ms; length=10000ms; paused=False; host=0x1C1B053C
+2027-01-01 12:23:50.696 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=9500ms; length=10000ms; paused=False; host=0x1C1B053C
+2027-01-01 12:23:55.954 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=4902ms; length=10000ms; paused=False; host=0x1C1B053C
+2027-01-01 12:24:01.196 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=9906ms; length=10000ms; paused=False; host=0x1C1B053C
+2027-01-01 12:24:06.447 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=5400ms; length=10000ms; paused=False; host=0x1C1B053C
+2027-01-01 12:24:11.696 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=400ms; length=10000ms; paused=False; host=0x1C1B053C
+2027-01-01 12:24:16.958 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=5651ms; length=10000ms; paused=False; host=0x1C1B053C
+2027-01-01 12:24:22.196 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=901ms; length=10000ms; paused=False; host=0x1C1B053C
+2027-01-01 12:24:27.446 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=5901ms; length=10000ms; paused=False; host=0x1C1B053C
+2027-01-01 12:24:32.697 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=1400ms; length=10000ms; paused=False; host=0x1C1B053C
+2027-01-01 12:24:37.959 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=6650ms; length=10000ms; paused=False; host=0x1C1B053C
+2027-01-01 12:24:43.196 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=1651ms; length=10000ms; paused=False; host=0x1C1B053C
+2027-01-01 12:24:48.450 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=7150ms; length=10000ms; paused=False; host=0x1C1B053C
+2027-01-01 12:24:53.696 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=2400ms; length=10000ms; paused=False; host=0x1C1B053C
+2027-01-01 12:24:58.966 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=7650ms; length=10000ms; paused=False; host=0x1C1B053C
+2027-01-01 12:25:04.234 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=2900ms; length=10000ms; paused=False; host=0x1C1B053C
+2027-01-01 12:25:09.480 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=8151ms; length=10000ms; paused=False; host=0x1C1B053C
+2027-01-01 12:25:14.731 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=3401ms; length=10000ms; paused=False; host=0x1C1B053C
+2027-01-01 12:25:19.980 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=8650ms; length=10000ms; paused=False; host=0x1C1B053C
+2027-01-01 12:25:25.234 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=3900ms; length=10000ms; paused=False; host=0x1C1B053C
+2027-01-01 12:25:30.479 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=8900ms; length=10000ms; paused=False; host=0x1C1B053C
+2027-01-01 12:25:35.736 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=3902ms; length=10000ms; paused=False; host=0x1C1B053C
+2027-01-01 12:25:40.979 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=9503ms; length=10000ms; paused=False; host=0x1C1B053C
+2027-01-01 12:25:46.228 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=4402ms; length=10000ms; paused=False; host=0x1C1B053C
+2027-01-01 12:25:51.477 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=9901ms; length=10000ms; paused=False; host=0x1C1B053C
+2027-01-01 12:25:56.729 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=5152ms; length=10000ms; paused=False; host=0x1C1B053C
+2027-01-01 12:26:01.979 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=402ms; length=10000ms; paused=False; host=0x1C1B053C
+2027-01-01 12:26:07.228 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=5651ms; length=10000ms; paused=False; host=0x1C1B053C
+2027-01-01 12:26:12.478 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=900ms; length=10000ms; paused=False; host=0x1C1B053C
+2027-01-01 12:26:17.727 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=5901ms; length=10000ms; paused=False; host=0x1C1B053C
+2027-01-01 12:26:22.980 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=1400ms; length=10000ms; paused=False; host=0x1C1B053C
+2027-01-01 12:26:28.233 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=6650ms; length=10000ms; paused=False; host=0x1C1B053C
+2027-01-01 12:26:33.477 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=1901ms; length=10000ms; paused=False; host=0x1C1B053C
+2027-01-01 12:26:38.734 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=7151ms; length=10000ms; paused=False; host=0x1C1B053C
+2027-01-01 12:26:43.980 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=2401ms; length=10000ms; paused=False; host=0x1C1B053C
+2027-01-01 12:26:49.229 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=7402ms; length=10000ms; paused=False; host=0x1C1B053C
+2027-01-01 12:26:54.477 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=2652ms; length=10000ms; paused=False; host=0x1C1B053C
+2027-01-01 12:26:59.074 [INFO] [T1] Main window restored by a second launch request.
+2027-01-01 12:26:59.734 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=7901ms; length=10000ms; paused=False; host=0x1C1B053C
+2027-01-01 12:27:04.979 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=3151ms; length=10000ms; paused=False; host=0x1C1B053C
+2027-01-01 12:27:06.244 [INFO] [T1] Showing page: Settings
+2027-01-01 12:27:07.205 [INFO] [T1] Exit requested by user.
+2027-01-01 12:27:07.327 [INFO] [T1] Original Windows wallpaper reapplied after playback stopped: E:\Bin\Pictures\Saved Pictures\20230731170726527.jpg
+2027-01-01 12:27:07.389 [INFO] [T1] Playback service disposed.
+2027-01-01 12:27:07.390 [INFO] [T1] Application exiting. Exit code: 0; startupCompleted: True
+2027-01-01 12:27:07.390 [INFO] [T1] ===== LiveWall session end =====
+2027-01-01 12:27:19.382 [INFO] [T1] ===== LiveWall session start =====
+2027-01-01 12:27:19.383 [INFO] [T1] OS: Microsoft Windows NT 10.0.19045.0; CLR: 4.0.30319.42000; 64-bit process: True; logical CPUs: 8
+2027-01-01 12:27:19.383 [INFO] [T1] Process ID: 18696; executable: C:\Users\Bin\AppData\Local\LiveWall\Stage4Test\LiveWall.exe
+2027-01-01 12:27:19.383 [INFO] [T1] Data directory: E:\AI\logs\stage4\ui-final-data; log directory: E:\AI\logs\stage4\ui-final-data\Logs
+2027-01-01 12:27:19.384 [INFO] [T1] Monitors: \\.\DISPLAY1 primary=True bounds=(0,0) 1920x1080
+2027-01-01 12:27:19.419 [INFO] [T1] Settings loaded. Theme mode: Dark
+2027-01-01 12:27:19.420 [INFO] [T1] Theme applied: mode=Dark; effective=Dark
+2027-01-01 12:27:19.536 [INFO] [T1] Library initialized. Wallpapers: 7; playlists: 0
+2027-01-01 12:27:19.711 [INFO] [T1] Tray icon created.
+2027-01-01 12:27:19.721 [INFO] [T1] Applying wallpaper '大雄兔·1080p' (Video) to 主显示器: E:\AI\logs\stage4\ui-final-data\Library\e131ad42621442758a3acb899bfbdfeeab0b40c7e2f7c7e66683f58a09a99aee.mp4
+2027-01-01 12:27:19.732 [INFO] [T1] LibVLC core initialized.
+2027-01-01 12:27:19.964 [INFO] [T1] Desktop video attached: progman=0x68076A, workerW=0x30C06E8, messages=0x052C(0xD,0x1)->ret=0x1,lastErr=0; hostHwnd=0xF30168; bounds=(0,0) 1920x1080
+2027-01-01 12:27:19.966 [INFO] [T1] Video playback requested on 主显示器: state=NothingSpecial; length=0ms; screen=(0,0) 1920x1080; scale=Fill; speed=1x
+2027-01-01 12:27:19.984 [INFO] [T1] Wallpaper playback started on 主显示器: 大雄兔·1080p
+2027-01-01 12:27:20.027 [INFO] [T1] Showing page: Library
+2027-01-01 12:27:20.027 [INFO] [T1] Main window initialized. Library items: 7; displays: 1; startup visibility: window
+2027-01-01 12:27:20.149 [INFO] [T1] Main window Show() called.
+2027-01-01 12:27:20.782 [INFO] [T1] Player state changed on 主显示器: NothingSpecial -> Playing
+2027-01-01 12:27:25.278 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=4902ms; length=10000ms; paused=False; host=0xF30168
+2027-01-01 12:27:30.552 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=9801ms; length=10000ms; paused=False; host=0xF30168
+2027-01-01 12:27:35.795 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=5151ms; length=10000ms; paused=False; host=0xF30168
+2027-01-01 12:27:41.059 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=651ms; length=10000ms; paused=False; host=0xF30168
+2027-01-01 12:27:45.070 [INFO] [T1] Showing page: Featured
+2027-01-01 12:27:45.098 [INFO] [T1] Official catalog checked. Packs: 3; usedCache: False; appLatest: 0.4.0; source: feed
+2027-01-01 12:27:46.313 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=5901ms; length=10000ms; paused=False; host=0xF30168
+2027-01-01 12:27:51.559 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=1152ms; length=10000ms; paused=False; host=0xF30168
+2027-01-01 12:27:56.807 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=6403ms; length=10000ms; paused=False; host=0xF30168
+2027-01-01 12:28:02.054 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=1650ms; length=10000ms; paused=False; host=0xF30168
+2027-01-01 12:28:07.311 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=6652ms; length=10000ms; paused=False; host=0xF30168
+2027-01-01 12:28:12.555 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=1902ms; length=10000ms; paused=False; host=0xF30168
+2027-01-01 12:28:17.811 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=7402ms; length=10000ms; paused=False; host=0xF30168
+2027-01-01 12:28:23.055 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=2651ms; length=10000ms; paused=False; host=0xF30168
+2027-01-01 12:28:27.411 [INFO] [T1] Showing page: Library
+2027-01-01 12:28:28.314 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=7651ms; length=10000ms; paused=False; host=0xF30168
+2027-01-01 12:28:33.557 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=2903ms; length=10000ms; paused=False; host=0xF30168
+2027-01-01 12:28:38.815 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=8400ms; length=10000ms; paused=False; host=0xF30168
+2027-01-01 12:28:44.056 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=3400ms; length=10000ms; paused=False; host=0xF30168
+2027-01-01 12:28:49.318 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=8401ms; length=10000ms; paused=False; host=0xF30168
+2027-01-01 12:28:54.554 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=3900ms; length=10000ms; paused=False; host=0xF30168
+2027-01-01 12:28:59.815 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=9301ms; length=10000ms; paused=False; host=0xF30168
+2027-01-01 12:29:05.058 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=4402ms; length=10000ms; paused=False; host=0xF30168
+2027-01-01 12:29:10.314 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=9801ms; length=10000ms; paused=False; host=0xF30168
+2027-01-01 12:29:15.555 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=4901ms; length=10000ms; paused=False; host=0xF30168
+2027-01-01 12:29:20.805 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=9901ms; length=10000ms; paused=False; host=0xF30168
+2027-01-01 12:29:21.120 [INFO] [T1] Showing page: Settings
+2027-01-01 12:29:22.072 [INFO] [T1] Exit requested by user.
+2027-01-01 12:29:22.193 [INFO] [T1] Original Windows wallpaper reapplied after playback stopped: E:\Bin\Pictures\Saved Pictures\20230731170726527.jpg
+2027-01-01 12:29:22.256 [INFO] [T1] Playback service disposed.
+2027-01-01 12:29:22.257 [INFO] [T1] Application exiting. Exit code: 0; startupCompleted: True
+2027-01-01 12:29:22.257 [INFO] [T1] ===== LiveWall session end =====
+2027-01-01 12:29:43.435 [INFO] [T1] ===== LiveWall session start =====
+2027-01-01 12:29:43.437 [INFO] [T1] OS: Microsoft Windows NT 10.0.19045.0; CLR: 4.0.30319.42000; 64-bit process: True; logical CPUs: 8
+2027-01-01 12:29:43.437 [INFO] [T1] Process ID: 12880; executable: C:\Users\Bin\AppData\Local\LiveWall\Stage4Test\LiveWall.exe
+2027-01-01 12:29:43.437 [INFO] [T1] Data directory: E:\AI\logs\stage4\ui-final-data; log directory: E:\AI\logs\stage4\ui-final-data\Logs
+2027-01-01 12:29:43.438 [INFO] [T1] Monitors: \\.\DISPLAY1 primary=True bounds=(0,0) 1920x1080
+2027-01-01 12:29:43.474 [INFO] [T1] Settings loaded. Theme mode: Dark
+2027-01-01 12:29:43.475 [INFO] [T1] Theme applied: mode=Dark; effective=Dark
+2027-01-01 12:29:43.592 [INFO] [T1] Library initialized. Wallpapers: 7; playlists: 0
+2027-01-01 12:29:43.769 [INFO] [T1] Tray icon created.
+2027-01-01 12:29:43.780 [INFO] [T1] Applying wallpaper '大雄兔·1080p' (Video) to 主显示器: E:\AI\logs\stage4\ui-final-data\Library\e131ad42621442758a3acb899bfbdfeeab0b40c7e2f7c7e66683f58a09a99aee.mp4
+2027-01-01 12:29:43.792 [INFO] [T1] LibVLC core initialized.
+2027-01-01 12:29:44.049 [INFO] [T1] Desktop video attached: progman=0x68076A, workerW=0x30C06E8, messages=0x052C(0xD,0x1)->ret=0x1,lastErr=0; hostHwnd=0x18504D8; bounds=(0,0) 1920x1080
+2027-01-01 12:29:44.052 [INFO] [T1] Video playback requested on 主显示器: state=NothingSpecial; length=0ms; screen=(0,0) 1920x1080; scale=Fill; speed=1x
+2027-01-01 12:29:44.059 [INFO] [T1] Wallpaper playback started on 主显示器: 大雄兔·1080p
+2027-01-01 12:29:44.108 [INFO] [T1] Showing page: Library
+2027-01-01 12:29:44.108 [INFO] [T1] Main window initialized. Library items: 7; displays: 1; startup visibility: window
+2027-01-01 12:29:44.247 [INFO] [T1] Main window Show() called.
+2027-01-01 12:29:44.860 [INFO] [T1] Player state changed on 主显示器: NothingSpecial -> Playing
+2027-01-01 12:29:49.355 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=4652ms; length=10000ms; paused=False; host=0x18504D8
+2027-01-01 12:29:54.605 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=9902ms; length=10000ms; paused=False; host=0x18504D8
+2027-01-01 12:29:59.852 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=5400ms; length=10000ms; paused=False; host=0x18504D8
+2027-01-01 12:30:05.112 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=650ms; length=10000ms; paused=False; host=0x18504D8
+2027-01-01 12:30:10.360 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=5903ms; length=10000ms; paused=False; host=0x18504D8
+2027-01-01 12:30:15.604 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=1152ms; length=10000ms; paused=False; host=0x18504D8
+2027-01-01 12:30:19.344 [INFO] [T1] Showing page: Featured
+2027-01-01 12:30:19.371 [INFO] [T1] Official catalog checked. Packs: 3; usedCache: False; appLatest: 0.4.0; source: feed
+2027-01-01 12:30:20.994 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=6401ms; length=10000ms; paused=False; host=0x18504D8
+2027-01-01 12:30:26.246 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=1651ms; length=10000ms; paused=False; host=0x18504D8
+2027-01-01 12:30:31.496 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=6901ms; length=10000ms; paused=False; host=0x18504D8
+2027-01-01 12:30:36.753 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=2152ms; length=10000ms; paused=False; host=0x18504D8
+2027-01-01 12:30:41.519 [INFO] [T1] Showing page: Library
+2027-01-01 12:30:42.000 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=7402ms; length=10000ms; paused=False; host=0x18504D8
+2027-01-01 12:30:47.243 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=2651ms; length=10000ms; paused=False; host=0x18504D8
+2027-01-01 12:30:52.494 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=7901ms; length=10000ms; paused=False; host=0x18504D8
+2027-01-01 12:30:57.752 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=2903ms; length=10000ms; paused=False; host=0x18504D8
+2027-01-01 12:31:00.133 [INFO] [T1] Memory maintenance after close to tray: managed heap 4.4 MB; working set 563.4 MB.
+2027-01-01 12:31:00.144 [INFO] [T1] Main window closed to tray.
+2027-01-01 12:31:02.995 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=8419ms; length=10000ms; paused=False; host=0x18504D8
+2027-01-01 12:31:08.248 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=3402ms; length=10000ms; paused=False; host=0x18504D8
+2027-01-01 12:31:13.494 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=8900ms; length=10000ms; paused=False; host=0x18504D8
+2027-01-01 12:31:18.755 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=4150ms; length=10000ms; paused=False; host=0x18504D8
+2027-01-01 12:31:23.992 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=9201ms; length=10000ms; paused=False; host=0x18504D8
+2027-01-01 12:31:29.245 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=4152ms; length=10000ms; paused=False; host=0x18504D8
+2027-01-01 12:31:34.496 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=9803ms; length=10000ms; paused=False; host=0x18504D8
+2027-01-01 12:31:39.745 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=4900ms; length=10000ms; paused=False; host=0x18504D8
+2027-01-01 12:31:44.994 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=9802ms; length=10000ms; paused=False; host=0x18504D8
+2027-01-01 12:31:45.028 [INFO] [T1] Main window restored by a second launch request.
+2027-01-01 12:31:49.853 [INFO] [T1] Showing page: Settings
+2027-01-01 12:31:50.243 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=5401ms; length=10000ms; paused=False; host=0x18504D8
+2027-01-01 12:31:50.812 [INFO] [T1] Exit requested by user.
+2027-01-01 12:31:50.929 [INFO] [T1] Original Windows wallpaper reapplied after playback stopped: E:\Bin\Pictures\Saved Pictures\20230731170726527.jpg
+2027-01-01 12:31:50.992 [INFO] [T1] Playback service disposed.
+2027-01-01 12:31:50.994 [INFO] [T1] Application exiting. Exit code: 0; startupCompleted: True
+2027-01-01 12:31:50.994 [INFO] [T1] ===== LiveWall session end =====
+2027-01-01 12:32:12.431 [INFO] [T1] ===== LiveWall session start =====
+2027-01-01 12:32:12.433 [INFO] [T1] OS: Microsoft Windows NT 10.0.19045.0; CLR: 4.0.30319.42000; 64-bit process: True; logical CPUs: 8
+2027-01-01 12:32:12.433 [INFO] [T1] Process ID: 18232; executable: C:\Users\Bin\AppData\Local\LiveWall\Stage4Test\LiveWall.exe
+2027-01-01 12:32:12.433 [INFO] [T1] Data directory: E:\AI\logs\stage4\ui-final-data; log directory: E:\AI\logs\stage4\ui-final-data\Logs
+2027-01-01 12:32:12.434 [INFO] [T1] Monitors: \\.\DISPLAY1 primary=True bounds=(0,0) 1920x1080
+2027-01-01 12:32:12.471 [INFO] [T1] Settings loaded. Theme mode: Dark
+2027-01-01 12:32:12.473 [INFO] [T1] Theme applied: mode=Dark; effective=Dark
+2027-01-01 12:32:12.590 [INFO] [T1] Library initialized. Wallpapers: 7; playlists: 0
+2027-01-01 12:32:12.762 [INFO] [T1] Tray icon created.
+2027-01-01 12:32:12.772 [INFO] [T1] Applying wallpaper '大雄兔·1080p' (Video) to 主显示器: E:\AI\logs\stage4\ui-final-data\Library\e131ad42621442758a3acb899bfbdfeeab0b40c7e2f7c7e66683f58a09a99aee.mp4
+2027-01-01 12:32:12.783 [INFO] [T1] LibVLC core initialized.
+2027-01-01 12:32:13.015 [INFO] [T1] Desktop video attached: progman=0x68076A, workerW=0x30C06E8, messages=0x052C(0xD,0x1)->ret=0x1,lastErr=0; hostHwnd=0x297050E; bounds=(0,0) 1920x1080
+2027-01-01 12:32:13.017 [INFO] [T1] Video playback requested on 主显示器: state=NothingSpecial; length=0ms; screen=(0,0) 1920x1080; scale=Fill; speed=1x
+2027-01-01 12:32:13.035 [INFO] [T1] Wallpaper playback started on 主显示器: 大雄兔·1080p
+2027-01-01 12:32:13.076 [INFO] [T1] Showing page: Library
+2027-01-01 12:32:13.076 [INFO] [T1] Main window initialized. Library items: 7; displays: 1; startup visibility: window
+2027-01-01 12:32:13.195 [INFO] [T1] Main window Show() called.
+2027-01-01 12:32:13.825 [INFO] [T1] Player state changed on 主显示器: NothingSpecial -> Playing
+2027-01-01 12:32:18.320 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=4652ms; length=10000ms; paused=False; host=0x297050E
+2027-01-01 12:32:21.649 [INFO] [T1] Showing page: Featured
+2027-01-01 12:32:21.678 [INFO] [T1] Official catalog checked. Packs: 3; usedCache: False; appLatest: 0.4.0; source: feed
+2027-01-01 12:32:23.571 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=9802ms; length=10000ms; paused=False; host=0x297050E
+2027-01-01 12:32:27.230 [INFO] [T1] Memory maintenance after close to tray: managed heap 4.6 MB; working set 9.4 MB; trimmed=True.
+2027-01-01 12:32:27.237 [INFO] [T1] Main window closed to tray.
+2027-01-01 12:32:28.821 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=5151ms; length=10000ms; paused=False; host=0x297050E
+2027-01-01 12:32:34.074 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=401ms; length=10000ms; paused=False; host=0x297050E
+2027-01-01 12:32:39.335 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=5902ms; length=10000ms; paused=False; host=0x297050E
+2027-01-01 12:32:44.588 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=902ms; length=10000ms; paused=False; host=0x297050E
+2027-01-01 12:32:49.837 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=6400ms; length=10000ms; paused=False; host=0x297050E
+2027-01-01 12:32:55.087 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=1650ms; length=10000ms; paused=False; host=0x297050E
+2027-01-01 12:33:00.337 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=6900ms; length=10000ms; paused=False; host=0x297050E
+2027-01-01 12:33:05.586 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=2151ms; length=10000ms; paused=False; host=0x297050E
+2027-01-01 12:33:10.837 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=7402ms; length=10000ms; paused=False; host=0x297050E
+2027-01-01 12:33:16.095 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=2650ms; length=10000ms; paused=False; host=0x297050E
+2027-01-01 12:33:21.337 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=7900ms; length=10000ms; paused=False; host=0x297050E
+2027-01-01 12:33:26.592 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=2903ms; length=10000ms; paused=False; host=0x297050E
+2027-01-01 12:33:31.839 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=8151ms; length=10000ms; paused=False; host=0x297050E
+2027-01-01 12:33:37.088 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=3402ms; length=10000ms; paused=False; host=0x297050E
+2027-01-01 12:33:42.342 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=8401ms; length=10000ms; paused=False; host=0x297050E
+2027-01-01 12:33:47.587 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=3901ms; length=10000ms; paused=False; host=0x297050E
+2027-01-01 12:33:52.837 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=9300ms; length=10000ms; paused=False; host=0x297050E
+2027-01-01 12:33:58.088 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=4402ms; length=10000ms; paused=False; host=0x297050E
+2027-01-01 12:34:03.338 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=9601ms; length=10000ms; paused=False; host=0x297050E
+2027-01-01 12:34:08.588 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=4901ms; length=10000ms; paused=False; host=0x297050E
+2027-01-01 12:34:13.839 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=9901ms; length=10000ms; paused=False; host=0x297050E
+2027-01-01 12:34:19.103 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=5152ms; length=10000ms; paused=False; host=0x297050E
+2027-01-01 12:34:24.352 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=651ms; length=10000ms; paused=False; host=0x297050E
+2027-01-01 12:34:29.612 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=5901ms; length=10000ms; paused=False; host=0x297050E
+2027-01-01 12:34:34.851 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=901ms; length=10000ms; paused=False; host=0x297050E
+2027-01-01 12:34:40.103 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=6401ms; length=10000ms; paused=False; host=0x297050E
+2027-01-01 12:34:45.360 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=1401ms; length=10000ms; paused=False; host=0x297050E
+2027-01-01 12:34:50.603 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=6651ms; length=10000ms; paused=False; host=0x297050E
+2027-01-01 12:34:55.857 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=1900ms; length=10000ms; paused=False; host=0x297050E
+2027-01-01 12:35:01.105 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=7150ms; length=10000ms; paused=False; host=0x297050E
+2027-01-01 12:35:06.353 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=2400ms; length=10000ms; paused=False; host=0x297050E
+2027-01-01 12:35:11.605 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=7650ms; length=10000ms; paused=False; host=0x297050E
+2027-01-01 12:35:16.854 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=2901ms; length=10000ms; paused=False; host=0x297050E
+2027-01-01 12:35:22.111 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=8151ms; length=10000ms; paused=False; host=0x297050E
+2027-01-01 12:35:27.352 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=3402ms; length=10000ms; paused=False; host=0x297050E
+2027-01-01 12:35:32.605 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=8651ms; length=10000ms; paused=False; host=0x297050E
+2027-01-01 12:35:37.853 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=3902ms; length=10000ms; paused=False; host=0x297050E
+2027-01-01 12:35:43.101 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=8900ms; length=10000ms; paused=False; host=0x297050E
+2027-01-01 12:35:48.360 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=4400ms; length=10000ms; paused=False; host=0x297050E
+2027-01-01 12:35:53.604 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=9501ms; length=10000ms; paused=False; host=0x297050E
+2027-01-01 12:35:58.857 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=4401ms; length=10000ms; paused=False; host=0x297050E
+2027-01-01 12:36:04.110 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=9910ms; length=10000ms; paused=False; host=0x297050E
+2027-01-01 12:36:09.359 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=5150ms; length=10000ms; paused=False; host=0x297050E
+2027-01-01 12:36:14.616 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=400ms; length=10000ms; paused=False; host=0x297050E
+2027-01-01 12:36:19.854 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=5650ms; length=10000ms; paused=False; host=0x297050E
+2027-01-01 12:36:25.112 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=901ms; length=10000ms; paused=False; host=0x297050E
+2027-01-01 12:36:29.231 [INFO] [T1] Main window restored by a second launch request.
+2027-01-01 12:36:30.353 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=5901ms; length=10000ms; paused=False; host=0x297050E
+2027-01-01 12:36:35.604 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=1400ms; length=10000ms; paused=False; host=0x297050E
+2027-01-01 12:36:36.868 [INFO] [T1] Official pack installed: originals-horizons 1.0.0; imported=0; duplicates=3; cache=True
+2027-01-01 12:36:36.940 [INFO] [T1] Memory maintenance after official pack import: managed heap 4.9 MB; working set 135.4 MB; trimmed=False.
+2027-01-01 12:36:36.940 [INFO] [T1] Official pack UI import completed: originals-horizons 1.0.0; imported=0; duplicates=3; updated=False; cached=True
+2027-01-01 12:36:40.854 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=6651ms; length=10000ms; paused=False; host=0x297050E
+2027-01-01 12:36:43.246 [INFO] [T1] Showing page: Settings
+2027-01-01 12:36:44.192 [INFO] [T1] Exit requested by user.
+2027-01-01 12:36:44.323 [INFO] [T1] Original Windows wallpaper reapplied after playback stopped: E:\Bin\Pictures\Saved Pictures\20230731170726527.jpg
+2027-01-01 12:36:44.390 [INFO] [T1] Playback service disposed.
+2027-01-01 12:36:44.392 [INFO] [T1] Application exiting. Exit code: 0; startupCompleted: True
+2027-01-01 12:36:44.392 [INFO] [T1] ===== LiveWall session end =====

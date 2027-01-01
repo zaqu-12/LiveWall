@@ -1,0 +1,90 @@
+===== LiveWall Stage 4 pack/update harness =====
+PASS  valid feed parses with two items
+PASS  relative package URL resolves against HTTPS feed
+PASS  relative cover URL resolves against HTTPS feed
+PASS  relative app download page resolves
+PASS  item SHA-256 is normalized lowercase
+PASS  feed with a UTF-8 BOM remains readable
+PASS  unsupported feed schema is rejected [不支持的官方精选目录版本：2。]
+PASS  invalid pack id is rejected [壁纸包标识无效，只允许小写字母、数字和连字符：Bad_ID]
+PASS  invalid package SHA-256 is rejected [壁纸包 demo-pack 的 SHA-256 无效。]
+PASS  path traversal item name is rejected [壁纸包 demo-pack 的第 1 个条目的文件名无效或格式不受支持：../evil.png]
+PASS  unsupported item extension is rejected [壁纸包 demo-pack 的第 1 个条目的文件名无效或格式不受支持：evil.exe]
+PASS  duplicate item file name is rejected [壁纸包 demo-pack中存在重复的文件名：极光测试.png]
+PASS  remote feed cannot point a package at a local file [壁纸包 demo-pack 的下载地址不能指向本机文件。]
+PASS  feed without app update information is rejected [官方精选目录缺少程序更新信息。]
+PASS  non-numeric app version is rejected [最新程序版本无效：0.5-beta]
+PASS  cover URL without a hash is rejected [壁纸包 demo-pack 的封面地址和哈希必须同时提供。]
+PASS  empty catalog is rejected [官方精选目录中没有壁纸包。]
+PASS  version comparison detects a newer app version
+PASS  equal versions with different component counts are not newer
+PASS  older version is not treated as an update
+PASS  invalid candidate version is not an update
+PASS  SHA-256 shape check works
+PASS  local path normalizes to a file feed URI
+PASS  file feed check succeeds without cache
+PASS  file feed resolves package URL to a local file URI
+PASS  cover downloads and matches its SHA-256
+PASS  verified cover is available from offline cache
+PASS  file feed package imports both items from a fresh download
+PASS  install progress reaches 100%
+PASS  manifest titles and official source are recorded in the library
+PASS  installed pack state records version and wallpaper ids
+PASS  same-version pack is installed and has no update
+PASS  verified package remains in offline cache
+PASS  staging directory is cleaned after install
+PASS  installed pack state survives service restart
+PASS  reinstalling same version uses cache and skips existing wallpapers
+PASS  reinstall does not duplicate library items
+PASS  missing pack asset is detected after manual deletion
+PASS  cached package can restore a deleted asset without network
+PASS  repaired pack is complete again
+PASS  HTTP feed downloads and resolves package URLs
+PASS  app update check reads latest version, notes target and download page
+PASS  cover cache is populated over HTTP
+PASS  HTTP package downloads, verifies and imports
+PASS  first HTTP pack version is recorded
+PASS  newer pack version is detected as an update
+PASS  pack update imports new items and skips unchanged items
+PASS  update adds new asset, keeps prior library item and records new version
+PASS  library keeps both items from old and new versions
+PASS  offline check falls back to validated cached catalog
+PASS  verified package cache installs without network and without state change
+PASS  offline cached install keeps latest installed version
+PASS  package with wrong outer SHA-256 is rejected [壁纸包 SHA-256 校验失败，已拒绝导入。]
+PASS  outer hash rejection explains SHA-256 failure
+PASS  outer hash failure leaves library, state and cache unchanged
+PASS  outer hash failure leaves no staging files
+PASS  package with a mismatched child file SHA-256 is rejected [壁纸包内文件 SHA-256 校验失败：child.png。]
+PASS  child hash rejection names the failing file check
+PASS  child hash failure does not import or record the pack
+PASS  child hash failure leaves no staging files
+PASS  package with an undeclared extra entry is rejected [壁纸包包含未在清单中声明的文件：unexpected.txt，已拒绝导入。]
+PASS  extra entry rejection explains the unsafe archive
+PASS  extra entry failure leaves library and state unchanged
+PASS  cover image with wrong SHA-256 is rejected [官方精选封面校验失败，已忽略该封面。]
+PASS  rejected cover is not cached
+PASS  pack whose media fails metadata import is rejected [壁纸包校验通过，但导入失败：bad.png（无法解析图片或 GIF 文件。）。未保留任何本次新增素材。]
+PASS  media import failure explains that the pack was not kept
+PASS  newly imported valid item is rolled back when a sibling file fails
+PASS  failed atomic import records neither install state nor installed pack file
+PASS  failed import never reports 100% completion
+PASS  failed import cleans staging
+PASS  verified package remains cached for diagnosis; it is not marked installed
+PASS  bundled feed.json exists
+PASS  bundled feed exposes 3 packs and 7 wallpapers
+PASS  bundled feed app version matches this Stage 4 build
+PASS  bundled feed download page file exists
+PASS  bundled package matches size and SHA-256: originals-horizons
+PASS  bundled cover matches SHA-256: originals-horizons
+PASS  bundled archive contains pack.json and declared items only: originals-horizons
+PASS  bundled package matches size and SHA-256: originals-motion
+PASS  bundled cover matches SHA-256: originals-motion
+PASS  bundled archive contains pack.json and declared items only: originals-motion
+PASS  bundled package matches size and SHA-256: open-animation-bunny
+PASS  bundled cover matches SHA-256: open-animation-bunny
+PASS  bundled archive contains pack.json and declared items only: open-animation-bunny
+PASS  bundled open-animation pack records CC BY 3.0 attribution
+PASS  bundled original packs record CC0 and include animated GIF content
+RESULT: ALL CHECKS PASSED (87 checks)
+Data directory kept for inspection: E:\AI\logs\stage4\harness-data
