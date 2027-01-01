@@ -219,20 +219,28 @@
 - **Windows 11、多显示器、不同 DPI/显卡未真机验证**；所有真机结果来自 Windows 10 22H2 单屏 1920×1080。不宣称这些环境已通过。
 - **未签名**：没有代码签名证书，SmartScreen 可能提示未知发布者；完整性依赖 HTTPS、静态清单 SHA-256 与 GitHub 仓库权限，没有独立发布者签名或证书固定。
 - **在线图库需要网络**：没有离线清单/缩略图缓存，也没有后台自动更新；离线或仅内置离线模式会让“在线图库”不可用，但已下载导入的壁纸仍可使用。图库按需下载失败会显示错误并保留库内已有素材。
-- **在线图库范围**：只包含 17 张静态 JPG/PNG；不含动态 WebM。图片缓存位于 `%LocalAppData%\LiveWall\GalleryCache`，清理后重新下载；缩略图由 WPF 直接从同一官方站点加载。
+- **在线图库范围**：当前包含 119 张静态 JPG（初始发布 17 张自然/宇宙，后续新增 102 张动漫/二次元、中国古风、科幻、机械、人物与风景）；不含动态 WebM。图片缓存位于 `%LocalAppData%\LiveWall\GalleryCache`，清理后重新下载；缩略图由 WPF 直接从同一官方站点加载。
 - **长跑范围**：2 小时长跑在未含图库的 FF7B 构建上完成；最终 CD3B 未重新做 2h 长跑（见第 7 节），不把它表述为 CD3B 的 2h 结果。
 - **未执行**：真实休眠/唤醒、Explorer 重启实测、物理显示器断开/热插拔、4K/多屏同时播放、从更早公开发行版升级（不存在）、静默自动更新（只打开下载页）。
 - **截图限制**：CUA 窗口截图对 LiveWall/GitHub Desktop 返回 `WINDOW_CHANGED`，未取得新的 1.0.0 截图；使用 UI Automation 核对记录、应用日志与旧阶段截图作证据，不绕过该限制。界面测试证据包括 `online-gallery-ui-session.txt`。
-- 官方内置内容保持 3 包/7 项，在线图库提供额外 17 张（首发在线内容）；程序更新仅打开下载页，不自动安装；壁纸包更新增量保留旧素材；无账号、云同步或官方内容后台。
+- 官方内置内容保持 3 包/7 项，在线图库当前提供 119 张（首发 17 张，后续扩充至 119 张）；程序更新仅打开下载页，不自动安装；壁纸包更新增量保留旧素材；无账号、云同步或官方内容后台。
 
 ## 13. 用户最终验收
 
 开发者已完成公开部署与最终发布验证（第 9 节）：
 
 1. 公开仓库 [https://github.com/zaqu-12/LiveWall](https://github.com/zaqu-12/LiveWall) 可访问，`main` 最终提交 `e846ace6449ebc9e1b49f2775ff779351889930e`，标签 `v1.0.0` 指向同一提交；GPL-3.0 LICENSE、完整源码、许可证、测试、文档与在线图库素材/署名公开。
-2. [GitHub Pages](https://zaqu-12.github.io/LiveWall/) 已部署；feed（3 官方包/7 项）、`gallery.json`（17 项）、17 张图片与 17 张缩略图返回 200 且哈希匹配；发布页与在线图库说明可访问，并提供 [GitHub Pages 备用下载](https://zaqu-12.github.io/LiveWall/release.html#pages-downloads)（安装包、便携 ZIP、校验清单，公网下载 SHA-256 与 Release 一致）。
+2. [GitHub Pages](https://zaqu-12.github.io/LiveWall/) 已部署；feed（3 官方包/7 项）、`gallery.json`（首发 17 项；后续扩充至 119 项，见第 14 节）、图片与缩略图返回 200 且哈希匹配；发布页与在线图库说明可访问，并提供 [GitHub Pages 备用下载](https://zaqu-12.github.io/LiveWall/release.html#pages-downloads)（安装包、便携 ZIP、校验清单，公网下载 SHA-256 与 Release 一致）。
 3. GitHub Release [v1.0.0](https://github.com/zaqu-12/LiveWall/releases/tag/v1.0.0) 已发布安装包、便携 ZIP 与 `SHA256SUMS.txt`；公网下载后的 SHA-256 与本地/清单一致。
 4. 最终安装版 `CD3B` 使用默认正式 Pages 源，在隔离测试数据上确认“官方精选”读取在线 feed（LiveWall 官方在线源、3 个包、版本 1.0.0），并在“在线图库”从正式公网加载 17 张卡片、下载 1,990,661 字节图片、SHA-256 校验、入库并设为桌面成功；日志 0 ERROR/0 WARN。
 5. 开发者已清理测试副本与测试数据，真实默认安装版保持最终 `CD3B`、真实用户壁纸库 21 项不变。
 
-**待用户最终验收**：请确认“第 5 阶段通过”或最终发布验收。**最终验收口径**：公网源码/许可证可见、Pages feed/发布页/在线图库可访问、Release 资产可下载且哈希匹配、应用内在线图库下载与设为桌面实测通过，并由用户确认。已知的范围限制（Windows 11/多显示器/真实休眠唤醒未验证、未签名、最终 CD3B 未重复 2 小时长跑、在线图库需要网络且仅含 17 张静态壁纸）见第 12 节，保留在验收结论中。
+**待用户最终验收**：请确认“第 5 阶段通过”或最终发布验收。**最终验收口径**：公网源码/许可证可见、Pages feed/发布页/在线图库可访问、Release 资产可下载且哈希匹配、应用内在线图库下载与设为桌面实测通过，并由用户确认。已知的范围限制（Windows 11/多显示器/真实休眠唤醒未验证、未签名、最终 CD3B 未重复 2 小时长跑、在线图库需要网络且当前为 119 张静态壁纸）见第 12 节，保留在验收结论中。
+
+## 14. 在线图库后续扩充（2027-01-01）
+
+- 应用户追加要求，保留初始 17 张自然/宇宙图片，新增 **102 张**：动漫/二次元 **18**（用户指定去掉候选 A06、A07）、中国古风 **4**、科幻 **20**、机械 **20**、人物 **20**、风景 **20**，合计 **119 项**。没有加入未授权的《凡人修仙传》素材；人物类使用公有领域/CC0 肖像画，不使用现代真人照片。
+- 新增图片全部来自 Wikimedia Commons，许可包括 CC0 1.0、CC BY 2.0/3.0/4.0、CC BY-SA 2.0/2.5 CA/3.0/4.0 与 Public Domain；其中 **13 张 AI 生成**已标注。逐项作者、来源、许可、原始文件 URL 与修改说明见 `release-assets/OpenGallery/CREDITS.md`；Pages 公开发布 `OPEN-GALLERY-CREDITS.md`。初始 17 张文件与哈希保持不变；新增图片统一转换为最长边不超过 2560 像素的 JPEG（质量 90），缩略图为 640×360 居中裁剪。
+- 图库流水线已解除硬编码：`scripts/build-gallery.py` 支持 1–200 项和任意分类子目录；`scripts/build-pages.ps1` 和 `.github/workflows/pages.yml` 复制 `release-assets/OpenGallery/` 下全部图片分类目录；`GalleryHarness` 不再断言 17 项。应用安装包和 Release 资产没有改变，仍为 v1.0.0；已有安装版刷新在线图库即可看到新内容。
+- 本地验证：`gallery-site/gallery.json` 生成 119 项与 119 张缩略图；`release-site` 含 256 个文件（119 张图片 + 119 张缩略图 + 页面/feed/许可/署名等）；图库回归 **19 项全部通过**（清单/119 项文件 SHA-256、缩略图、非法 schema/哈希/重复 ID/跨站与本地 URL 拒绝、下载导入/重复复用/篡改拒绝）。证据：`docs/evidence/stage-5/gallery-harness-119.txt`。
+- 部署与公网验证：提交 `fde3f50e060ec4019e35e5aaa551b47b3d116181` 推送到 `main`；Actions 运行 `53131293604` 全部步骤 **success**（含复制所有分类图片、备用下载镜像复制与校验、Pages 部署）。公网 `gallery.json` 返回 HTTP 200（67,671 字节、119 项），分类计数为 nature 10 / cosmos 7 / anime 18 / guofeng 4 / scifi 20 / mechanical 20 / people 20 / landscape 20；全部 **119 张图片**从公网完整下载并核对 SHA-256（119/119 通过），**119 张缩略图** HTTP 200，公开 `OPEN-GALLERY-CREDITS.md`（111,657 字节）可访问；公网核验 **TOTAL failures: 0**。证据：`docs/evidence/stage-5/public-pages-gallery-expansion.txt`。

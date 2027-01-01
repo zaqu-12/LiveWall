@@ -10,12 +10,14 @@
 | `stage3-regression-harness.txt` | Stage 3 回归：**64 项通过、0 项失败** |
 | `stage2-regression-harness.txt` | Stage 2 回归（仓库夹具）：**68 项通过、0 项失败** |
 | `gallery-harness.txt` | 在线图库回归：17 项清单/图片/缩略图/许可署名、非法输入拒绝、按需下载导入、重复复用、SHA-256 篡改拒绝：**19 项通过、0 项失败** |
+| `gallery-harness-119.txt` | 扩充后图库回归（119 项清单/图片/缩略图/许可署名、非法输入拒绝、按需下载导入、重复复用、SHA-256 篡改拒绝）：**19 项通过、0 项失败** |
 | `online-gallery-ui-session.txt` | 最终 CD3B 测试副本的相册式在线图库界面实测日志（33 行，含两次下载/导入、一次设为桌面、正常退出）：**0 ERROR、0 WARN**。测试用本地回环 Pages 站点和独立测试数据 |
 | `public-pages-gallery-ui-session.txt` | 最终安装版 CD3B 使用**正式公网 Pages 默认源**的界面实测日志（31 行）：官方精选显示在线源/3 包/1.0.0；在线图库加载 17 张卡片，下载 1,990,661 字节图片并设为桌面；**0 ERROR、0 WARN**、正常退出码 0 |
 | `public-pages-verification.txt` | 公网 GitHub Pages 核验：首页/发布页、GPL 许可证、官方 feed（3 包/7 项）与包/封面哈希、`gallery.json`（17 项）、17 张图片大小/SHA-256 与 17 张缩略图、公开 CREDITS；**TOTAL failures: 0** |
 | `public-release-asset-download.txt` | 公开 GitHub Release 三个资产的 Range 分块完整下载与逐文件 SHA-256 核对日志（安装包 39 块、便携 ZIP 65 块、校验清单 1 块） |
 | `public-release-verification.txt` | 公开仓库/Release 元数据、GPL-3.0、公开内容核对、标签指向与下载资产哈希核验；结果见文件末尾 |
 | `public-pages-mirror-verification.txt` | GitHub Pages 备用下载验证：Actions 运行 `53125512645` 的镜像下载/校验步骤成功；首页与发布页含备用下载区块与三条直链；从公网 Pages 完整下载安装包、便携 ZIP 与校验清单并核对 SHA-256 与 Release 一致；**TOTAL failures: 0** |
+| `public-pages-gallery-expansion.txt` | 扩充后公网验证：Actions 运行 `53131293604` 成功；公网 `gallery.json` 119 项、分类计数符合计划；119 张图片全部下载并逐一匹配 SHA-256（119/119）；119 张缩略图 HTTP 200；公开完整署名文件可访问；**TOTAL failures: 0** |
 | `ui-feed-source-session.txt` | 上一候选 FF7B 的默认在线源测试会话：回环测试 feed 读取与停止服务后的内置目录回退；回退时的 1 条 WARN 是预期行为，测试 feed 不是正式源 |
 | `ui-final-observation.txt` | 长跑结束后的 FF7B 界面核对记录（UI Automation 读取；非截图） |
 | `release-site-integrity.txt` | 最终本地 `release-site/` 核对：官方 feed（3 包/7 项/包内文件/封面）、在线图库（17 项图片大小与 SHA-256、缩略图存在）、必需文件；**TOTAL failures: 0**，共 51 个文件（部署时工作流另加 `downloads/` 下 3 个镜像文件） |
@@ -48,7 +50,7 @@
 
 仓库可复现性检查：从本地仓库全新克隆最终提交 `b4917513384a2da50f9ae86ebf1f1e8e24e46303` 到 `logs/stage5/clean-clone-check`，使用隔离 NuGet 缓存按文档还原/重建。应用 Release 构建 0 警告/0 错误；克隆内重建 Pages（17 图片/17 缩略图）后，Stage 4/3/2 与在线图库回归分别以 **87/64/68/19 项**全部通过。完整日志见 `clean-clone-check.txt`；克隆可执行文件哈希因提交/构建元数据与发布包不同，发布资产以单独验证的打包产物为准。测试媒体来自仓库 `tests/fixtures`，脚本不依赖维护者个人目录。
 
-公开发布验证（2027-01-01）：公开仓库 `https://github.com/zaqu-12/LiveWall` 的发布提交为 `e846ace6449ebc9e1b49f2775ff779351889930e`（`v1.0.0` 标签指向该提交）；GitHub Pages 工作流运行 `53119411350` 成功；公网 Pages 与 Release 三个资产逐项核对结果分别见 `public-pages-verification.txt`、`public-release-verification.txt`、`public-release-asset-download.txt`。随后针对 `github.com` 访问不稳定，在提交 `985236b811e9b12248730b64bc788f2075b12e0c` 为发布页增加了 GitHub Pages 直接下载镜像；Actions 运行 `53125512645` 全部步骤成功，公网镜像完整下载与 SHA-256 核对见 `public-pages-mirror-verification.txt`。
+公开发布验证（2027-01-01）：公开仓库 `https://github.com/zaqu-12/LiveWall` 的发布提交为 `e846ace6449ebc9e1b49f2775ff779351889930e`（`v1.0.0` 标签指向该提交）；GitHub Pages 工作流运行 `53119411350` 成功；公网 Pages 与 Release 三个资产逐项核对结果分别见 `public-pages-verification.txt`、`public-release-verification.txt`、`public-release-asset-download.txt`。随后针对 `github.com` 访问不稳定，在提交 `985236b811e9b12248730b64bc788f2075b12e0c` 为发布页增加了 GitHub Pages 直接下载镜像；Actions 运行 `53125512645` 全部步骤成功，公网镜像完整下载与 SHA-256 核对见 `public-pages-mirror-verification.txt`。在线图库随后扩充至 **119 项**（commit `fde3f50e060ec4019e35e5aaa551b47b3d116181`），Actions 运行 `53131293604` 成功；119 张图片逐一公网下载匹配 SHA-256、119 张缩略图可访问，见 `public-pages-gallery-expansion.txt`，本地扩充回归见 `gallery-harness-119.txt`。
 
 ## 4. 长跑与内存（构建 FF7B）
 

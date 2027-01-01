@@ -1,0 +1,145 @@
+LiveWall online gallery expansion verification (public GitHub Pages)
+Timestamp (UTC): 2027-01-01T11:22:55Z
+Pages base: https://zaqu-12.github.io/LiveWall/
+Deployment: Actions run 53131293604 (push main, commit fde3f50e060ec4019e35e5aaa551b47b3d116181)
+PASS  Public gallery.json returns HTTP 200 (67671 bytes)
+PASS  Public gallery schemaVersion is 1
+PASS  Public gallery exposes 119 items (items=119)
+PASS  Category counts match the approved/expanded plan {'nature': 10, 'cosmos': 7, 'anime': 18, 'guofeng': 4, 'scifi': 20, 'mechanical': 20, 'people': 20, 'landscape': 20}
+PASS  Gallery item ids are unique
+PASS  Every item records license, source and author
+PASS  All asset URLs are relative same-site gallery paths
+PASS  All declared image sizes are within the 25 MB limit
+PASS  Actions deployment run completed successfully (status=completed, conclusion=success)
+PASS  Public OPEN-GALLERY-CREDITS.md is available (111657 bytes)
+PASS  Public credits list the 119 items, categories and AI notes
+PASS  release.html links to the current gallery manifest and full credits
+
+--- Full image downloads (parallel ranged requests) ---
+PASS  image anime-arch-tan: 849725 bytes sha256=ace4cec75500711aff4db9847a9c4689a91e9ff176e6f0352c60e9412a6d6b66
+PASS  image anime-blue-haired-girl: 621041 bytes sha256=1fdfcba3bb01217dfaf0a008d38043cc9d870c22606f3b01fd2f35bfa7944574
+PASS  image anime-catboy: 392595 bytes sha256=f75cec0279e0f28fd39b22b5c9669b0e5e704900bbf79c610679203f9e8e0829
+PASS  image anime-floral-moon-goddess: 347312 bytes sha256=0b54afb34463a104189d6a48363ce754cf7397c7cef26fb785255228e45c8852
+PASS  image anime-gan-girl: 249468 bytes sha256=9cfcbe969dc59f89f01f8d41b0acfd690123e979fdf94ab2fd7a5482bde527b1
+PASS  image anime-headpat: 614666 bytes sha256=cdaaf276aed70efe37c54866691e250dda764d2aa5135bc0f9aaf7704b808f51
+PASS  image anime-kimono-hanafuda: 1338700 bytes sha256=abaf61d4f86afe603028ab22e08114cedb0fbb2c2e64f992d777a5207e10723c
+PASS  image anime-monochrome-girl: 282130 bytes sha256=41d78c308081443ceb9a1ecbbebbd5aedddb3458cb9e5d4720c50cf631a2b001
+PASS  image anime-portrait-grid: 917230 bytes sha256=886db9a12c7bca120e45c5597a999d2226bd79e272c70202b6a30b0a32327151
+PASS  image anime-red-haired-girl: 239958 bytes sha256=2f495bccfc60458411ee0d373997a7287d1cd5630a80f175e1e3135788cb2d3a
+PASS  image anime-sisyphean-wiktionary-girl: 917381 bytes sha256=ff67833fbb56e16dcd87620c28fda3c348e8f1e0cfed814be619848b55c639ec
+PASS  image anime-tsundere: 841482 bytes sha256=138b8218c520891297e1e8acfc3ccb2ea44f8d6683f46720e1e172a9d480b0a5
+PASS  image anime-wheelchair-girl: 331917 bytes sha256=62a1f10efc1dc9db7eeac537a8b7c9c9bc805ea86330752a8d9161b4bc2e382a
+PASS  image anime-wiki-family: 1028203 bytes sha256=462fdaf851c6c85a8e0d1a1b1bdd88c20e86aafaef677602ca1a16a15cb77bb4
+PASS  image anime-wikiwand-witch: 364850 bytes sha256=0f20ff60a81ecafb72ef88903f75c53942cb8448029d4a2a7f0d44ec72890b19
+PASS  image anime-wiktionary-girl: 345394 bytes sha256=6c441be134fab03613ff2462675acbde8793b524ed5dd87579d4832aa109a314
+PASS  image anime-winter-canal-town: 687444 bytes sha256=039a68cddb1fbfda5933a9ad82ab946021fbdd8a4603ff331dc98bfe7f95a4cc
+PASS  image anime-wolf-girl: 153865 bytes sha256=6400e2f41bf2e342ae84d93ba5993bab620da90bf822de7dd82affe1f5bacbca
+PASS  image cosmos-aurora-citylights: 5164304 bytes sha256=ae9da0edfe099f6e4767b67241dfc1d04f3a18a0b046f3b618c79aeb74e7002d
+PASS  image cosmos-aurora-earth: 3721888 bytes sha256=33ea52d6afe0eeb68d5f3082143031c472f033222f80868a3229634e9c33045e
+PASS  image cosmos-aurora-starnight: 4169571 bytes sha256=a14db2fe0f36344e8d87c8f260ce67e7b59ba22b2427b08ce0722e0509bb5a0a
+PASS  image cosmos-cosmic-cliffs: 3425123 bytes sha256=39ad616e232f9f8a5c028d2ee0ecb8414eba6a3f8e3f0335eafbe21e531f8282
+PASS  image cosmos-earth-daylight: 966804 bytes sha256=7e8ed905d588ecd40fe53ad1b238a8b0e7a08ad3cede36727fc32d0fa0865ed2
+PASS  image cosmos-green-aurora: 3264809 bytes sha256=4a1b4b04dac47aba4406b47ecc3bdbcefc8cf336ddbafed5fc17429e445a70f7
+PASS  image cosmos-station-night: 3396774 bytes sha256=4459d150dd29e13d1075a11d6c58a7d5fee2477e848f69c8507e453a7f184fa8
+PASS  image guofeng-admonitions-scroll: 620358 bytes sha256=bf42e6cc97eec05ca8ca1f81888f4146a71f4bfd5d2daa6a7880e9169f6f25d7
+PASS  image guofeng-dunhuang-mural: 4666142 bytes sha256=662fb8b8672dacf887401d95843a4c9b8dbf5a025d8db3612ce777ab3f19d231
+PASS  image guofeng-green-mountains-fan: 928724 bytes sha256=31687af98d0e8f2b65ee9f1aa9fe582dc392715fe412a9691f02517da2f76425
+PASS  image guofeng-journey-west-mural: 850767 bytes sha256=b89a6e79c379bb43eab9dc475fc7045d1400396e21cf19c340660c433fa5d048
+PASS  image landscape-albeck-chapel: 2174020 bytes sha256=966581f9257c01443cc387727422647de1a7c35febeea667a50b44a65335bb5f
+PASS  image landscape-albeck-snow: 1554129 bytes sha256=c2b9071167c8a2e322b8b4778062365fdc0e9ccf98438b6a76978565807fcf15
+PASS  image landscape-beech-forest: 2875712 bytes sha256=8627372a32bfc03b120270b56fa4d1862e32786bcf0ebd0f8efd956ea53276bd
+PASS  image landscape-catoctin-farm: 1237834 bytes sha256=471772d73b77fea542f97790b8cccd6c15c8257b7f22194124d6fe976aa2e38b
+PASS  image landscape-chara-sands: 1009306 bytes sha256=2c2564587b7df8662ea14dc466495ae43efeb5d722655eda29d26c15c62b666c
+PASS  image landscape-dulmen-bridge: 2655933 bytes sha256=910786b1b354041ed4dfc743c567aaca59cf0e0871116baf59202339384fa004
+PASS  image landscape-dulmen-lake: 1732688 bytes sha256=a454cb1b3e04c9ae71ce27910bff5537a3020b245232421cda21014d17a758a0
+PASS  image landscape-eilean-donan: 1161179 bytes sha256=9bf7704b6feacc806fe9a3a9aafb094e050388cb93c8030fa7429332ad72b919
+PASS  image landscape-khumbu-glacier: 1477712 bytes sha256=ae540a435f1893792670afa0b7b22678ccd8c7a352d3fa64266762032570cb97
+PASS  image landscape-kuang-si-falls: 1814863 bytes sha256=7f158ed8e94c91b866a7c334994de4141f1f02435e1f8d188e65798562c3d866
+PASS  image landscape-li-phi-falls: 1156402 bytes sha256=db49632b9dbde45f5b31afebb4029925f7fcebde4ca31aa90208bd5cecf4d4db
+PASS  image landscape-loch-tummel: 2440562 bytes sha256=2a59e3a47def144f6708957e77d62c118e5675116fdf90b872d3aa206b60880f
+PASS  image landscape-montmorency-falls: 1622675 bytes sha256=d1a749bed57a16173f76c38ba6b33cdaf80500b4b08297698590efb53d9e2383
+PASS  image landscape-niagara-maid: 822648 bytes sha256=4e377991551e01a1cc3747845e64a3d21878424c324a53c8e1d545463743db5b
+PASS  image landscape-rundle-pond: 1350223 bytes sha256=d601a7f3d265470bbddaff53b473619d28cd83272b4cdc784be78b1cd7cfc2c5
+PASS  image landscape-san-cristobal-sunrise: 718211 bytes sha256=a6132330707da1c1da2c49a372695e5b5cb8d1b02c56d0cc53c7fbc1c12f1568
+PASS  image landscape-titicaca-sunrise: 565454 bytes sha256=3e1640bfbfdf67c5826631467ecf079644f696ca292025a4d2f855d01e85099d
+PASS  image landscape-valle-de-la-luna: 889198 bytes sha256=880a8d307bbb4fa50bb492dd629e1516c983a9dfc2e88a15145bddbf9cf46e0d
+PASS  image landscape-wind-turbines: 721544 bytes sha256=6820ab29a27f85ecf0dcf1f7b52787a6b3c2f04dbf10a29fd6fd7915efbfbffe
+PASS  image landscape-zhangjiajie: 1211733 bytes sha256=1badff08cdb0b306aa8d7079ba6d95d8cb1e461bba2c4e12a1bcd205db90ee74
+PASS  image mechanical-anymal-offshore: 629499 bytes sha256=8d678de384d848ce5e4628700026b2e76b2649b00772f0c8c68f99488ca30291
+PASS  image mechanical-anymal-power-grid: 1117211 bytes sha256=4cf07cd8642b0c3e322fc181e265e8ab067fd7078b7011a1771808ce89420a2e
+PASS  image mechanical-brickworks-gears: 1235304 bytes sha256=9198b75e2086d91073962f0b410777752199ecd095fa8a8c49a89e4337b69f73
+PASS  image mechanical-buried-gears: 2189470 bytes sha256=498ddb87636a58f3fa94f024437dce393fba981b392f20a9c58cb25e497253fc
+PASS  image mechanical-colbert-turbine-rotor: 1393336 bytes sha256=60211dcb74e6f3201e64c163da5590a6461641a9755d345c1767a6af21e9bdf5
+PASS  image mechanical-factory-machines: 920053 bytes sha256=263c357f8413422faf092e597cdd1459f845008901217a6fb6b0e8a274c88b49
+PASS  image mechanical-feed-machine: 955144 bytes sha256=28b98f5bbc022c40c31e65d248d2546313eda5d4f8850821a6a603aa21d95b60
+PASS  image mechanical-five-axis-cnc: 944884 bytes sha256=2c88ded7048211ba929651c9ff57bad67964752bd78c253f5461bb5f8722343f
+PASS  image mechanical-gear-hub-closeup: 1279270 bytes sha256=dc48dd9386b3fd06be507e03b0af927465156d9fd353c25e9997fe6e934fc90d
+PASS  image mechanical-humanoid-robot-lab: 795974 bytes sha256=a102002688cb5e06019d57d3ba462a0438fea116defc652c2bfa2083e4b389ff
+PASS  image mechanical-jet-engine-fan: 1125035 bytes sha256=536caaa42b8a027a1a9de08f6a9b7b01cc5ff31d72db825492a4ca299f63468a
+PASS  image mechanical-marsh-museum-gears: 1090374 bytes sha256=fa335480cb42a41df8beda96ba1ca9cc9e762bb4a8a003f83dee894cc3bd4c9c
+PASS  image mechanical-service-robot-av117: 870240 bytes sha256=619be4b6a22756406d75f67517ff9490eef4733522d51473f86cc52ffcfd3ab0
+PASS  image mechanical-signal-festival-machine: 462382 bytes sha256=09c5c51f052a0d5a9a4e785d3fed349127b226c58a1785fcc96e42f7d8dda87e
+PASS  image mechanical-steam-cylinder-balance: 2195405 bytes sha256=51e746eaf9938492729dd0f886e917c2a215d2a4e12b22210fc030cb71255507
+PASS  image mechanical-steam-engine-museum: 1609318 bytes sha256=fba335361df02fdca648f0883a42b96a3249de6c3a062f9327212c34e04897d4
+PASS  image mechanical-turbine-rotor-closeup: 1362406 bytes sha256=231da8cb0f547da1eeee14cc217b38e9e0ca6f61b423f7246a5e7f1121b567ec
+PASS  image mechanical-turboshaft-turbine-rotor: 963578 bytes sha256=e36125463c9b78791958e6973babeae62a0633c5df2192a7219ab39c0a6aab9a
+PASS  image mechanical-vintage-controls: 936678 bytes sha256=0af488f0b41990983f3dd2b119717cf0ecc34be4ca97a06b79c0f8d38e7cfd48
+PASS  image mechanical-vintage-machine-horns: 995843 bytes sha256=a537f73cf85abb58a4d905881aa81a1aecd343537e96a543477bc43ea22d2507
+PASS  image nature-blue-milkyway: 6502378 bytes sha256=8abc669bf731a17b68379fc4141668eefa7f91cc4b8b5f3f43a6cb786a9f7c4c
+PASS  image nature-color-geometry: 338671 bytes sha256=012eff2bfcfb967fb4fa85ad7bb8478b35473acbdcd4627b583c953ffbdb6e78
+PASS  image nature-crete-valley: 4163550 bytes sha256=29c5920e7cf680d410ec1a2584be1f5280d88f964a40191eae930720216e9051
+PASS  image nature-gobi-sunset: 1840452 bytes sha256=1f034b1725acd74f1fc8ce709effa96b1c9f7845efb261cc17d5ed5d45aab225
+PASS  image nature-lake-stars: 2630653 bytes sha256=078fed4d2629dcc0d06eed892be8fca130c2a7fc7113dfae65c66e7986a15fbf
+PASS  image nature-mist-pond: 3369174 bytes sha256=10f781e60762306d033a1d0a107ab6c29410bdac10744aa0f2c4ff73ad98bede
+PASS  image nature-murlough-coast: 6565727 bytes sha256=2b966619b0cfeff545f65a1732e5e6778d30156caa7a9c76bf2c7972d6291f68
+PASS  image nature-purple-night: 4598147 bytes sha256=e518c85791c3fbb1d1c1c01e24e24af723718e3705a22b62a07049d8e1e89420
+PASS  image nature-soft-dunes: 1292777 bytes sha256=7301bfad22d91644ea1b6aca4de4d2090b2529bebdcd9e3b85fb9b1687de7b8e
+PASS  image nature-wilderness: 1990661 bytes sha256=07c71783fa990e963e5ba36ee9ad533777dac3749326fb16ca6dd24168510898
+PASS  image people-benson-man-window: 1013608 bytes sha256=62278632d991edca9d0e022ca45e6ec6d51f772b4d4e07e25acaa93184281fc8
+PASS  image people-benson-rose: 1188768 bytes sha256=e076b386292b80fca5348c0ec036b3031a1276ba1823d1f0ef18ce60986536ba
+PASS  image people-card-players: 2490434 bytes sha256=ecca94cec50213ee0de842647a57415b5d973bf0873e1734c460dda9ce5fbb1f
+PASS  image people-cezanne-red-vest-boy: 1350419 bytes sha256=5cb2f4336b079ca73ae06fd9d0dbef7f7a06569fc943b16baf493d4a755e97e5
+PASS  image people-david-leroy-portrait: 2237277 bytes sha256=db937152bf6e89f040122727f388ef8281482a476d965f00f569279b390729ce
+PASS  image people-head-of-child: 1951342 bytes sha256=52fc4978e7b4d4bdb92133d89c482c68f17cd2521fc295bf7f7d99ca21aa33d0
+PASS  image people-jawlensky-woman: 1335036 bytes sha256=8b0994f1c9da07c54cb8a4966f1eea117c41faee927c1885caff3bf13e9ca421
+PASS  image people-laughing-cavalier: 1656069 bytes sha256=7f03a195f68e6b08fa7a14d2a908252c1c1bb3836d751ccec2a5c2e396a8eb12
+PASS  image people-mashkov-mirror: 2176949 bytes sha256=563da4027760d3f604eba9c632c19589605162577a5569dd290c123eb2b3ff39
+PASS  image people-napoleon-alps: 1843206 bytes sha256=f5899eaee7a537fa6f210ad5e0f635539d0714113911e852d7181eee6424678e
+PASS  image people-pinkie: 1171938 bytes sha256=ea5cc399e62983409c4e7abe0189fa328c389eaec4ce6364af79a0651a7e99ab
+PASS  image people-rembrandt-reading-woman: 1887823 bytes sha256=8b3d42fc58ea43faf5e3819ced520deb76c3fbb1cc0adc9558e535c2361bc265
+PASS  image people-rembrandt-study: 1828611 bytes sha256=e2abc59c854e0b2cf517cc349c6c664418ce480945e5be55fb33cac47378755c
+PASS  image people-the-swing: 1719053 bytes sha256=e1caedfdcc123500d031241be30724c0e31e9dd3d69fbf48885da21ea5dd8395
+PASS  image people-titian-castiglione: 1296454 bytes sha256=d6ea70eeb43e35c4465d166bf413858933f0d0b498464bb8eb12434c28d82592
+PASS  image people-van-gogh-alexander-reid: 2114678 bytes sha256=78cb98f5c664978de8790fc770cbe65d0c8d995c1f062861597a39f1322c9988
+PASS  image people-van-gogh-self-portrait: 2757505 bytes sha256=3d452a0b2655a9fe0fcc655ab89d0ebd297f727fa35c61d6584bdbd224818647
+PASS  image people-whistlers-mother: 2026272 bytes sha256=cda3d9185d075426e804d1f10c0c863a77ffe1981b4d91f753fa4288f0261574
+PASS  image people-woman-in-red: 961487 bytes sha256=503a9ff266e73c4327e2442c5f688b41bc1f883c44bbd6e4e657dc9824ccba17
+PASS  image people-yellow-dress: 3051162 bytes sha256=0e7e0401cf2e9a3c4c09ad7c5d3ea5229998ab19d3d254a252a5a7776c47dfc1
+PASS  image scifi-alien-invasion: 864817 bytes sha256=657b010e2e00e0688d41a8e08a6ddf268cee540f7395733d27e133b5efa822bc
+PASS  image scifi-alien-observer: 760923 bytes sha256=f6a988fb9aaefa8d3cd25d53d52a5c3120a9b923b59ce6e964d0d1838969fea0
+PASS  image scifi-andromeda-core: 3854329 bytes sha256=9919b8a293ce9141ed22bed0ab0ac22093d1413e0d5a4e610e3427824656c6c5
+PASS  image scifi-berlin-utopia-2048: 1849207 bytes sha256=b0573ca6d6d068a396ad818dfa08aa749a6e7e899f63ad4f1ff45236afdf1dcc
+PASS  image scifi-black-hole-star-formation: 1265069 bytes sha256=dcd965926caface02cedd1f221e3284945e9cfbf18cc3499eab641f9806ae90e
+PASS  image scifi-chipsat-satellite: 753389 bytes sha256=eff19bec99a65fe97dfa9799fa5ed64ef3ef5bc54f1e3597df94749b7876d8b1
+PASS  image scifi-colonized-comet: 1448760 bytes sha256=3a47f73a9753a5125783a54eb4aca2e8545266a5e7df3b72e1ff5ab6d98d1dbe
+PASS  image scifi-cyber-library: 1720573 bytes sha256=c4f101c9ec1cf8c1d7f471b3b8ea29ae5404b6564c3c02bff222b474f4ce7ef3
+PASS  image scifi-cyberspace-library: 1752461 bytes sha256=db086d886e79cacc19d8d1588a6ea230c516f4554fe7a17901bb96f9a9bad791
+PASS  image scifi-early-universe-protocluster: 1035124 bytes sha256=96d779e7cd9f3178b0d07f7ad04840ce03445dec66aaec18374394fe6b8e7918
+PASS  image scifi-early-universe-quasar: 1254124 bytes sha256=cafa46dab6c40818df312589fd77db8ce5704d69b56ee1c0399d98eff4570553
+PASS  image scifi-futuristic-city: 420083 bytes sha256=0677a9ac7c55e25201aacee51d9ff613862a0a64a5f14beeb307e8256fcc8329
+PASS  image scifi-gas-cloud-elements: 863792 bytes sha256=6f96870852f35b8498230696358b410d3804a0983140c487c9019f9d5205cde4
+PASS  image scifi-green-city: 1445201 bytes sha256=f8dd57db7b0b387a979a8b4ddefa0fa8e5ba12d8404cd7724dbebfff6af129ab
+PASS  image scifi-intergalactic-rain: 318203 bytes sha256=e465e8cddcbadb40fb58b46227b2be11668ba40f13702325131e7f96746b1ef5
+PASS  image scifi-messier-77-agn: 819268 bytes sha256=b16b55481b2f04061d726a747dc2436a71bd8e33eb78de578c78e7530f6e70c7
+PASS  image scifi-orion-kl-source: 593593 bytes sha256=a14982bb9425cf6bd1add6f180e4f8cf594faec2332677f85c98025017283694
+PASS  image scifi-pod-plane: 807976 bytes sha256=c9e8a972043e80414e9121308e8a975c5d4b505077a4e06c45c57df10f2bd8b6
+PASS  image scifi-ruined-city: 352378 bytes sha256=d4115717a2636fcf82088728aee859d98d36ec131fe6e7692a5d38bb86a75b51
+PASS  image scifi-star-s2-orbit: 601539 bytes sha256=0a98d065fbf1e7aa96ee9d6e78a4650dc78049991076c2a2b45176f75d826dcc
+PASS  All 119 public images downloaded and matched manifest size/SHA-256 (passed=119, failed=0)
+
+--- Thumbnail availability ---
+PASS  All 119 public thumbnails return HTTP 200 with image data (passed=119, failed=0)
+
+Elapsed seconds: 510.1
+TOTAL failures: 0
+Public 119-item gallery verified: YES
