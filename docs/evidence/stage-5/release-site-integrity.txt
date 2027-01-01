@@ -1,0 +1,29 @@
+LiveWall 1.0.0 - static release site integrity check
+Checked: 2027-01-01 13:24:48
+Site directory: E:\AI\release-site
+schemaVersion=1; generatedAt=2027-01-01T04:55:52Z; app.latestVersion=1.0.0; packs=3
+PACK originals-horizons 1.0.0: package=packs/originals-horizons-1.0.0.zip bytes=235873 hashMatch=True
+  cover covers/originals-horizons.jpg: hashMatch=True
+  item aurora-peaks.png: bytes=139018 hashMatch=True
+  item ocean-dawn.jpg: bytes=326649 hashMatch=True
+  item misty-valley.jpg: bytes=132463 hashMatch=True
+PACK originals-motion 1.0.0: package=packs/originals-motion-1.0.0.zip bytes=1207311 hashMatch=True
+  cover covers/originals-motion.jpg: hashMatch=True
+  item flowing-light.gif: bytes=985340 hashMatch=True
+  item neon-tide.gif: bytes=279633 hashMatch=True
+PACK open-animation-bunny 1.0.0: package=packs/open-animation-bunny-1.0.0.zip bytes=6288961 hashMatch=True
+  cover covers/open-animation-bunny.jpg: hashMatch=True
+  item big-buck-bunny-1080p.mp4: bytes=5238714 hashMatch=True
+  item big-buck-bunny-light.webm: bytes=1052940 hashMatch=True
+required .nojekyll: present=True
+required index.html: present=True
+required release.html: present=True
+required feed.json: present=True
+required LICENSE: present=True
+required THIRD-PARTY-NOTICES.md: present=True
+required RELEASE-NOTES.md: present=True
+required licenses\LGPL-2.0.txt: present=True
+required licenses\LGPL-2.1.txt: present=True
+required licenses\README.md: present=True
+index.html and release.html identical: True
+TOTAL failures: 0

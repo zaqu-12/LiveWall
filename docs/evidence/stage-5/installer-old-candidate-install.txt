@@ -1,0 +1,2367 @@
+2027-01-01 15:18:42.956   Log opened. (Time zone: UTC+08:00)
+2027-01-01 15:18:42.956   Setup version: Inno Setup version 6.7.4
+2027-01-01 15:18:42.956   Original Setup EXE: C:\Users\Bin\AppData\Local\LiveWall\Tools\release-test-final\LiveWall-1.0.0-setup-old-D691.exe
+2027-01-01 15:18:42.956   Setup command line: /SL5="$1EA054C,39295602,888320,C:\Users\Bin\AppData\Local\LiveWall\Tools\release-test-final\LiveWall-1.0.0-setup-old-D691.exe" /VERYSILENT /SUPPRESSMSGBOXES /NORESTART /LOG=E:\AI\logs\stage5\final-install-test\install-old-D691.log
+2027-01-01 15:18:42.956   Windows version: 10.0.19045
+2027-01-01 15:18:42.983   Windows architecture: x64 (64-bit)
+2027-01-01 15:18:42.983   Machine types supported by system: x86 x64
+2027-01-01 15:18:42.983   User privileges: None
+2027-01-01 15:18:42.988   Administrative install mode: No
+2027-01-01 15:18:42.988   Install mode root key: HKEY_CURRENT_USER
+2027-01-01 15:18:42.988   64-bit install mode: Yes
+2027-01-01 15:18:42.988   RedirectionGuard status for current process: Enabled in enforcing mode
+2027-01-01 15:18:42.990   Created temporary directory: C:\Users\Bin\AppData\Local\Temp\is-OATROAAHV7.tmp
+2027-01-01 15:18:43.357   Starting the installation process.
+2027-01-01 15:18:43.359   Creating directory: C:\Users\Bin\AppData\Local\Programs\LiveWall
+2027-01-01 15:18:43.360   Directory for uninstall files: C:\Users\Bin\AppData\Local\Programs\LiveWall
+2027-01-01 15:18:43.360   Creating new uninstall log: C:\Users\Bin\AppData\Local\Programs\LiveWall\unins000.dat
+2027-01-01 15:18:43.363   -- File entry --
+2027-01-01 15:18:43.363   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\unins000.exe
+2027-01-01 15:18:43.363   Non-default bitness: 32-bit
+2027-01-01 15:18:43.366   Time stamp of our file: 2027-01-01 15:18:41.177
+2027-01-01 15:18:43.366   Installing the file.
+2027-01-01 15:18:43.389   Successfully installed the file.
+2027-01-01 15:18:43.389   -- File entry --
+2027-01-01 15:18:43.389   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\LibVLCSharp.dll
+2027-01-01 15:18:43.389   Time stamp of our file: 2026-10-14 00:03:14.000
+2027-01-01 15:18:43.389   Installing the file.
+2027-01-01 15:18:43.403   Successfully installed the file.
+2027-01-01 15:18:43.403   -- File entry --
+2027-01-01 15:18:43.403   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\LibVLCSharp.WinForms.dll
+2027-01-01 15:18:43.404   Time stamp of our file: 2026-10-14 00:05:22.000
+2027-01-01 15:18:43.404   Installing the file.
+2027-01-01 15:18:43.407   Successfully installed the file.
+2027-01-01 15:18:43.407   -- File entry --
+2027-01-01 15:18:43.407   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\LICENSE
+2027-01-01 15:18:43.407   Time stamp of our file: 2027-01-01 12:50:56.000
+2027-01-01 15:18:43.407   Installing the file.
+2027-01-01 15:18:43.409   Successfully installed the file.
+2027-01-01 15:18:43.410   -- File entry --
+2027-01-01 15:18:43.410   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\LiveWall.Core.dll
+2027-01-01 15:18:43.410   Time stamp of our file: 2027-01-01 12:57:46.000
+2027-01-01 15:18:43.410   Installing the file.
+2027-01-01 15:18:43.419   Successfully installed the file.
+2027-01-01 15:18:43.419   -- File entry --
+2027-01-01 15:18:43.419   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\LiveWall.exe
+2027-01-01 15:18:43.419   Time stamp of our file: 2027-01-01 12:58:30.000
+2027-01-01 15:18:43.419   Installing the file.
+2027-01-01 15:18:43.434   Successfully installed the file.
+2027-01-01 15:18:43.434   -- File entry --
+2027-01-01 15:18:43.434   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\LiveWall.exe.config
+2027-01-01 15:18:43.435   Time stamp of our file: 2027-01-01 12:57:46.000
+2027-01-01 15:18:43.435   Installing the file.
+2027-01-01 15:18:43.437   Successfully installed the file.
+2027-01-01 15:18:43.437   -- File entry --
+2027-01-01 15:18:43.437   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\README.md
+2027-01-01 15:18:43.437   Time stamp of our file: 2027-01-01 13:00:44.000
+2027-01-01 15:18:43.437   Installing the file.
+2027-01-01 15:18:43.440   Successfully installed the file.
+2027-01-01 15:18:43.440   -- File entry --
+2027-01-01 15:18:43.440   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\RELEASE-NOTES.md
+2027-01-01 15:18:43.440   Time stamp of our file: 2027-01-01 13:00:44.000
+2027-01-01 15:18:43.440   Installing the file.
+2027-01-01 15:18:43.441   Successfully installed the file.
+2027-01-01 15:18:43.442   -- File entry --
+2027-01-01 15:18:43.442   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\System.Buffers.dll
+2027-01-01 15:18:43.442   Time stamp of our file: 2024-11-13 05:47:04.000
+2027-01-01 15:18:43.442   Installing the file.
+2027-01-01 15:18:43.445   Successfully installed the file.
+2027-01-01 15:18:43.445   -- File entry --
+2027-01-01 15:18:43.445   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\System.Data.SQLite.dll
+2027-01-01 15:18:43.446   Time stamp of our file: 2024-09-30 04:41:18.000
+2027-01-01 15:18:43.446   Installing the file.
+2027-01-01 15:18:43.462   Successfully installed the file.
+2027-01-01 15:18:43.462   -- File entry --
+2027-01-01 15:18:43.462   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\System.Memory.dll
+2027-01-01 15:18:43.463   Time stamp of our file: 2024-11-13 05:47:36.000
+2027-01-01 15:18:43.463   Installing the file.
+2027-01-01 15:18:43.471   Successfully installed the file.
+2027-01-01 15:18:43.471   -- File entry --
+2027-01-01 15:18:43.472   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\System.Numerics.Vectors.dll
+2027-01-01 15:18:43.472   Time stamp of our file: 2024-11-13 05:47:26.000
+2027-01-01 15:18:43.472   Installing the file.
+2027-01-01 15:18:43.478   Successfully installed the file.
+2027-01-01 15:18:43.479   -- File entry --
+2027-01-01 15:18:43.479   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\System.Runtime.CompilerServices.Unsafe.dll
+2027-01-01 15:18:43.479   Time stamp of our file: 2024-11-13 05:47:32.000
+2027-01-01 15:18:43.479   Installing the file.
+2027-01-01 15:18:43.485   Successfully installed the file.
+2027-01-01 15:18:43.485   -- File entry --
+2027-01-01 15:18:43.486   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\THIRD-PARTY-NOTICES.md
+2027-01-01 15:18:43.486   Time stamp of our file: 2027-01-01 12:55:06.000
+2027-01-01 15:18:43.486   Installing the file.
+2027-01-01 15:18:43.491   Successfully installed the file.
+2027-01-01 15:18:43.491   -- File entry --
+2027-01-01 15:18:43.491   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\libvlc.dll
+2027-01-01 15:18:43.491   Time stamp of our file: 2026-09-24 05:32:08.000
+2027-01-01 15:18:43.491   Installing the file.
+2027-01-01 15:18:43.492   Creating directory: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc
+2027-01-01 15:18:43.493   Creating directory: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64
+2027-01-01 15:18:43.505   Successfully installed the file.
+2027-01-01 15:18:43.505   -- File entry --
+2027-01-01 15:18:43.505   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\libvlc.lib
+2027-01-01 15:18:43.505   Time stamp of our file: 2026-09-24 05:33:12.000
+2027-01-01 15:18:43.505   Installing the file.
+2027-01-01 15:18:43.510   Successfully installed the file.
+2027-01-01 15:18:43.510   -- File entry --
+2027-01-01 15:18:43.510   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\libvlccore.dll
+2027-01-01 15:18:43.510   Time stamp of our file: 2026-09-24 05:32:10.000
+2027-01-01 15:18:43.510   Installing the file.
+2027-01-01 15:18:43.635   Successfully installed the file.
+2027-01-01 15:18:43.635   -- File entry --
+2027-01-01 15:18:43.635   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\libvlccore.lib
+2027-01-01 15:18:43.635   Time stamp of our file: 2026-09-24 05:33:12.000
+2027-01-01 15:18:43.635   Installing the file.
+2027-01-01 15:18:43.644   Successfully installed the file.
+2027-01-01 15:18:43.644   -- File entry --
+2027-01-01 15:18:43.644   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\hrtfs\dodeca_and_7channel_3DSL_HRTF.sofa
+2027-01-01 15:18:43.644   Time stamp of our file: 2026-09-24 05:32:10.000
+2027-01-01 15:18:43.644   Installing the file.
+2027-01-01 15:18:43.644   Creating directory: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\hrtfs
+2027-01-01 15:18:43.652   Successfully installed the file.
+2027-01-01 15:18:43.652   -- File entry --
+2027-01-01 15:18:43.652   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\lua\extensions\VLSub.luac
+2027-01-01 15:18:43.652   Time stamp of our file: 2026-09-24 05:32:10.000
+2027-01-01 15:18:43.652   Installing the file.
+2027-01-01 15:18:43.653   Creating directory: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\lua
+2027-01-01 15:18:43.653   Creating directory: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\lua\extensions
+2027-01-01 15:18:43.657   Successfully installed the file.
+2027-01-01 15:18:43.657   -- File entry --
+2027-01-01 15:18:43.657   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\lua\http\custom.lua
+2027-01-01 15:18:43.657   Time stamp of our file: 2026-09-24 05:32:10.000
+2027-01-01 15:18:43.657   Installing the file.
+2027-01-01 15:18:43.658   Creating directory: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\lua\http
+2027-01-01 15:18:43.659   Successfully installed the file.
+2027-01-01 15:18:43.660   -- File entry --
+2027-01-01 15:18:43.660   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\lua\http\favicon.ico
+2027-01-01 15:18:43.660   Time stamp of our file: 2026-09-24 05:32:10.000
+2027-01-01 15:18:43.660   Installing the file.
+2027-01-01 15:18:43.665   Successfully installed the file.
+2027-01-01 15:18:43.665   -- File entry --
+2027-01-01 15:18:43.665   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\lua\http\index.html
+2027-01-01 15:18:43.665   Time stamp of our file: 2026-09-24 05:32:10.000
+2027-01-01 15:18:43.665   Installing the file.
+2027-01-01 15:18:43.668   Successfully installed the file.
+2027-01-01 15:18:43.668   -- File entry --
+2027-01-01 15:18:43.668   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\lua\http\mobile.html
+2027-01-01 15:18:43.668   Time stamp of our file: 2026-09-24 05:32:10.000
+2027-01-01 15:18:43.668   Installing the file.
+2027-01-01 15:18:43.670   Successfully installed the file.
+2027-01-01 15:18:43.670   -- File entry --
+2027-01-01 15:18:43.670   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\lua\http\mobile_browse.html
+2027-01-01 15:18:43.670   Time stamp of our file: 2026-09-24 05:32:10.000
+2027-01-01 15:18:43.670   Installing the file.
+2027-01-01 15:18:43.672   Successfully installed the file.
+2027-01-01 15:18:43.672   -- File entry --
+2027-01-01 15:18:43.672   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\lua\http\mobile_equalizer.html
+2027-01-01 15:18:43.672   Time stamp of our file: 2026-09-24 05:32:10.000
+2027-01-01 15:18:43.672   Installing the file.
+2027-01-01 15:18:43.675   Successfully installed the file.
+2027-01-01 15:18:43.675   -- File entry --
+2027-01-01 15:18:43.675   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\lua\http\mobile_view.html
+2027-01-01 15:18:43.676   Time stamp of our file: 2026-09-24 05:32:10.000
+2027-01-01 15:18:43.676   Installing the file.
+2027-01-01 15:18:43.678   Successfully installed the file.
+2027-01-01 15:18:43.678   -- File entry --
+2027-01-01 15:18:43.678   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\lua\http\view.html
+2027-01-01 15:18:43.678   Time stamp of our file: 2026-09-24 05:32:10.000
+2027-01-01 15:18:43.678   Installing the file.
+2027-01-01 15:18:43.679   Successfully installed the file.
+2027-01-01 15:18:43.679   -- File entry --
+2027-01-01 15:18:43.679   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\lua\http\vlm.html
+2027-01-01 15:18:43.680   Time stamp of our file: 2026-09-24 05:32:10.000
+2027-01-01 15:18:43.680   Installing the file.
+2027-01-01 15:18:43.683   Successfully installed the file.
+2027-01-01 15:18:43.683   -- File entry --
+2027-01-01 15:18:43.683   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\lua\http\vlm_export.html
+2027-01-01 15:18:43.684   Time stamp of our file: 2026-09-24 05:32:10.000
+2027-01-01 15:18:43.684   Installing the file.
+2027-01-01 15:18:43.685   Successfully installed the file.
+2027-01-01 15:18:43.685   -- File entry --
+2027-01-01 15:18:43.685   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\lua\http\css\main.css
+2027-01-01 15:18:43.686   Time stamp of our file: 2026-09-24 05:32:10.000
+2027-01-01 15:18:43.686   Installing the file.
+2027-01-01 15:18:43.686   Creating directory: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\lua\http\css
+2027-01-01 15:18:43.687   Successfully installed the file.
+2027-01-01 15:18:43.687   -- File entry --
+2027-01-01 15:18:43.687   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\lua\http\css\mobile.css
+2027-01-01 15:18:43.688   Time stamp of our file: 2026-09-24 05:32:10.000
+2027-01-01 15:18:43.688   Installing the file.
+2027-01-01 15:18:43.689   Successfully installed the file.
+2027-01-01 15:18:43.689   -- File entry --
+2027-01-01 15:18:43.689   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\lua\http\css\ui-lightness\jquery-ui-1.8.13.custom.css
+2027-01-01 15:18:43.689   Time stamp of our file: 2026-09-24 05:32:10.000
+2027-01-01 15:18:43.689   Installing the file.
+2027-01-01 15:18:43.689   Creating directory: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\lua\http\css\ui-lightness
+2027-01-01 15:18:43.693   Successfully installed the file.
+2027-01-01 15:18:43.693   -- File entry --
+2027-01-01 15:18:43.693   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\lua\http\css\ui-lightness\images\ui-bg_diagonals-thick_18_b81900_40x40.png
+2027-01-01 15:18:43.694   Time stamp of our file: 2026-09-24 05:32:10.000
+2027-01-01 15:18:43.694   Installing the file.
+2027-01-01 15:18:43.694   Creating directory: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\lua\http\css\ui-lightness\images
+2027-01-01 15:18:43.696   Successfully installed the file.
+2027-01-01 15:18:43.696   -- File entry --
+2027-01-01 15:18:43.696   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\lua\http\css\ui-lightness\images\ui-bg_diagonals-thick_20_666666_40x40.png
+2027-01-01 15:18:43.696   Time stamp of our file: 2026-09-24 05:32:10.000
+2027-01-01 15:18:43.696   Installing the file.
+2027-01-01 15:18:43.701   Successfully installed the file.
+2027-01-01 15:18:43.702   -- File entry --
+2027-01-01 15:18:43.702   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\lua\http\css\ui-lightness\images\ui-bg_flat_10_000000_40x100.png
+2027-01-01 15:18:43.703   Time stamp of our file: 2026-09-24 05:32:10.000
+2027-01-01 15:18:43.703   Installing the file.
+2027-01-01 15:18:43.705   Successfully installed the file.
+2027-01-01 15:18:43.705   -- File entry --
+2027-01-01 15:18:43.705   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\lua\http\css\ui-lightness\images\ui-bg_glass_100_f6f6f6_1x400.png
+2027-01-01 15:18:43.705   Time stamp of our file: 2026-09-24 05:32:10.000
+2027-01-01 15:18:43.706   Installing the file.
+2027-01-01 15:18:43.707   Successfully installed the file.
+2027-01-01 15:18:43.707   -- File entry --
+2027-01-01 15:18:43.707   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\lua\http\css\ui-lightness\images\ui-bg_glass_100_fdf5ce_1x400.png
+2027-01-01 15:18:43.707   Time stamp of our file: 2026-09-24 05:32:10.000
+2027-01-01 15:18:43.707   Installing the file.
+2027-01-01 15:18:43.709   Successfully installed the file.
+2027-01-01 15:18:43.709   -- File entry --
+2027-01-01 15:18:43.709   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\lua\http\css\ui-lightness\images\ui-bg_glass_65_ffffff_1x400.png
+2027-01-01 15:18:43.709   Time stamp of our file: 2026-09-24 05:32:10.000
+2027-01-01 15:18:43.709   Installing the file.
+2027-01-01 15:18:43.711   Successfully installed the file.
+2027-01-01 15:18:43.711   -- File entry --
+2027-01-01 15:18:43.711   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\lua\http\css\ui-lightness\images\ui-bg_gloss-wave_35_f6a828_500x100.png
+2027-01-01 15:18:43.711   Time stamp of our file: 2026-09-24 05:32:10.000
+2027-01-01 15:18:43.711   Installing the file.
+2027-01-01 15:18:43.713   Successfully installed the file.
+2027-01-01 15:18:43.713   -- File entry --
+2027-01-01 15:18:43.714   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\lua\http\css\ui-lightness\images\ui-bg_highlight-soft_100_eeeeee_1x100.png
+2027-01-01 15:18:43.715   Time stamp of our file: 2026-09-24 05:32:10.000
+2027-01-01 15:18:43.715   Installing the file.
+2027-01-01 15:18:43.717   Successfully installed the file.
+2027-01-01 15:18:43.717   -- File entry --
+2027-01-01 15:18:43.717   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\lua\http\css\ui-lightness\images\ui-bg_highlight-soft_75_ffe45c_1x100.png
+2027-01-01 15:18:43.718   Time stamp of our file: 2026-09-24 05:32:10.000
+2027-01-01 15:18:43.718   Installing the file.
+2027-01-01 15:18:43.721   Successfully installed the file.
+2027-01-01 15:18:43.721   -- File entry --
+2027-01-01 15:18:43.721   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\lua\http\css\ui-lightness\images\ui-icons_222222_256x240.png
+2027-01-01 15:18:43.722   Time stamp of our file: 2026-09-24 05:32:10.000
+2027-01-01 15:18:43.722   Installing the file.
+2027-01-01 15:18:43.724   Successfully installed the file.
+2027-01-01 15:18:43.724   -- File entry --
+2027-01-01 15:18:43.724   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\lua\http\css\ui-lightness\images\ui-icons_228ef1_256x240.png
+2027-01-01 15:18:43.724   Time stamp of our file: 2026-09-24 05:32:10.000
+2027-01-01 15:18:43.724   Installing the file.
+2027-01-01 15:18:43.726   Successfully installed the file.
+2027-01-01 15:18:43.726   -- File entry --
+2027-01-01 15:18:43.726   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\lua\http\css\ui-lightness\images\ui-icons_ef8c08_256x240.png
+2027-01-01 15:18:43.726   Time stamp of our file: 2026-09-24 05:32:10.000
+2027-01-01 15:18:43.726   Installing the file.
+2027-01-01 15:18:43.728   Successfully installed the file.
+2027-01-01 15:18:43.728   -- File entry --
+2027-01-01 15:18:43.728   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\lua\http\css\ui-lightness\images\ui-icons_ffd27a_256x240.png
+2027-01-01 15:18:43.728   Time stamp of our file: 2026-09-24 05:32:10.000
+2027-01-01 15:18:43.728   Installing the file.
+2027-01-01 15:18:43.732   Successfully installed the file.
+2027-01-01 15:18:43.732   -- File entry --
+2027-01-01 15:18:43.732   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\lua\http\css\ui-lightness\images\ui-icons_ffffff_256x240.png
+2027-01-01 15:18:43.732   Time stamp of our file: 2026-09-24 05:32:10.000
+2027-01-01 15:18:43.732   Installing the file.
+2027-01-01 15:18:43.735   Successfully installed the file.
+2027-01-01 15:18:43.735   -- File entry --
+2027-01-01 15:18:43.735   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\lua\http\dialogs\batch_window.html
+2027-01-01 15:18:43.735   Time stamp of our file: 2026-09-24 05:32:10.000
+2027-01-01 15:18:43.735   Installing the file.
+2027-01-01 15:18:43.735   Creating directory: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\lua\http\dialogs
+2027-01-01 15:18:43.737   Successfully installed the file.
+2027-01-01 15:18:43.737   -- File entry --
+2027-01-01 15:18:43.737   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\lua\http\dialogs\browse_window.html
+2027-01-01 15:18:43.738   Time stamp of our file: 2026-09-24 05:32:10.000
+2027-01-01 15:18:43.738   Installing the file.
+2027-01-01 15:18:43.739   Successfully installed the file.
+2027-01-01 15:18:43.740   -- File entry --
+2027-01-01 15:18:43.740   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\lua\http\dialogs\create_stream.html
+2027-01-01 15:18:43.740   Time stamp of our file: 2026-09-24 05:32:10.000
+2027-01-01 15:18:43.740   Installing the file.
+2027-01-01 15:18:43.743   Successfully installed the file.
+2027-01-01 15:18:43.743   -- File entry --
+2027-01-01 15:18:43.743   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\lua\http\dialogs\equalizer_window.html
+2027-01-01 15:18:43.743   Time stamp of our file: 2026-09-24 05:32:10.000
+2027-01-01 15:18:43.743   Installing the file.
+2027-01-01 15:18:43.745   Successfully installed the file.
+2027-01-01 15:18:43.745   -- File entry --
+2027-01-01 15:18:43.745   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\lua\http\dialogs\error_window.html
+2027-01-01 15:18:43.745   Time stamp of our file: 2026-09-24 05:32:10.000
+2027-01-01 15:18:43.745   Installing the file.
+2027-01-01 15:18:43.747   Successfully installed the file.
+2027-01-01 15:18:43.747   -- File entry --
+2027-01-01 15:18:43.747   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\lua\http\dialogs\mosaic_window.html
+2027-01-01 15:18:43.748   Time stamp of our file: 2026-09-24 05:32:10.000
+2027-01-01 15:18:43.748   Installing the file.
+2027-01-01 15:18:43.750   Successfully installed the file.
+2027-01-01 15:18:43.750   -- File entry --
+2027-01-01 15:18:43.751   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\lua\http\dialogs\offset_window.html
+2027-01-01 15:18:43.751   Time stamp of our file: 2026-09-24 05:32:10.000
+2027-01-01 15:18:43.751   Installing the file.
+2027-01-01 15:18:43.753   Successfully installed the file.
+2027-01-01 15:18:43.753   -- File entry --
+2027-01-01 15:18:43.753   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\lua\http\dialogs\stream_config_window.html
+2027-01-01 15:18:43.753   Time stamp of our file: 2026-09-24 05:32:10.000
+2027-01-01 15:18:43.753   Installing the file.
+2027-01-01 15:18:43.755   Successfully installed the file.
+2027-01-01 15:18:43.755   -- File entry --
+2027-01-01 15:18:43.755   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\lua\http\dialogs\stream_window.html
+2027-01-01 15:18:43.755   Time stamp of our file: 2026-09-24 05:32:10.000
+2027-01-01 15:18:43.755   Installing the file.
+2027-01-01 15:18:43.757   Successfully installed the file.
+2027-01-01 15:18:43.757   -- File entry --
+2027-01-01 15:18:43.757   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\lua\http\images\Audio-48.png
+2027-01-01 15:18:43.757   Time stamp of our file: 2026-09-24 05:32:10.000
+2027-01-01 15:18:43.757   Installing the file.
+2027-01-01 15:18:43.757   Creating directory: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\lua\http\images
+2027-01-01 15:18:43.759   Successfully installed the file.
+2027-01-01 15:18:43.759   -- File entry --
+2027-01-01 15:18:43.759   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\lua\http\images\Back-48.png
+2027-01-01 15:18:43.759   Time stamp of our file: 2026-09-24 05:32:10.000
+2027-01-01 15:18:43.759   Installing the file.
+2027-01-01 15:18:43.762   Successfully installed the file.
+2027-01-01 15:18:43.762   -- File entry --
+2027-01-01 15:18:43.762   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\lua\http\images\buttons.png
+2027-01-01 15:18:43.762   Time stamp of our file: 2026-09-24 05:32:10.000
+2027-01-01 15:18:43.762   Installing the file.
+2027-01-01 15:18:43.766   Successfully installed the file.
+2027-01-01 15:18:43.767   -- File entry --
+2027-01-01 15:18:43.767   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\lua\http\images\Folder-48.png
+2027-01-01 15:18:43.767   Time stamp of our file: 2026-09-24 05:32:10.000
+2027-01-01 15:18:43.767   Installing the file.
+2027-01-01 15:18:43.769   Successfully installed the file.
+2027-01-01 15:18:43.769   -- File entry --
+2027-01-01 15:18:43.769   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\lua\http\images\Other-48.png
+2027-01-01 15:18:43.769   Time stamp of our file: 2026-09-24 05:32:10.000
+2027-01-01 15:18:43.769   Installing the file.
+2027-01-01 15:18:43.771   Successfully installed the file.
+2027-01-01 15:18:43.771   -- File entry --
+2027-01-01 15:18:43.771   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\lua\http\images\speaker-32.png
+2027-01-01 15:18:43.771   Time stamp of our file: 2026-09-24 05:32:10.000
+2027-01-01 15:18:43.771   Installing the file.
+2027-01-01 15:18:43.773   Successfully installed the file.
+2027-01-01 15:18:43.773   -- File entry --
+2027-01-01 15:18:43.773   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\lua\http\images\Video-48.png
+2027-01-01 15:18:43.773   Time stamp of our file: 2026-09-24 05:32:10.000
+2027-01-01 15:18:43.773   Installing the file.
+2027-01-01 15:18:43.775   Successfully installed the file.
+2027-01-01 15:18:43.776   -- File entry --
+2027-01-01 15:18:43.776   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\lua\http\images\vlc-48.png
+2027-01-01 15:18:43.776   Time stamp of our file: 2026-09-24 05:32:10.000
+2027-01-01 15:18:43.776   Installing the file.
+2027-01-01 15:18:43.779   Successfully installed the file.
+2027-01-01 15:18:43.779   -- File entry --
+2027-01-01 15:18:43.779   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\lua\http\images\vlc16x16.png
+2027-01-01 15:18:43.779   Time stamp of our file: 2026-09-24 05:32:10.000
+2027-01-01 15:18:43.779   Installing the file.
+2027-01-01 15:18:43.783   Successfully installed the file.
+2027-01-01 15:18:43.783   -- File entry --
+2027-01-01 15:18:43.783   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\lua\http\js\common.js
+2027-01-01 15:18:43.783   Time stamp of our file: 2026-09-24 05:32:10.000
+2027-01-01 15:18:43.783   Installing the file.
+2027-01-01 15:18:43.783   Creating directory: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\lua\http\js
+2027-01-01 15:18:43.785   Successfully installed the file.
+2027-01-01 15:18:43.785   -- File entry --
+2027-01-01 15:18:43.786   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\lua\http\js\controllers.js
+2027-01-01 15:18:43.786   Time stamp of our file: 2026-09-24 05:32:10.000
+2027-01-01 15:18:43.786   Installing the file.
+2027-01-01 15:18:43.787   Successfully installed the file.
+2027-01-01 15:18:43.787   -- File entry --
+2027-01-01 15:18:43.787   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\lua\http\js\jquery.jstree.js
+2027-01-01 15:18:43.788   Time stamp of our file: 2026-09-24 05:32:10.000
+2027-01-01 15:18:43.788   Installing the file.
+2027-01-01 15:18:43.792   Successfully installed the file.
+2027-01-01 15:18:43.792   -- File entry --
+2027-01-01 15:18:43.792   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\lua\http\js\ui.js
+2027-01-01 15:18:43.793   Time stamp of our file: 2026-09-24 05:32:10.000
+2027-01-01 15:18:43.793   Installing the file.
+2027-01-01 15:18:43.796   Successfully installed the file.
+2027-01-01 15:18:43.796   -- File entry --
+2027-01-01 15:18:43.796   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\lua\http\requests\browse.json
+2027-01-01 15:18:43.796   Time stamp of our file: 2026-09-24 05:32:10.000
+2027-01-01 15:18:43.796   Installing the file.
+2027-01-01 15:18:43.798   Creating directory: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\lua\http\requests
+2027-01-01 15:18:43.801   Successfully installed the file.
+2027-01-01 15:18:43.801   -- File entry --
+2027-01-01 15:18:43.801   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\lua\http\requests\browse.xml
+2027-01-01 15:18:43.801   Time stamp of our file: 2026-09-24 05:32:10.000
+2027-01-01 15:18:43.801   Installing the file.
+2027-01-01 15:18:43.803   Successfully installed the file.
+2027-01-01 15:18:43.803   -- File entry --
+2027-01-01 15:18:43.803   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\lua\http\requests\playlist.json
+2027-01-01 15:18:43.804   Time stamp of our file: 2026-09-24 05:32:10.000
+2027-01-01 15:18:43.804   Installing the file.
+2027-01-01 15:18:43.806   Successfully installed the file.
+2027-01-01 15:18:43.806   -- File entry --
+2027-01-01 15:18:43.806   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\lua\http\requests\playlist.xml
+2027-01-01 15:18:43.806   Time stamp of our file: 2026-09-24 05:32:10.000
+2027-01-01 15:18:43.806   Installing the file.
+2027-01-01 15:18:43.808   Successfully installed the file.
+2027-01-01 15:18:43.808   -- File entry --
+2027-01-01 15:18:43.808   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\lua\http\requests\playlist_jstree.xml
+2027-01-01 15:18:43.808   Time stamp of our file: 2026-09-24 05:32:10.000
+2027-01-01 15:18:43.808   Installing the file.
+2027-01-01 15:18:43.809   Successfully installed the file.
+2027-01-01 15:18:43.809   -- File entry --
+2027-01-01 15:18:43.809   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\lua\http\requests\README.txt
+2027-01-01 15:18:43.810   Time stamp of our file: 2026-09-24 05:32:10.000
+2027-01-01 15:18:43.810   Installing the file.
+2027-01-01 15:18:43.811   Successfully installed the file.
+2027-01-01 15:18:43.811   -- File entry --
+2027-01-01 15:18:43.811   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\lua\http\requests\status.json
+2027-01-01 15:18:43.811   Time stamp of our file: 2026-09-24 05:32:10.000
+2027-01-01 15:18:43.811   Installing the file.
+2027-01-01 15:18:43.815   Successfully installed the file.
+2027-01-01 15:18:43.815   -- File entry --
+2027-01-01 15:18:43.815   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\lua\http\requests\status.xml
+2027-01-01 15:18:43.815   Time stamp of our file: 2026-09-24 05:32:10.000
+2027-01-01 15:18:43.815   Installing the file.
+2027-01-01 15:18:43.818   Successfully installed the file.
+2027-01-01 15:18:43.818   -- File entry --
+2027-01-01 15:18:43.818   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\lua\http\requests\vlm.xml
+2027-01-01 15:18:43.819   Time stamp of our file: 2026-09-24 05:32:10.000
+2027-01-01 15:18:43.819   Installing the file.
+2027-01-01 15:18:43.820   Successfully installed the file.
+2027-01-01 15:18:43.821   -- File entry --
+2027-01-01 15:18:43.821   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\lua\http\requests\vlm_cmd.xml
+2027-01-01 15:18:43.821   Time stamp of our file: 2026-09-24 05:32:10.000
+2027-01-01 15:18:43.821   Installing the file.
+2027-01-01 15:18:43.822   Successfully installed the file.
+2027-01-01 15:18:43.822   -- File entry --
+2027-01-01 15:18:43.822   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\lua\intf\cli.luac
+2027-01-01 15:18:43.823   Time stamp of our file: 2026-09-24 05:32:10.000
+2027-01-01 15:18:43.823   Installing the file.
+2027-01-01 15:18:43.823   Creating directory: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\lua\intf
+2027-01-01 15:18:43.825   Successfully installed the file.
+2027-01-01 15:18:43.825   -- File entry --
+2027-01-01 15:18:43.825   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\lua\intf\dummy.luac
+2027-01-01 15:18:43.826   Time stamp of our file: 2026-09-24 05:32:10.000
+2027-01-01 15:18:43.826   Installing the file.
+2027-01-01 15:18:43.827   Successfully installed the file.
+2027-01-01 15:18:43.827   -- File entry --
+2027-01-01 15:18:43.827   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\lua\intf\dumpmeta.luac
+2027-01-01 15:18:43.827   Time stamp of our file: 2026-09-24 05:32:10.000
+2027-01-01 15:18:43.827   Installing the file.
+2027-01-01 15:18:43.828   Successfully installed the file.
+2027-01-01 15:18:43.828   -- File entry --
+2027-01-01 15:18:43.828   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\lua\intf\http.luac
+2027-01-01 15:18:43.828   Time stamp of our file: 2026-09-24 05:32:10.000
+2027-01-01 15:18:43.828   Installing the file.
+2027-01-01 15:18:43.831   Successfully installed the file.
+2027-01-01 15:18:43.831   -- File entry --
+2027-01-01 15:18:43.832   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\lua\intf\luac.luac
+2027-01-01 15:18:43.832   Time stamp of our file: 2026-09-24 05:32:10.000
+2027-01-01 15:18:43.832   Installing the file.
+2027-01-01 15:18:43.834   Successfully installed the file.
+2027-01-01 15:18:43.834   -- File entry --
+2027-01-01 15:18:43.834   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\lua\intf\telnet.luac
+2027-01-01 15:18:43.834   Time stamp of our file: 2026-09-24 05:32:10.000
+2027-01-01 15:18:43.834   Installing the file.
+2027-01-01 15:18:43.836   Successfully installed the file.
+2027-01-01 15:18:43.836   -- File entry --
+2027-01-01 15:18:43.836   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\lua\intf\modules\host.luac
+2027-01-01 15:18:43.836   Time stamp of our file: 2026-09-24 05:32:10.000
+2027-01-01 15:18:43.836   Installing the file.
+2027-01-01 15:18:43.836   Creating directory: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\lua\intf\modules
+2027-01-01 15:18:43.839   Successfully installed the file.
+2027-01-01 15:18:43.839   -- File entry --
+2027-01-01 15:18:43.839   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\lua\intf\modules\httprequests.luac
+2027-01-01 15:18:43.839   Time stamp of our file: 2026-09-24 05:32:10.000
+2027-01-01 15:18:43.839   Installing the file.
+2027-01-01 15:18:43.841   Successfully installed the file.
+2027-01-01 15:18:43.841   -- File entry --
+2027-01-01 15:18:43.842   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\lua\meta\art\00_musicbrainz.luac
+2027-01-01 15:18:43.842   Time stamp of our file: 2026-09-24 05:32:10.000
+2027-01-01 15:18:43.842   Installing the file.
+2027-01-01 15:18:43.842   Creating directory: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\lua\meta
+2027-01-01 15:18:43.842   Creating directory: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\lua\meta\art
+2027-01-01 15:18:43.844   Successfully installed the file.
+2027-01-01 15:18:43.844   -- File entry --
+2027-01-01 15:18:43.844   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\lua\meta\art\01_googleimage.luac
+2027-01-01 15:18:43.844   Time stamp of our file: 2026-09-24 05:32:10.000
+2027-01-01 15:18:43.844   Installing the file.
+2027-01-01 15:18:43.845   Successfully installed the file.
+2027-01-01 15:18:43.845   -- File entry --
+2027-01-01 15:18:43.845   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\lua\meta\art\02_frenchtv.luac
+2027-01-01 15:18:43.845   Time stamp of our file: 2026-09-24 05:32:10.000
+2027-01-01 15:18:43.845   Installing the file.
+2027-01-01 15:18:43.848   Successfully installed the file.
+2027-01-01 15:18:43.848   -- File entry --
+2027-01-01 15:18:43.848   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\lua\meta\art\03_lastfm.luac
+2027-01-01 15:18:43.849   Time stamp of our file: 2026-09-24 05:32:10.000
+2027-01-01 15:18:43.849   Installing the file.
+2027-01-01 15:18:43.851   Successfully installed the file.
+2027-01-01 15:18:43.851   -- File entry --
+2027-01-01 15:18:43.851   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\lua\meta\reader\filename.luac
+2027-01-01 15:18:43.851   Time stamp of our file: 2026-09-24 05:32:10.000
+2027-01-01 15:18:43.851   Installing the file.
+2027-01-01 15:18:43.851   Creating directory: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\lua\meta\reader
+2027-01-01 15:18:43.854   Successfully installed the file.
+2027-01-01 15:18:43.854   -- File entry --
+2027-01-01 15:18:43.854   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\lua\modules\common.luac
+2027-01-01 15:18:43.854   Time stamp of our file: 2026-09-24 05:32:10.000
+2027-01-01 15:18:43.854   Installing the file.
+2027-01-01 15:18:43.854   Creating directory: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\lua\modules
+2027-01-01 15:18:43.857   Successfully installed the file.
+2027-01-01 15:18:43.857   -- File entry --
+2027-01-01 15:18:43.857   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\lua\modules\dkjson.luac
+2027-01-01 15:18:43.857   Time stamp of our file: 2026-09-24 05:32:10.000
+2027-01-01 15:18:43.857   Installing the file.
+2027-01-01 15:18:43.859   Successfully installed the file.
+2027-01-01 15:18:43.859   -- File entry --
+2027-01-01 15:18:43.859   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\lua\modules\sandbox.luac
+2027-01-01 15:18:43.860   Time stamp of our file: 2026-09-24 05:32:10.000
+2027-01-01 15:18:43.860   Installing the file.
+2027-01-01 15:18:43.861   Successfully installed the file.
+2027-01-01 15:18:43.861   -- File entry --
+2027-01-01 15:18:43.861   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\lua\modules\simplexml.luac
+2027-01-01 15:18:43.861   Time stamp of our file: 2026-09-24 05:32:10.000
+2027-01-01 15:18:43.861   Installing the file.
+2027-01-01 15:18:43.862   Successfully installed the file.
+2027-01-01 15:18:43.862   -- File entry --
+2027-01-01 15:18:43.862   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\lua\playlist\anevia_streams.luac
+2027-01-01 15:18:43.863   Time stamp of our file: 2026-09-24 05:32:10.000
+2027-01-01 15:18:43.863   Installing the file.
+2027-01-01 15:18:43.863   Creating directory: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\lua\playlist
+2027-01-01 15:18:43.866   Successfully installed the file.
+2027-01-01 15:18:43.866   -- File entry --
+2027-01-01 15:18:43.866   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\lua\playlist\anevia_xml.luac
+2027-01-01 15:18:43.867   Time stamp of our file: 2026-09-24 05:32:10.000
+2027-01-01 15:18:43.867   Installing the file.
+2027-01-01 15:18:43.868   Successfully installed the file.
+2027-01-01 15:18:43.869   -- File entry --
+2027-01-01 15:18:43.869   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\lua\playlist\appletrailers.luac
+2027-01-01 15:18:43.869   Time stamp of our file: 2026-09-24 05:32:10.000
+2027-01-01 15:18:43.869   Installing the file.
+2027-01-01 15:18:43.871   Successfully installed the file.
+2027-01-01 15:18:43.871   -- File entry --
+2027-01-01 15:18:43.871   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\lua\playlist\bbc_co_uk.luac
+2027-01-01 15:18:43.872   Time stamp of our file: 2026-09-24 05:32:10.000
+2027-01-01 15:18:43.872   Installing the file.
+2027-01-01 15:18:43.874   Successfully installed the file.
+2027-01-01 15:18:43.874   -- File entry --
+2027-01-01 15:18:43.874   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\lua\playlist\cue.luac
+2027-01-01 15:18:43.874   Time stamp of our file: 2026-09-24 05:32:10.000
+2027-01-01 15:18:43.874   Installing the file.
+2027-01-01 15:18:43.876   Successfully installed the file.
+2027-01-01 15:18:43.876   -- File entry --
+2027-01-01 15:18:43.876   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\lua\playlist\dailymotion.luac
+2027-01-01 15:18:43.876   Time stamp of our file: 2026-09-24 05:32:10.000
+2027-01-01 15:18:43.876   Installing the file.
+2027-01-01 15:18:43.878   Successfully installed the file.
+2027-01-01 15:18:43.878   -- File entry --
+2027-01-01 15:18:43.878   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\lua\playlist\jamendo.luac
+2027-01-01 15:18:43.878   Time stamp of our file: 2026-09-24 05:32:10.000
+2027-01-01 15:18:43.878   Installing the file.
+2027-01-01 15:18:43.881   Successfully installed the file.
+2027-01-01 15:18:43.881   -- File entry --
+2027-01-01 15:18:43.881   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\lua\playlist\koreus.luac
+2027-01-01 15:18:43.882   Time stamp of our file: 2026-09-24 05:32:10.000
+2027-01-01 15:18:43.882   Installing the file.
+2027-01-01 15:18:43.883   Successfully installed the file.
+2027-01-01 15:18:43.884   -- File entry --
+2027-01-01 15:18:43.884   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\lua\playlist\liveleak.luac
+2027-01-01 15:18:43.884   Time stamp of our file: 2026-09-24 05:32:10.000
+2027-01-01 15:18:43.884   Installing the file.
+2027-01-01 15:18:43.886   Successfully installed the file.
+2027-01-01 15:18:43.886   -- File entry --
+2027-01-01 15:18:43.886   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\lua\playlist\newgrounds.luac
+2027-01-01 15:18:43.886   Time stamp of our file: 2026-09-24 05:32:10.000
+2027-01-01 15:18:43.886   Installing the file.
+2027-01-01 15:18:43.889   Successfully installed the file.
+2027-01-01 15:18:43.889   -- File entry --
+2027-01-01 15:18:43.889   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\lua\playlist\rockbox_fm_presets.luac
+2027-01-01 15:18:43.889   Time stamp of our file: 2026-09-24 05:32:10.000
+2027-01-01 15:18:43.889   Installing the file.
+2027-01-01 15:18:43.891   Successfully installed the file.
+2027-01-01 15:18:43.891   -- File entry --
+2027-01-01 15:18:43.891   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\lua\playlist\soundcloud.luac
+2027-01-01 15:18:43.891   Time stamp of our file: 2026-09-24 05:32:10.000
+2027-01-01 15:18:43.891   Installing the file.
+2027-01-01 15:18:43.892   Successfully installed the file.
+2027-01-01 15:18:43.893   -- File entry --
+2027-01-01 15:18:43.893   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\lua\playlist\twitch.luac
+2027-01-01 15:18:43.893   Time stamp of our file: 2026-09-24 05:32:10.000
+2027-01-01 15:18:43.893   Installing the file.
+2027-01-01 15:18:43.894   Successfully installed the file.
+2027-01-01 15:18:43.894   -- File entry --
+2027-01-01 15:18:43.894   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\lua\playlist\vimeo.luac
+2027-01-01 15:18:43.894   Time stamp of our file: 2026-09-24 05:32:10.000
+2027-01-01 15:18:43.894   Installing the file.
+2027-01-01 15:18:43.895   Successfully installed the file.
+2027-01-01 15:18:43.895   -- File entry --
+2027-01-01 15:18:43.895   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\lua\playlist\vocaroo.luac
+2027-01-01 15:18:43.896   Time stamp of our file: 2026-09-24 05:32:10.000
+2027-01-01 15:18:43.896   Installing the file.
+2027-01-01 15:18:43.898   Successfully installed the file.
+2027-01-01 15:18:43.898   -- File entry --
+2027-01-01 15:18:43.898   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\lua\sd\icecast.luac
+2027-01-01 15:18:43.898   Time stamp of our file: 2026-09-24 05:32:10.000
+2027-01-01 15:18:43.898   Installing the file.
+2027-01-01 15:18:43.899   Creating directory: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\lua\sd
+2027-01-01 15:18:43.901   Successfully installed the file.
+2027-01-01 15:18:43.901   -- File entry --
+2027-01-01 15:18:43.901   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\lua\sd\jamendo.luac
+2027-01-01 15:18:43.901   Time stamp of our file: 2026-09-24 05:32:10.000
+2027-01-01 15:18:43.901   Installing the file.
+2027-01-01 15:18:43.903   Successfully installed the file.
+2027-01-01 15:18:43.903   -- File entry --
+2027-01-01 15:18:43.903   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\access\libaccess_concat_plugin.dll
+2027-01-01 15:18:43.903   Time stamp of our file: 2026-09-24 05:32:52.000
+2027-01-01 15:18:43.903   Installing the file.
+2027-01-01 15:18:43.903   Creating directory: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins
+2027-01-01 15:18:43.904   Creating directory: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\access
+2027-01-01 15:18:43.907   Successfully installed the file.
+2027-01-01 15:18:43.907   -- File entry --
+2027-01-01 15:18:43.907   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\access\libaccess_imem_plugin.dll
+2027-01-01 15:18:43.908   Time stamp of our file: 2026-09-24 05:32:54.000
+2027-01-01 15:18:43.908   Installing the file.
+2027-01-01 15:18:43.913   Successfully installed the file.
+2027-01-01 15:18:43.913   -- File entry --
+2027-01-01 15:18:43.913   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\access\libaccess_mms_plugin.dll
+2027-01-01 15:18:43.914   Time stamp of our file: 2026-09-24 05:32:54.000
+2027-01-01 15:18:43.914   Installing the file.
+2027-01-01 15:18:43.921   Successfully installed the file.
+2027-01-01 15:18:43.921   -- File entry --
+2027-01-01 15:18:43.921   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\access\libaccess_srt_plugin.dll
+2027-01-01 15:18:43.921   Time stamp of our file: 2026-09-24 05:32:54.000
+2027-01-01 15:18:43.921   Installing the file.
+2027-01-01 15:18:44.053   Successfully installed the file.
+2027-01-01 15:18:44.053   -- File entry --
+2027-01-01 15:18:44.053   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\access\libaccess_wasapi_plugin.dll
+2027-01-01 15:18:44.053   Time stamp of our file: 2026-09-24 05:33:02.000
+2027-01-01 15:18:44.053   Installing the file.
+2027-01-01 15:18:44.058   Successfully installed the file.
+2027-01-01 15:18:44.058   -- File entry --
+2027-01-01 15:18:44.058   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\access\libattachment_plugin.dll
+2027-01-01 15:18:44.058   Time stamp of our file: 2026-09-24 05:32:54.000
+2027-01-01 15:18:44.058   Installing the file.
+2027-01-01 15:18:44.061   Successfully installed the file.
+2027-01-01 15:18:44.061   -- File entry --
+2027-01-01 15:18:44.061   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\access\libbluray-awt-j2se-1.4.1.jar
+2027-01-01 15:18:44.062   Time stamp of our file: 2026-09-24 05:33:02.000
+2027-01-01 15:18:44.062   Installing the file.
+2027-01-01 15:18:44.068   Successfully installed the file.
+2027-01-01 15:18:44.068   -- File entry --
+2027-01-01 15:18:44.068   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\access\libbluray-j2se-1.4.1.jar
+2027-01-01 15:18:44.068   Time stamp of our file: 2026-09-24 05:32:52.000
+2027-01-01 15:18:44.068   Installing the file.
+2027-01-01 15:18:44.111   Successfully installed the file.
+2027-01-01 15:18:44.111   -- File entry --
+2027-01-01 15:18:44.111   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\access\libcdda_plugin.dll
+2027-01-01 15:18:44.111   Time stamp of our file: 2026-09-24 05:32:54.000
+2027-01-01 15:18:44.111   Installing the file.
+2027-01-01 15:18:44.144   Successfully installed the file.
+2027-01-01 15:18:44.145   -- File entry --
+2027-01-01 15:18:44.145   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\access\libdcp_plugin.dll
+2027-01-01 15:18:44.145   Time stamp of our file: 2026-09-24 05:32:56.000
+2027-01-01 15:18:44.145   Installing the file.
+2027-01-01 15:18:44.205   Successfully installed the file.
+2027-01-01 15:18:44.206   -- File entry --
+2027-01-01 15:18:44.206   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\access\libdtv_plugin.dll
+2027-01-01 15:18:44.206   Time stamp of our file: 2026-09-24 05:32:56.000
+2027-01-01 15:18:44.206   Installing the file.
+2027-01-01 15:18:44.232   Successfully installed the file.
+2027-01-01 15:18:44.232   -- File entry --
+2027-01-01 15:18:44.232   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\access\libfilesystem_plugin.dll
+2027-01-01 15:18:44.232   Time stamp of our file: 2026-09-24 05:33:02.000
+2027-01-01 15:18:44.232   Installing the file.
+2027-01-01 15:18:44.237   Successfully installed the file.
+2027-01-01 15:18:44.237   -- File entry --
+2027-01-01 15:18:44.237   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\access\libftp_plugin.dll
+2027-01-01 15:18:44.237   Time stamp of our file: 2026-09-24 05:32:58.000
+2027-01-01 15:18:44.237   Installing the file.
+2027-01-01 15:18:44.243   Successfully installed the file.
+2027-01-01 15:18:44.243   -- File entry --
+2027-01-01 15:18:44.243   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\access\libhttps_plugin.dll
+2027-01-01 15:18:44.243   Time stamp of our file: 2026-09-24 05:32:58.000
+2027-01-01 15:18:44.243   Installing the file.
+2027-01-01 15:18:44.251   Successfully installed the file.
+2027-01-01 15:18:44.251   -- File entry --
+2027-01-01 15:18:44.251   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\access\libhttp_plugin.dll
+2027-01-01 15:18:44.251   Time stamp of our file: 2026-09-24 05:32:58.000
+2027-01-01 15:18:44.251   Installing the file.
+2027-01-01 15:18:44.257   Successfully installed the file.
+2027-01-01 15:18:44.257   -- File entry --
+2027-01-01 15:18:44.257   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\access\libidummy_plugin.dll
+2027-01-01 15:18:44.257   Time stamp of our file: 2026-09-24 05:32:58.000
+2027-01-01 15:18:44.257   Installing the file.
+2027-01-01 15:18:44.261   Successfully installed the file.
+2027-01-01 15:18:44.261   -- File entry --
+2027-01-01 15:18:44.261   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\access\libimem_plugin.dll
+2027-01-01 15:18:44.261   Time stamp of our file: 2026-09-24 05:32:58.000
+2027-01-01 15:18:44.261   Installing the file.
+2027-01-01 15:18:44.265   Successfully installed the file.
+2027-01-01 15:18:44.265   -- File entry --
+2027-01-01 15:18:44.265   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\access\liblibbluray_plugin.dll
+2027-01-01 15:18:44.265   Time stamp of our file: 2026-09-24 05:32:58.000
+2027-01-01 15:18:44.265   Installing the file.
+2027-01-01 15:18:44.318   Successfully installed the file.
+2027-01-01 15:18:44.318   -- File entry --
+2027-01-01 15:18:44.318   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\access\liblive555_plugin.dll
+2027-01-01 15:18:44.318   Time stamp of our file: 2026-09-24 05:32:58.000
+2027-01-01 15:18:44.318   Installing the file.
+2027-01-01 15:18:44.338   Successfully installed the file.
+2027-01-01 15:18:44.338   -- File entry --
+2027-01-01 15:18:44.338   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\access\libnfs_plugin.dll
+2027-01-01 15:18:44.338   Time stamp of our file: 2026-09-24 05:32:58.000
+2027-01-01 15:18:44.338   Installing the file.
+2027-01-01 15:18:44.350   Successfully installed the file.
+2027-01-01 15:18:44.350   -- File entry --
+2027-01-01 15:18:44.350   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\access\librist_plugin.dll
+2027-01-01 15:18:44.350   Time stamp of our file: 2026-09-24 05:32:58.000
+2027-01-01 15:18:44.350   Installing the file.
+2027-01-01 15:18:44.444   Successfully installed the file.
+2027-01-01 15:18:44.444   -- File entry --
+2027-01-01 15:18:44.444   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\access\librtp_plugin.dll
+2027-01-01 15:18:44.444   Time stamp of our file: 2026-09-24 05:33:00.000
+2027-01-01 15:18:44.444   Installing the file.
+2027-01-01 15:18:44.475   Successfully installed the file.
+2027-01-01 15:18:44.475   -- File entry --
+2027-01-01 15:18:44.475   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\access\libsatip_plugin.dll
+2027-01-01 15:18:44.475   Time stamp of our file: 2026-09-24 05:33:00.000
+2027-01-01 15:18:44.475   Installing the file.
+2027-01-01 15:18:44.481   Successfully installed the file.
+2027-01-01 15:18:44.481   -- File entry --
+2027-01-01 15:18:44.481   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\access\libscreen_plugin.dll
+2027-01-01 15:18:44.481   Time stamp of our file: 2026-09-24 05:33:00.000
+2027-01-01 15:18:44.481   Installing the file.
+2027-01-01 15:18:44.486   Successfully installed the file.
+2027-01-01 15:18:44.486   -- File entry --
+2027-01-01 15:18:44.486   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\access\libsdp_plugin.dll
+2027-01-01 15:18:44.486   Time stamp of our file: 2026-09-24 05:33:00.000
+2027-01-01 15:18:44.486   Installing the file.
+2027-01-01 15:18:44.491   Successfully installed the file.
+2027-01-01 15:18:44.491   -- File entry --
+2027-01-01 15:18:44.491   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\access\libsftp_plugin.dll
+2027-01-01 15:18:44.491   Time stamp of our file: 2026-09-24 05:33:00.000
+2027-01-01 15:18:44.491   Installing the file.
+2027-01-01 15:18:44.517   Successfully installed the file.
+2027-01-01 15:18:44.517   -- File entry --
+2027-01-01 15:18:44.517   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\access\libshm_plugin.dll
+2027-01-01 15:18:44.517   Time stamp of our file: 2026-09-24 05:33:00.000
+2027-01-01 15:18:44.517   Installing the file.
+2027-01-01 15:18:44.521   Successfully installed the file.
+2027-01-01 15:18:44.521   -- File entry --
+2027-01-01 15:18:44.522   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\access\libsmb_plugin.dll
+2027-01-01 15:18:44.522   Time stamp of our file: 2026-09-24 05:33:00.000
+2027-01-01 15:18:44.522   Installing the file.
+2027-01-01 15:18:44.526   Successfully installed the file.
+2027-01-01 15:18:44.526   -- File entry --
+2027-01-01 15:18:44.526   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\access\libtcp_plugin.dll
+2027-01-01 15:18:44.526   Time stamp of our file: 2026-09-24 05:33:00.000
+2027-01-01 15:18:44.526   Installing the file.
+2027-01-01 15:18:44.529   Successfully installed the file.
+2027-01-01 15:18:44.529   -- File entry --
+2027-01-01 15:18:44.530   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\access\libtimecode_plugin.dll
+2027-01-01 15:18:44.531   Time stamp of our file: 2026-09-24 05:33:00.000
+2027-01-01 15:18:44.531   Installing the file.
+2027-01-01 15:18:44.535   Successfully installed the file.
+2027-01-01 15:18:44.535   -- File entry --
+2027-01-01 15:18:44.535   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\access\libudp_plugin.dll
+2027-01-01 15:18:44.536   Time stamp of our file: 2026-09-24 05:33:00.000
+2027-01-01 15:18:44.536   Installing the file.
+2027-01-01 15:18:44.540   Successfully installed the file.
+2027-01-01 15:18:44.540   -- File entry --
+2027-01-01 15:18:44.540   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\access\libvcd_plugin.dll
+2027-01-01 15:18:44.541   Time stamp of our file: 2026-09-24 05:33:00.000
+2027-01-01 15:18:44.541   Installing the file.
+2027-01-01 15:18:44.546   Successfully installed the file.
+2027-01-01 15:18:44.546   -- File entry --
+2027-01-01 15:18:44.546   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\access\libvdr_plugin.dll
+2027-01-01 15:18:44.546   Time stamp of our file: 2026-09-24 05:33:00.000
+2027-01-01 15:18:44.546   Installing the file.
+2027-01-01 15:18:44.552   Successfully installed the file.
+2027-01-01 15:18:44.552   -- File entry --
+2027-01-01 15:18:44.552   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\access_output\libaccess_output_dummy_plugin.dll
+2027-01-01 15:18:44.552   Time stamp of our file: 2026-09-24 05:33:02.000
+2027-01-01 15:18:44.552   Installing the file.
+2027-01-01 15:18:44.553   Creating directory: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\access_output
+2027-01-01 15:18:44.557   Successfully installed the file.
+2027-01-01 15:18:44.558   -- File entry --
+2027-01-01 15:18:44.558   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\access_output\libaccess_output_file_plugin.dll
+2027-01-01 15:18:44.558   Time stamp of our file: 2026-09-24 05:33:02.000
+2027-01-01 15:18:44.558   Installing the file.
+2027-01-01 15:18:44.561   Successfully installed the file.
+2027-01-01 15:18:44.561   -- File entry --
+2027-01-01 15:18:44.561   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\access_output\libaccess_output_http_plugin.dll
+2027-01-01 15:18:44.562   Time stamp of our file: 2026-09-24 05:33:02.000
+2027-01-01 15:18:44.562   Installing the file.
+2027-01-01 15:18:44.566   Successfully installed the file.
+2027-01-01 15:18:44.566   -- File entry --
+2027-01-01 15:18:44.566   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\access_output\libaccess_output_livehttp_plugin.dll
+2027-01-01 15:18:44.566   Time stamp of our file: 2026-09-24 05:33:02.000
+2027-01-01 15:18:44.566   Installing the file.
+2027-01-01 15:18:44.585   Successfully installed the file.
+2027-01-01 15:18:44.585   -- File entry --
+2027-01-01 15:18:44.585   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\access_output\libaccess_output_rist_plugin.dll
+2027-01-01 15:18:44.585   Time stamp of our file: 2026-09-24 05:33:04.000
+2027-01-01 15:18:44.585   Installing the file.
+2027-01-01 15:18:44.637   Successfully installed the file.
+2027-01-01 15:18:44.637   -- File entry --
+2027-01-01 15:18:44.637   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\access_output\libaccess_output_shout_plugin.dll
+2027-01-01 15:18:44.638   Time stamp of our file: 2026-09-24 05:33:04.000
+2027-01-01 15:18:44.638   Installing the file.
+2027-01-01 15:18:44.657   Successfully installed the file.
+2027-01-01 15:18:44.657   -- File entry --
+2027-01-01 15:18:44.657   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\access_output\libaccess_output_srt_plugin.dll
+2027-01-01 15:18:44.658   Time stamp of our file: 2026-09-24 05:33:04.000
+2027-01-01 15:18:44.658   Installing the file.
+2027-01-01 15:18:44.744   Successfully installed the file.
+2027-01-01 15:18:44.744   -- File entry --
+2027-01-01 15:18:44.744   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\access_output\libaccess_output_udp_plugin.dll
+2027-01-01 15:18:44.744   Time stamp of our file: 2026-09-24 05:33:04.000
+2027-01-01 15:18:44.744   Installing the file.
+2027-01-01 15:18:44.749   Successfully installed the file.
+2027-01-01 15:18:44.749   -- File entry --
+2027-01-01 15:18:44.749   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\audio_filter\libaudiobargraph_a_plugin.dll
+2027-01-01 15:18:44.749   Time stamp of our file: 2026-09-24 05:32:12.000
+2027-01-01 15:18:44.749   Installing the file.
+2027-01-01 15:18:44.749   Creating directory: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\audio_filter
+2027-01-01 15:18:44.755   Successfully installed the file.
+2027-01-01 15:18:44.755   -- File entry --
+2027-01-01 15:18:44.755   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\audio_filter\libaudio_format_plugin.dll
+2027-01-01 15:18:44.756   Time stamp of our file: 2026-09-24 05:32:14.000
+2027-01-01 15:18:44.756   Installing the file.
+2027-01-01 15:18:44.761   Successfully installed the file.
+2027-01-01 15:18:44.761   -- File entry --
+2027-01-01 15:18:44.761   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\audio_filter\libchorus_flanger_plugin.dll
+2027-01-01 15:18:44.761   Time stamp of our file: 2026-09-24 05:32:12.000
+2027-01-01 15:18:44.761   Installing the file.
+2027-01-01 15:18:44.766   Successfully installed the file.
+2027-01-01 15:18:44.766   -- File entry --
+2027-01-01 15:18:44.766   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\audio_filter\libcompressor_plugin.dll
+2027-01-01 15:18:44.766   Time stamp of our file: 2026-09-24 05:32:12.000
+2027-01-01 15:18:44.766   Installing the file.
+2027-01-01 15:18:44.771   Successfully installed the file.
+2027-01-01 15:18:44.771   -- File entry --
+2027-01-01 15:18:44.771   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\audio_filter\libdolby_surround_decoder_plugin.dll
+2027-01-01 15:18:44.771   Time stamp of our file: 2026-09-24 05:32:12.000
+2027-01-01 15:18:44.771   Installing the file.
+2027-01-01 15:18:44.775   Successfully installed the file.
+2027-01-01 15:18:44.775   -- File entry --
+2027-01-01 15:18:44.775   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\audio_filter\libequalizer_plugin.dll
+2027-01-01 15:18:44.776   Time stamp of our file: 2026-09-24 05:32:12.000
+2027-01-01 15:18:44.776   Installing the file.
+2027-01-01 15:18:44.781   Successfully installed the file.
+2027-01-01 15:18:44.781   -- File entry --
+2027-01-01 15:18:44.781   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\audio_filter\libgain_plugin.dll
+2027-01-01 15:18:44.781   Time stamp of our file: 2026-09-24 05:32:12.000
+2027-01-01 15:18:44.781   Installing the file.
+2027-01-01 15:18:44.784   Successfully installed the file.
+2027-01-01 15:18:44.785   -- File entry --
+2027-01-01 15:18:44.785   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\audio_filter\libheadphone_channel_mixer_plugin.dll
+2027-01-01 15:18:44.785   Time stamp of our file: 2026-09-24 05:32:12.000
+2027-01-01 15:18:44.785   Installing the file.
+2027-01-01 15:18:44.789   Successfully installed the file.
+2027-01-01 15:18:44.789   -- File entry --
+2027-01-01 15:18:44.789   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\audio_filter\libkaraoke_plugin.dll
+2027-01-01 15:18:44.789   Time stamp of our file: 2026-09-24 05:32:12.000
+2027-01-01 15:18:44.789   Installing the file.
+2027-01-01 15:18:44.793   Successfully installed the file.
+2027-01-01 15:18:44.793   -- File entry --
+2027-01-01 15:18:44.793   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\audio_filter\libnormvol_plugin.dll
+2027-01-01 15:18:44.794   Time stamp of our file: 2026-09-24 05:32:12.000
+2027-01-01 15:18:44.794   Installing the file.
+2027-01-01 15:18:44.798   Successfully installed the file.
+2027-01-01 15:18:44.798   -- File entry --
+2027-01-01 15:18:44.798   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\audio_filter\libparam_eq_plugin.dll
+2027-01-01 15:18:44.799   Time stamp of our file: 2026-09-24 05:32:12.000
+2027-01-01 15:18:44.799   Installing the file.
+2027-01-01 15:18:44.802   Successfully installed the file.
+2027-01-01 15:18:44.802   -- File entry --
+2027-01-01 15:18:44.802   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\audio_filter\libremap_plugin.dll
+2027-01-01 15:18:44.802   Time stamp of our file: 2026-09-24 05:32:12.000
+2027-01-01 15:18:44.802   Installing the file.
+2027-01-01 15:18:44.806   Successfully installed the file.
+2027-01-01 15:18:44.806   -- File entry --
+2027-01-01 15:18:44.806   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\audio_filter\libscaletempo_pitch_plugin.dll
+2027-01-01 15:18:44.806   Time stamp of our file: 2026-09-24 05:32:12.000
+2027-01-01 15:18:44.806   Installing the file.
+2027-01-01 15:18:44.811   Successfully installed the file.
+2027-01-01 15:18:44.811   -- File entry --
+2027-01-01 15:18:44.811   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\audio_filter\libscaletempo_plugin.dll
+2027-01-01 15:18:44.812   Time stamp of our file: 2026-09-24 05:32:12.000
+2027-01-01 15:18:44.812   Installing the file.
+2027-01-01 15:18:44.816   Successfully installed the file.
+2027-01-01 15:18:44.817   -- File entry --
+2027-01-01 15:18:44.817   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\audio_filter\libsimple_channel_mixer_plugin.dll
+2027-01-01 15:18:44.817   Time stamp of our file: 2026-09-24 05:32:14.000
+2027-01-01 15:18:44.817   Installing the file.
+2027-01-01 15:18:44.821   Successfully installed the file.
+2027-01-01 15:18:44.821   -- File entry --
+2027-01-01 15:18:44.821   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\audio_filter\libspatialaudio_plugin.dll
+2027-01-01 15:18:44.821   Time stamp of our file: 2026-09-24 05:32:14.000
+2027-01-01 15:18:44.821   Installing the file.
+2027-01-01 15:18:44.845   Successfully installed the file.
+2027-01-01 15:18:44.845   -- File entry --
+2027-01-01 15:18:44.845   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\audio_filter\libspatializer_plugin.dll
+2027-01-01 15:18:44.846   Time stamp of our file: 2026-09-24 05:32:14.000
+2027-01-01 15:18:44.846   Installing the file.
+2027-01-01 15:18:44.853   Successfully installed the file.
+2027-01-01 15:18:44.853   -- File entry --
+2027-01-01 15:18:44.853   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\audio_filter\libspeex_resampler_plugin.dll
+2027-01-01 15:18:44.853   Time stamp of our file: 2026-09-24 05:32:14.000
+2027-01-01 15:18:44.853   Installing the file.
+2027-01-01 15:18:44.858   Successfully installed the file.
+2027-01-01 15:18:44.858   -- File entry --
+2027-01-01 15:18:44.858   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\audio_filter\libstereo_widen_plugin.dll
+2027-01-01 15:18:44.858   Time stamp of our file: 2026-09-24 05:32:14.000
+2027-01-01 15:18:44.858   Installing the file.
+2027-01-01 15:18:44.862   Successfully installed the file.
+2027-01-01 15:18:44.862   -- File entry --
+2027-01-01 15:18:44.862   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\audio_filter\libtospdif_plugin.dll
+2027-01-01 15:18:44.862   Time stamp of our file: 2026-09-24 05:32:14.000
+2027-01-01 15:18:44.862   Installing the file.
+2027-01-01 15:18:44.867   Successfully installed the file.
+2027-01-01 15:18:44.867   -- File entry --
+2027-01-01 15:18:44.867   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\audio_filter\libtrivial_channel_mixer_plugin.dll
+2027-01-01 15:18:44.867   Time stamp of our file: 2026-09-24 05:32:14.000
+2027-01-01 15:18:44.867   Installing the file.
+2027-01-01 15:18:44.871   Successfully installed the file.
+2027-01-01 15:18:44.871   -- File entry --
+2027-01-01 15:18:44.871   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\audio_filter\libugly_resampler_plugin.dll
+2027-01-01 15:18:44.872   Time stamp of our file: 2026-09-24 05:32:14.000
+2027-01-01 15:18:44.872   Installing the file.
+2027-01-01 15:18:44.876   Successfully installed the file.
+2027-01-01 15:18:44.876   -- File entry --
+2027-01-01 15:18:44.876   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\audio_mixer\libfloat_mixer_plugin.dll
+2027-01-01 15:18:44.876   Time stamp of our file: 2026-09-24 05:32:14.000
+2027-01-01 15:18:44.876   Installing the file.
+2027-01-01 15:18:44.876   Creating directory: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\audio_mixer
+2027-01-01 15:18:44.881   Successfully installed the file.
+2027-01-01 15:18:44.881   -- File entry --
+2027-01-01 15:18:44.881   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\audio_mixer\libinteger_mixer_plugin.dll
+2027-01-01 15:18:44.881   Time stamp of our file: 2026-09-24 05:32:14.000
+2027-01-01 15:18:44.881   Installing the file.
+2027-01-01 15:18:44.885   Successfully installed the file.
+2027-01-01 15:18:44.885   -- File entry --
+2027-01-01 15:18:44.885   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\audio_output\libadummy_plugin.dll
+2027-01-01 15:18:44.885   Time stamp of our file: 2026-09-24 05:32:14.000
+2027-01-01 15:18:44.885   Installing the file.
+2027-01-01 15:18:44.885   Creating directory: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\audio_output
+2027-01-01 15:18:44.890   Successfully installed the file.
+2027-01-01 15:18:44.890   -- File entry --
+2027-01-01 15:18:44.890   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\audio_output\libafile_plugin.dll
+2027-01-01 15:18:44.890   Time stamp of our file: 2026-09-24 05:32:14.000
+2027-01-01 15:18:44.890   Installing the file.
+2027-01-01 15:18:44.894   Successfully installed the file.
+2027-01-01 15:18:44.894   -- File entry --
+2027-01-01 15:18:44.895   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\audio_output\libamem_plugin.dll
+2027-01-01 15:18:44.895   Time stamp of our file: 2026-09-24 05:32:14.000
+2027-01-01 15:18:44.895   Installing the file.
+2027-01-01 15:18:44.899   Successfully installed the file.
+2027-01-01 15:18:44.900   -- File entry --
+2027-01-01 15:18:44.900   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\audio_output\libdirectsound_plugin.dll
+2027-01-01 15:18:44.900   Time stamp of our file: 2026-09-24 05:32:14.000
+2027-01-01 15:18:44.900   Installing the file.
+2027-01-01 15:18:44.904   Successfully installed the file.
+2027-01-01 15:18:44.904   -- File entry --
+2027-01-01 15:18:44.904   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\audio_output\libmmdevice_plugin.dll
+2027-01-01 15:18:44.904   Time stamp of our file: 2026-09-24 05:32:14.000
+2027-01-01 15:18:44.904   Installing the file.
+2027-01-01 15:18:44.908   Successfully installed the file.
+2027-01-01 15:18:44.909   -- File entry --
+2027-01-01 15:18:44.909   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\audio_output\libwasapi_plugin.dll
+2027-01-01 15:18:44.909   Time stamp of our file: 2026-09-24 05:32:14.000
+2027-01-01 15:18:44.909   Installing the file.
+2027-01-01 15:18:44.913   Successfully installed the file.
+2027-01-01 15:18:44.914   -- File entry --
+2027-01-01 15:18:44.914   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\audio_output\libwaveout_plugin.dll
+2027-01-01 15:18:44.914   Time stamp of our file: 2026-09-24 05:32:14.000
+2027-01-01 15:18:44.914   Installing the file.
+2027-01-01 15:18:44.919   Successfully installed the file.
+2027-01-01 15:18:44.919   -- File entry --
+2027-01-01 15:18:44.919   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\codec\libadpcm_plugin.dll
+2027-01-01 15:18:44.919   Time stamp of our file: 2026-09-24 05:32:26.000
+2027-01-01 15:18:44.919   Installing the file.
+2027-01-01 15:18:44.920   Creating directory: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\codec
+2027-01-01 15:18:44.924   Successfully installed the file.
+2027-01-01 15:18:44.924   -- File entry --
+2027-01-01 15:18:44.924   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\codec\libaes3_plugin.dll
+2027-01-01 15:18:44.924   Time stamp of our file: 2026-09-24 05:32:14.000
+2027-01-01 15:18:44.924   Installing the file.
+2027-01-01 15:18:44.927   Successfully installed the file.
+2027-01-01 15:18:44.927   -- File entry --
+2027-01-01 15:18:44.927   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\codec\libaom_plugin.dll
+2027-01-01 15:18:44.928   Time stamp of our file: 2026-09-24 05:32:26.000
+2027-01-01 15:18:44.928   Installing the file.
+2027-01-01 15:18:44.982   Successfully installed the file.
+2027-01-01 15:18:44.982   -- File entry --
+2027-01-01 15:18:44.982   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\codec\libaraw_plugin.dll
+2027-01-01 15:18:44.982   Time stamp of our file: 2026-09-24 05:32:26.000
+2027-01-01 15:18:44.982   Installing the file.
+2027-01-01 15:18:44.987   Successfully installed the file.
+2027-01-01 15:18:44.987   -- File entry --
+2027-01-01 15:18:44.987   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\codec\libavcodec_plugin.dll
+2027-01-01 15:18:44.987   Time stamp of our file: 2026-09-24 05:32:18.000
+2027-01-01 15:18:44.987   Installing the file.
+2027-01-01 15:18:45.540   Successfully installed the file.
+2027-01-01 15:18:45.540   -- File entry --
+2027-01-01 15:18:45.540   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\codec\libcc_plugin.dll
+2027-01-01 15:18:45.540   Time stamp of our file: 2026-09-24 05:32:26.000
+2027-01-01 15:18:45.540   Installing the file.
+2027-01-01 15:18:45.545   Successfully installed the file.
+2027-01-01 15:18:45.545   -- File entry --
+2027-01-01 15:18:45.545   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\codec\libcdg_plugin.dll
+2027-01-01 15:18:45.546   Time stamp of our file: 2026-09-24 05:32:26.000
+2027-01-01 15:18:45.546   Installing the file.
+2027-01-01 15:18:45.552   Successfully installed the file.
+2027-01-01 15:18:45.552   -- File entry --
+2027-01-01 15:18:45.552   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\codec\libcrystalhd_plugin.dll
+2027-01-01 15:18:45.553   Time stamp of our file: 2026-09-24 05:32:26.000
+2027-01-01 15:18:45.553   Installing the file.
+2027-01-01 15:18:45.559   Successfully installed the file.
+2027-01-01 15:18:45.559   -- File entry --
+2027-01-01 15:18:45.559   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\codec\libcvdsub_plugin.dll
+2027-01-01 15:18:45.559   Time stamp of our file: 2026-09-24 05:32:28.000
+2027-01-01 15:18:45.559   Installing the file.
+2027-01-01 15:18:45.562   Successfully installed the file.
+2027-01-01 15:18:45.562   -- File entry --
+2027-01-01 15:18:45.562   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\codec\libd3d11va_plugin.dll
+2027-01-01 15:18:45.563   Time stamp of our file: 2026-09-24 05:32:18.000
+2027-01-01 15:18:45.563   Installing the file.
+2027-01-01 15:18:45.575   Successfully installed the file.
+2027-01-01 15:18:45.575   -- File entry --
+2027-01-01 15:18:45.575   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\codec\libdav1d_plugin.dll
+2027-01-01 15:18:45.575   Time stamp of our file: 2026-09-24 05:32:18.000
+2027-01-01 15:18:45.575   Installing the file.
+2027-01-01 15:18:45.638   Successfully installed the file.
+2027-01-01 15:18:45.638   -- File entry --
+2027-01-01 15:18:45.638   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\codec\libddummy_plugin.dll
+2027-01-01 15:18:45.638   Time stamp of our file: 2026-09-24 05:32:18.000
+2027-01-01 15:18:45.638   Installing the file.
+2027-01-01 15:18:45.643   Successfully installed the file.
+2027-01-01 15:18:45.643   -- File entry --
+2027-01-01 15:18:45.643   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\codec\libdmo_plugin.dll
+2027-01-01 15:18:45.643   Time stamp of our file: 2026-09-24 05:32:18.000
+2027-01-01 15:18:45.643   Installing the file.
+2027-01-01 15:18:45.650   Successfully installed the file.
+2027-01-01 15:18:45.650   -- File entry --
+2027-01-01 15:18:45.650   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\codec\libdvbsub_plugin.dll
+2027-01-01 15:18:45.650   Time stamp of our file: 2026-09-24 05:32:18.000
+2027-01-01 15:18:45.650   Installing the file.
+2027-01-01 15:18:45.657   Successfully installed the file.
+2027-01-01 15:18:45.657   -- File entry --
+2027-01-01 15:18:45.657   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\codec\libdxva2_plugin.dll
+2027-01-01 15:18:45.658   Time stamp of our file: 2026-09-24 05:32:18.000
+2027-01-01 15:18:45.658   Installing the file.
+2027-01-01 15:18:45.669   Successfully installed the file.
+2027-01-01 15:18:45.669   -- File entry --
+2027-01-01 15:18:45.669   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\codec\libedummy_plugin.dll
+2027-01-01 15:18:45.670   Time stamp of our file: 2026-09-24 05:32:26.000
+2027-01-01 15:18:45.670   Installing the file.
+2027-01-01 15:18:45.674   Successfully installed the file.
+2027-01-01 15:18:45.675   -- File entry --
+2027-01-01 15:18:45.675   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\codec\libflac_plugin.dll
+2027-01-01 15:18:45.675   Time stamp of our file: 2026-09-24 05:32:18.000
+2027-01-01 15:18:45.675   Installing the file.
+2027-01-01 15:18:45.690   Successfully installed the file.
+2027-01-01 15:18:45.690   -- File entry --
+2027-01-01 15:18:45.690   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\codec\libfluidsynth_plugin.dll
+2027-01-01 15:18:45.690   Time stamp of our file: 2026-09-24 05:32:18.000
+2027-01-01 15:18:45.690   Installing the file.
+2027-01-01 15:18:45.710   Successfully installed the file.
+2027-01-01 15:18:45.710   -- File entry --
+2027-01-01 15:18:45.710   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\codec\libg711_plugin.dll
+2027-01-01 15:18:45.711   Time stamp of our file: 2026-09-24 05:32:20.000
+2027-01-01 15:18:45.711   Installing the file.
+2027-01-01 15:18:45.717   Successfully installed the file.
+2027-01-01 15:18:45.717   -- File entry --
+2027-01-01 15:18:45.717   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\codec\libjpeg_plugin.dll
+2027-01-01 15:18:45.717   Time stamp of our file: 2026-09-24 05:32:26.000
+2027-01-01 15:18:45.717   Installing the file.
+2027-01-01 15:18:45.732   Successfully installed the file.
+2027-01-01 15:18:45.732   -- File entry --
+2027-01-01 15:18:45.732   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\codec\libkate_plugin.dll
+2027-01-01 15:18:45.732   Time stamp of our file: 2026-09-24 05:32:28.000
+2027-01-01 15:18:45.732   Installing the file.
+2027-01-01 15:18:45.740   Successfully installed the file.
+2027-01-01 15:18:45.740   -- File entry --
+2027-01-01 15:18:45.740   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\codec\liblibass_plugin.dll
+2027-01-01 15:18:45.740   Time stamp of our file: 2026-09-24 05:32:20.000
+2027-01-01 15:18:45.740   Installing the file.
+2027-01-01 15:18:45.875   Successfully installed the file.
+2027-01-01 15:18:45.875   -- File entry --
+2027-01-01 15:18:45.875   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\codec\liblpcm_plugin.dll
+2027-01-01 15:18:45.876   Time stamp of our file: 2026-09-24 05:32:20.000
+2027-01-01 15:18:45.876   Installing the file.
+2027-01-01 15:18:45.880   Successfully installed the file.
+2027-01-01 15:18:45.880   -- File entry --
+2027-01-01 15:18:45.880   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\codec\libmft_plugin.dll
+2027-01-01 15:18:45.881   Time stamp of our file: 2026-09-24 05:32:20.000
+2027-01-01 15:18:45.881   Installing the file.
+2027-01-01 15:18:45.888   Successfully installed the file.
+2027-01-01 15:18:45.888   -- File entry --
+2027-01-01 15:18:45.888   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\codec\libmpg123_plugin.dll
+2027-01-01 15:18:45.888   Time stamp of our file: 2026-09-24 05:32:20.000
+2027-01-01 15:18:45.888   Installing the file.
+2027-01-01 15:18:45.904   Successfully installed the file.
+2027-01-01 15:18:45.904   -- File entry --
+2027-01-01 15:18:45.904   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\codec\liboggspots_plugin.dll
+2027-01-01 15:18:45.905   Time stamp of our file: 2026-09-24 05:32:26.000
+2027-01-01 15:18:45.905   Installing the file.
+2027-01-01 15:18:45.909   Successfully installed the file.
+2027-01-01 15:18:45.909   -- File entry --
+2027-01-01 15:18:45.910   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\codec\libopus_plugin.dll
+2027-01-01 15:18:45.910   Time stamp of our file: 2026-09-24 05:32:20.000
+2027-01-01 15:18:45.910   Installing the file.
+2027-01-01 15:18:45.935   Successfully installed the file.
+2027-01-01 15:18:45.935   -- File entry --
+2027-01-01 15:18:45.936   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\codec\libpng_plugin.dll
+2027-01-01 15:18:45.936   Time stamp of our file: 2026-09-24 05:32:26.000
+2027-01-01 15:18:45.936   Installing the file.
+2027-01-01 15:18:45.950   Successfully installed the file.
+2027-01-01 15:18:45.950   -- File entry --
+2027-01-01 15:18:45.950   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\codec\libqsv_plugin.dll
+2027-01-01 15:18:45.950   Time stamp of our file: 2026-09-24 05:32:20.000
+2027-01-01 15:18:45.950   Installing the file.
+2027-01-01 15:18:45.984   Successfully installed the file.
+2027-01-01 15:18:45.984   -- File entry --
+2027-01-01 15:18:45.984   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\codec\librawvideo_plugin.dll
+2027-01-01 15:18:45.985   Time stamp of our file: 2026-09-24 05:32:22.000
+2027-01-01 15:18:45.985   Installing the file.
+2027-01-01 15:18:45.990   Successfully installed the file.
+2027-01-01 15:18:45.990   -- File entry --
+2027-01-01 15:18:45.990   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\codec\librtpvideo_plugin.dll
+2027-01-01 15:18:45.990   Time stamp of our file: 2026-09-24 05:32:26.000
+2027-01-01 15:18:45.990   Installing the file.
+2027-01-01 15:18:45.994   Successfully installed the file.
+2027-01-01 15:18:45.994   -- File entry --
+2027-01-01 15:18:45.994   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\codec\libscte18_plugin.dll
+2027-01-01 15:18:45.994   Time stamp of our file: 2026-09-24 05:32:26.000
+2027-01-01 15:18:45.994   Installing the file.
+2027-01-01 15:18:46.000   Successfully installed the file.
+2027-01-01 15:18:46.000   -- File entry --
+2027-01-01 15:18:46.000   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\codec\libscte27_plugin.dll
+2027-01-01 15:18:46.001   Time stamp of our file: 2026-09-24 05:32:26.000
+2027-01-01 15:18:46.001   Installing the file.
+2027-01-01 15:18:46.005   Successfully installed the file.
+2027-01-01 15:18:46.005   -- File entry --
+2027-01-01 15:18:46.005   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\codec\libspdif_plugin.dll
+2027-01-01 15:18:46.005   Time stamp of our file: 2026-09-24 05:32:22.000
+2027-01-01 15:18:46.005   Installing the file.
+2027-01-01 15:18:46.010   Successfully installed the file.
+2027-01-01 15:18:46.010   -- File entry --
+2027-01-01 15:18:46.010   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\codec\libspeex_plugin.dll
+2027-01-01 15:18:46.011   Time stamp of our file: 2026-09-24 05:32:22.000
+2027-01-01 15:18:46.011   Installing the file.
+2027-01-01 15:18:46.022   Successfully installed the file.
+2027-01-01 15:18:46.022   -- File entry --
+2027-01-01 15:18:46.022   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\codec\libspudec_plugin.dll
+2027-01-01 15:18:46.022   Time stamp of our file: 2026-09-24 05:32:22.000
+2027-01-01 15:18:46.022   Installing the file.
+2027-01-01 15:18:46.026   Successfully installed the file.
+2027-01-01 15:18:46.027   -- File entry --
+2027-01-01 15:18:46.027   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\codec\libstl_plugin.dll
+2027-01-01 15:18:46.027   Time stamp of our file: 2026-09-24 05:32:22.000
+2027-01-01 15:18:46.027   Installing the file.
+2027-01-01 15:18:46.032   Successfully installed the file.
+2027-01-01 15:18:46.032   -- File entry --
+2027-01-01 15:18:46.032   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\codec\libsubsdec_plugin.dll
+2027-01-01 15:18:46.033   Time stamp of our file: 2026-09-24 05:32:28.000
+2027-01-01 15:18:46.033   Installing the file.
+2027-01-01 15:18:46.039   Successfully installed the file.
+2027-01-01 15:18:46.039   -- File entry --
+2027-01-01 15:18:46.039   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\codec\libsubstx3g_plugin.dll
+2027-01-01 15:18:46.040   Time stamp of our file: 2026-09-24 05:32:22.000
+2027-01-01 15:18:46.040   Installing the file.
+2027-01-01 15:18:46.044   Successfully installed the file.
+2027-01-01 15:18:46.044   -- File entry --
+2027-01-01 15:18:46.044   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\codec\libsubsusf_plugin.dll
+2027-01-01 15:18:46.045   Time stamp of our file: 2026-09-24 05:32:22.000
+2027-01-01 15:18:46.045   Installing the file.
+2027-01-01 15:18:46.050   Successfully installed the file.
+2027-01-01 15:18:46.051   -- File entry --
+2027-01-01 15:18:46.051   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\codec\libsvcdsub_plugin.dll
+2027-01-01 15:18:46.051   Time stamp of our file: 2026-09-24 05:32:22.000
+2027-01-01 15:18:46.051   Installing the file.
+2027-01-01 15:18:46.056   Successfully installed the file.
+2027-01-01 15:18:46.056   -- File entry --
+2027-01-01 15:18:46.056   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\codec\libtextst_plugin.dll
+2027-01-01 15:18:46.056   Time stamp of our file: 2026-09-24 05:32:22.000
+2027-01-01 15:18:46.056   Installing the file.
+2027-01-01 15:18:46.060   Successfully installed the file.
+2027-01-01 15:18:46.061   -- File entry --
+2027-01-01 15:18:46.061   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\codec\libtheora_plugin.dll
+2027-01-01 15:18:46.061   Time stamp of our file: 2026-09-24 05:32:22.000
+2027-01-01 15:18:46.061   Installing the file.
+2027-01-01 15:18:46.078   Successfully installed the file.
+2027-01-01 15:18:46.078   -- File entry --
+2027-01-01 15:18:46.078   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\codec\libttml_plugin.dll
+2027-01-01 15:18:46.078   Time stamp of our file: 2026-09-24 05:32:26.000
+2027-01-01 15:18:46.078   Installing the file.
+2027-01-01 15:18:46.086   Successfully installed the file.
+2027-01-01 15:18:46.086   -- File entry --
+2027-01-01 15:18:46.086   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\codec\libtwolame_plugin.dll
+2027-01-01 15:18:46.086   Time stamp of our file: 2026-09-24 05:32:22.000
+2027-01-01 15:18:46.086   Installing the file.
+2027-01-01 15:18:46.095   Successfully installed the file.
+2027-01-01 15:18:46.095   -- File entry --
+2027-01-01 15:18:46.095   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\codec\libuleaddvaudio_plugin.dll
+2027-01-01 15:18:46.095   Time stamp of our file: 2026-09-24 05:32:26.000
+2027-01-01 15:18:46.095   Installing the file.
+2027-01-01 15:18:46.103   Successfully installed the file.
+2027-01-01 15:18:46.103   -- File entry --
+2027-01-01 15:18:46.103   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\codec\libvorbis_plugin.dll
+2027-01-01 15:18:46.104   Time stamp of our file: 2026-09-24 05:32:22.000
+2027-01-01 15:18:46.104   Installing the file.
+2027-01-01 15:18:46.125   Successfully installed the file.
+2027-01-01 15:18:46.125   -- File entry --
+2027-01-01 15:18:46.125   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\codec\libvpx_plugin.dll
+2027-01-01 15:18:46.126   Time stamp of our file: 2026-09-24 05:32:22.000
+2027-01-01 15:18:46.126   Installing the file.
+2027-01-01 15:18:46.131   Successfully installed the file.
+2027-01-01 15:18:46.132   -- File entry --
+2027-01-01 15:18:46.132   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\codec\libwebvtt_plugin.dll
+2027-01-01 15:18:46.132   Time stamp of our file: 2026-09-24 05:32:24.000
+2027-01-01 15:18:46.132   Installing the file.
+2027-01-01 15:18:46.142   Successfully installed the file.
+2027-01-01 15:18:46.142   -- File entry --
+2027-01-01 15:18:46.142   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\codec\libx26410b_plugin.dll
+2027-01-01 15:18:46.142   Time stamp of our file: 2026-09-24 05:32:24.000
+2027-01-01 15:18:46.142   Installing the file.
+2027-01-01 15:18:46.202   Successfully installed the file.
+2027-01-01 15:18:46.202   -- File entry --
+2027-01-01 15:18:46.202   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\codec\libzvbi_plugin.dll
+2027-01-01 15:18:46.203   Time stamp of our file: 2026-09-24 05:32:26.000
+2027-01-01 15:18:46.203   Installing the file.
+2027-01-01 15:18:46.266   Successfully installed the file.
+2027-01-01 15:18:46.266   -- File entry --
+2027-01-01 15:18:46.266   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\d3d11\libdirect3d11_filters_plugin.dll
+2027-01-01 15:18:46.266   Time stamp of our file: 2026-09-24 05:32:28.000
+2027-01-01 15:18:46.266   Installing the file.
+2027-01-01 15:18:46.266   Creating directory: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\d3d11
+2027-01-01 15:18:46.278   Successfully installed the file.
+2027-01-01 15:18:46.278   -- File entry --
+2027-01-01 15:18:46.278   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\d3d9\libdirect3d9_filters_plugin.dll
+2027-01-01 15:18:46.278   Time stamp of our file: 2026-09-24 05:32:28.000
+2027-01-01 15:18:46.278   Installing the file.
+2027-01-01 15:18:46.278   Creating directory: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\d3d9
+2027-01-01 15:18:46.289   Successfully installed the file.
+2027-01-01 15:18:46.289   -- File entry --
+2027-01-01 15:18:46.289   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\demux\libadaptive_plugin.dll
+2027-01-01 15:18:46.290   Time stamp of our file: 2026-09-24 05:32:34.000
+2027-01-01 15:18:46.290   Installing the file.
+2027-01-01 15:18:46.290   Creating directory: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\demux
+2027-01-01 15:18:46.385   Successfully installed the file.
+2027-01-01 15:18:46.386   -- File entry --
+2027-01-01 15:18:46.386   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\demux\libaiff_plugin.dll
+2027-01-01 15:18:46.386   Time stamp of our file: 2026-09-24 05:32:28.000
+2027-01-01 15:18:46.386   Installing the file.
+2027-01-01 15:18:46.390   Successfully installed the file.
+2027-01-01 15:18:46.390   -- File entry --
+2027-01-01 15:18:46.390   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\demux\libasf_plugin.dll
+2027-01-01 15:18:46.390   Time stamp of our file: 2026-09-24 05:32:28.000
+2027-01-01 15:18:46.390   Installing the file.
+2027-01-01 15:18:46.399   Successfully installed the file.
+2027-01-01 15:18:46.399   -- File entry --
+2027-01-01 15:18:46.399   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\demux\libau_plugin.dll
+2027-01-01 15:18:46.399   Time stamp of our file: 2026-09-24 05:32:28.000
+2027-01-01 15:18:46.399   Installing the file.
+2027-01-01 15:18:46.404   Successfully installed the file.
+2027-01-01 15:18:46.404   -- File entry --
+2027-01-01 15:18:46.404   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\demux\libavi_plugin.dll
+2027-01-01 15:18:46.404   Time stamp of our file: 2026-09-24 05:32:28.000
+2027-01-01 15:18:46.404   Installing the file.
+2027-01-01 15:18:46.411   Successfully installed the file.
+2027-01-01 15:18:46.412   -- File entry --
+2027-01-01 15:18:46.412   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\demux\libcaf_plugin.dll
+2027-01-01 15:18:46.412   Time stamp of our file: 2026-09-24 05:32:28.000
+2027-01-01 15:18:46.412   Installing the file.
+2027-01-01 15:18:46.418   Successfully installed the file.
+2027-01-01 15:18:46.419   -- File entry --
+2027-01-01 15:18:46.419   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\demux\libdemuxdump_plugin.dll
+2027-01-01 15:18:46.419   Time stamp of our file: 2026-09-24 05:32:30.000
+2027-01-01 15:18:46.419   Installing the file.
+2027-01-01 15:18:46.424   Successfully installed the file.
+2027-01-01 15:18:46.424   -- File entry --
+2027-01-01 15:18:46.424   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\demux\libdemux_cdg_plugin.dll
+2027-01-01 15:18:46.425   Time stamp of our file: 2026-09-24 05:32:28.000
+2027-01-01 15:18:46.425   Installing the file.
+2027-01-01 15:18:46.428   Successfully installed the file.
+2027-01-01 15:18:46.428   -- File entry --
+2027-01-01 15:18:46.428   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\demux\libdemux_chromecast_plugin.dll
+2027-01-01 15:18:46.429   Time stamp of our file: 2026-09-24 05:32:30.000
+2027-01-01 15:18:46.429   Installing the file.
+2027-01-01 15:18:46.438   Successfully installed the file.
+2027-01-01 15:18:46.438   -- File entry --
+2027-01-01 15:18:46.438   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\demux\libdemux_stl_plugin.dll
+2027-01-01 15:18:46.438   Time stamp of our file: 2026-09-24 05:32:32.000
+2027-01-01 15:18:46.438   Installing the file.
+2027-01-01 15:18:46.442   Successfully installed the file.
+2027-01-01 15:18:46.442   -- File entry --
+2027-01-01 15:18:46.442   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\demux\libdiracsys_plugin.dll
+2027-01-01 15:18:46.442   Time stamp of our file: 2026-09-24 05:32:30.000
+2027-01-01 15:18:46.442   Installing the file.
+2027-01-01 15:18:46.446   Successfully installed the file.
+2027-01-01 15:18:46.447   -- File entry --
+2027-01-01 15:18:46.447   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\demux\libdirectory_demux_plugin.dll
+2027-01-01 15:18:46.449   Time stamp of our file: 2026-09-24 05:32:32.000
+2027-01-01 15:18:46.449   Installing the file.
+2027-01-01 15:18:46.454   Successfully installed the file.
+2027-01-01 15:18:46.454   -- File entry --
+2027-01-01 15:18:46.454   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\demux\libdmxmus_plugin.dll
+2027-01-01 15:18:46.454   Time stamp of our file: 2026-09-24 05:32:32.000
+2027-01-01 15:18:46.454   Installing the file.
+2027-01-01 15:18:46.458   Successfully installed the file.
+2027-01-01 15:18:46.458   -- File entry --
+2027-01-01 15:18:46.459   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\demux\libes_plugin.dll
+2027-01-01 15:18:46.459   Time stamp of our file: 2026-09-24 05:32:34.000
+2027-01-01 15:18:46.459   Installing the file.
+2027-01-01 15:18:46.465   Successfully installed the file.
+2027-01-01 15:18:46.465   -- File entry --
+2027-01-01 15:18:46.465   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\demux\libflacsys_plugin.dll
+2027-01-01 15:18:46.465   Time stamp of our file: 2026-09-24 05:32:34.000
+2027-01-01 15:18:46.465   Installing the file.
+2027-01-01 15:18:46.471   Successfully installed the file.
+2027-01-01 15:18:46.471   -- File entry --
+2027-01-01 15:18:46.471   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\demux\libgme_plugin.dll
+2027-01-01 15:18:46.472   Time stamp of our file: 2026-09-24 05:32:30.000
+2027-01-01 15:18:46.472   Installing the file.
+2027-01-01 15:18:46.506   Successfully installed the file.
+2027-01-01 15:18:46.506   -- File entry --
+2027-01-01 15:18:46.506   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\demux\libh26x_plugin.dll
+2027-01-01 15:18:46.507   Time stamp of our file: 2026-09-24 05:32:32.000
+2027-01-01 15:18:46.507   Installing the file.
+2027-01-01 15:18:46.515   Successfully installed the file.
+2027-01-01 15:18:46.515   -- File entry --
+2027-01-01 15:18:46.515   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\demux\libimage_plugin.dll
+2027-01-01 15:18:46.516   Time stamp of our file: 2026-09-24 05:32:30.000
+2027-01-01 15:18:46.516   Installing the file.
+2027-01-01 15:18:46.522   Successfully installed the file.
+2027-01-01 15:18:46.522   -- File entry --
+2027-01-01 15:18:46.522   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\demux\libmjpeg_plugin.dll
+2027-01-01 15:18:46.522   Time stamp of our file: 2026-09-24 05:32:32.000
+2027-01-01 15:18:46.522   Installing the file.
+2027-01-01 15:18:46.526   Successfully installed the file.
+2027-01-01 15:18:46.526   -- File entry --
+2027-01-01 15:18:46.526   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\demux\libmkv_plugin.dll
+2027-01-01 15:18:46.527   Time stamp of our file: 2026-09-24 05:32:34.000
+2027-01-01 15:18:46.527   Installing the file.
+2027-01-01 15:18:46.571   Successfully installed the file.
+2027-01-01 15:18:46.571   -- File entry --
+2027-01-01 15:18:46.571   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\demux\libmod_plugin.dll
+2027-01-01 15:18:46.571   Time stamp of our file: 2026-09-24 05:32:30.000
+2027-01-01 15:18:46.571   Installing the file.
+2027-01-01 15:18:46.590   Successfully installed the file.
+2027-01-01 15:18:46.590   -- File entry --
+2027-01-01 15:18:46.590   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\demux\libmp4_plugin.dll
+2027-01-01 15:18:46.590   Time stamp of our file: 2026-09-24 05:32:30.000
+2027-01-01 15:18:46.590   Installing the file.
+2027-01-01 15:18:46.603   Successfully installed the file.
+2027-01-01 15:18:46.603   -- File entry --
+2027-01-01 15:18:46.603   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\demux\libmpgv_plugin.dll
+2027-01-01 15:18:46.603   Time stamp of our file: 2026-09-24 05:32:34.000
+2027-01-01 15:18:46.603   Installing the file.
+2027-01-01 15:18:46.607   Successfully installed the file.
+2027-01-01 15:18:46.607   -- File entry --
+2027-01-01 15:18:46.607   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\demux\libnoseek_plugin.dll
+2027-01-01 15:18:46.607   Time stamp of our file: 2026-09-24 05:32:30.000
+2027-01-01 15:18:46.607   Installing the file.
+2027-01-01 15:18:46.612   Successfully installed the file.
+2027-01-01 15:18:46.612   -- File entry --
+2027-01-01 15:18:46.612   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\demux\libnsc_plugin.dll
+2027-01-01 15:18:46.612   Time stamp of our file: 2026-09-24 05:32:30.000
+2027-01-01 15:18:46.612   Installing the file.
+2027-01-01 15:18:46.620   Successfully installed the file.
+2027-01-01 15:18:46.621   -- File entry --
+2027-01-01 15:18:46.621   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\demux\libnsv_plugin.dll
+2027-01-01 15:18:46.621   Time stamp of our file: 2026-09-24 05:32:30.000
+2027-01-01 15:18:46.621   Installing the file.
+2027-01-01 15:18:46.626   Successfully installed the file.
+2027-01-01 15:18:46.626   -- File entry --
+2027-01-01 15:18:46.626   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\demux\libnuv_plugin.dll
+2027-01-01 15:18:46.626   Time stamp of our file: 2026-09-24 05:32:30.000
+2027-01-01 15:18:46.626   Installing the file.
+2027-01-01 15:18:46.632   Successfully installed the file.
+2027-01-01 15:18:46.632   -- File entry --
+2027-01-01 15:18:46.632   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\demux\libogg_plugin.dll
+2027-01-01 15:18:46.633   Time stamp of our file: 2026-09-24 05:32:30.000
+2027-01-01 15:18:46.633   Installing the file.
+2027-01-01 15:18:46.650   Successfully installed the file.
+2027-01-01 15:18:46.650   -- File entry --
+2027-01-01 15:18:46.651   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\demux\libplaylist_plugin.dll
+2027-01-01 15:18:46.651   Time stamp of our file: 2026-09-24 05:32:30.000
+2027-01-01 15:18:46.651   Installing the file.
+2027-01-01 15:18:46.659   Successfully installed the file.
+2027-01-01 15:18:46.659   -- File entry --
+2027-01-01 15:18:46.659   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\demux\libps_plugin.dll
+2027-01-01 15:18:46.660   Time stamp of our file: 2026-09-24 05:32:30.000
+2027-01-01 15:18:46.660   Installing the file.
+2027-01-01 15:18:46.666   Successfully installed the file.
+2027-01-01 15:18:46.666   -- File entry --
+2027-01-01 15:18:46.666   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\demux\libpva_plugin.dll
+2027-01-01 15:18:46.667   Time stamp of our file: 2026-09-24 05:32:34.000
+2027-01-01 15:18:46.667   Installing the file.
+2027-01-01 15:18:46.671   Successfully installed the file.
+2027-01-01 15:18:46.671   -- File entry --
+2027-01-01 15:18:46.671   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\demux\librawaud_plugin.dll
+2027-01-01 15:18:46.671   Time stamp of our file: 2026-09-24 05:32:30.000
+2027-01-01 15:18:46.671   Installing the file.
+2027-01-01 15:18:46.677   Successfully installed the file.
+2027-01-01 15:18:46.677   -- File entry --
+2027-01-01 15:18:46.677   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\demux\librawdv_plugin.dll
+2027-01-01 15:18:46.677   Time stamp of our file: 2026-09-24 05:32:32.000
+2027-01-01 15:18:46.677   Installing the file.
+2027-01-01 15:18:46.682   Successfully installed the file.
+2027-01-01 15:18:46.682   -- File entry --
+2027-01-01 15:18:46.682   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\demux\librawvid_plugin.dll
+2027-01-01 15:18:46.682   Time stamp of our file: 2026-09-24 05:32:32.000
+2027-01-01 15:18:46.682   Installing the file.
+2027-01-01 15:18:46.687   Successfully installed the file.
+2027-01-01 15:18:46.687   -- File entry --
+2027-01-01 15:18:46.687   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\demux\libsmf_plugin.dll
+2027-01-01 15:18:46.687   Time stamp of our file: 2026-09-24 05:32:34.000
+2027-01-01 15:18:46.687   Installing the file.
+2027-01-01 15:18:46.691   Successfully installed the file.
+2027-01-01 15:18:46.691   -- File entry --
+2027-01-01 15:18:46.691   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\demux\libsubtitle_plugin.dll
+2027-01-01 15:18:46.691   Time stamp of our file: 2026-09-24 05:32:34.000
+2027-01-01 15:18:46.691   Installing the file.
+2027-01-01 15:18:46.699   Successfully installed the file.
+2027-01-01 15:18:46.699   -- File entry --
+2027-01-01 15:18:46.699   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\demux\libts_plugin.dll
+2027-01-01 15:18:46.699   Time stamp of our file: 2026-09-24 05:32:32.000
+2027-01-01 15:18:46.699   Installing the file.
+2027-01-01 15:18:46.724   Successfully installed the file.
+2027-01-01 15:18:46.724   -- File entry --
+2027-01-01 15:18:46.724   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\demux\libtta_plugin.dll
+2027-01-01 15:18:46.724   Time stamp of our file: 2026-09-24 05:32:32.000
+2027-01-01 15:18:46.724   Installing the file.
+2027-01-01 15:18:46.729   Successfully installed the file.
+2027-01-01 15:18:46.729   -- File entry --
+2027-01-01 15:18:46.729   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\demux\libty_plugin.dll
+2027-01-01 15:18:46.729   Time stamp of our file: 2026-09-24 05:32:34.000
+2027-01-01 15:18:46.729   Installing the file.
+2027-01-01 15:18:46.737   Successfully installed the file.
+2027-01-01 15:18:46.737   -- File entry --
+2027-01-01 15:18:46.737   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\demux\libvc1_plugin.dll
+2027-01-01 15:18:46.737   Time stamp of our file: 2026-09-24 05:32:32.000
+2027-01-01 15:18:46.737   Installing the file.
+2027-01-01 15:18:46.742   Successfully installed the file.
+2027-01-01 15:18:46.742   -- File entry --
+2027-01-01 15:18:46.742   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\demux\libvobsub_plugin.dll
+2027-01-01 15:18:46.743   Time stamp of our file: 2026-09-24 05:32:32.000
+2027-01-01 15:18:46.743   Installing the file.
+2027-01-01 15:18:46.749   Successfully installed the file.
+2027-01-01 15:18:46.750   -- File entry --
+2027-01-01 15:18:46.750   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\demux\libvoc_plugin.dll
+2027-01-01 15:18:46.750   Time stamp of our file: 2026-09-24 05:32:32.000
+2027-01-01 15:18:46.750   Installing the file.
+2027-01-01 15:18:46.754   Successfully installed the file.
+2027-01-01 15:18:46.754   -- File entry --
+2027-01-01 15:18:46.754   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\demux\libwav_plugin.dll
+2027-01-01 15:18:46.754   Time stamp of our file: 2026-09-24 05:32:32.000
+2027-01-01 15:18:46.754   Installing the file.
+2027-01-01 15:18:46.760   Successfully installed the file.
+2027-01-01 15:18:46.760   -- File entry --
+2027-01-01 15:18:46.760   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\demux\libxa_plugin.dll
+2027-01-01 15:18:46.760   Time stamp of our file: 2026-09-24 05:32:34.000
+2027-01-01 15:18:46.760   Installing the file.
+2027-01-01 15:18:46.766   Successfully installed the file.
+2027-01-01 15:18:46.766   -- File entry --
+2027-01-01 15:18:46.766   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\keystore\libfile_keystore_plugin.dll
+2027-01-01 15:18:46.767   Time stamp of our file: 2026-09-24 05:32:36.000
+2027-01-01 15:18:46.767   Installing the file.
+2027-01-01 15:18:46.767   Creating directory: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\keystore
+2027-01-01 15:18:46.772   Successfully installed the file.
+2027-01-01 15:18:46.772   -- File entry --
+2027-01-01 15:18:46.773   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\keystore\libmemory_keystore_plugin.dll
+2027-01-01 15:18:46.773   Time stamp of our file: 2026-09-24 05:32:36.000
+2027-01-01 15:18:46.773   Installing the file.
+2027-01-01 15:18:46.776   Successfully installed the file.
+2027-01-01 15:18:46.777   -- File entry --
+2027-01-01 15:18:46.777   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\logger\libconsole_logger_plugin.dll
+2027-01-01 15:18:46.777   Time stamp of our file: 2026-09-24 05:33:08.000
+2027-01-01 15:18:46.777   Installing the file.
+2027-01-01 15:18:46.777   Creating directory: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\logger
+2027-01-01 15:18:46.784   Successfully installed the file.
+2027-01-01 15:18:46.784   -- File entry --
+2027-01-01 15:18:46.784   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\lua\liblua_plugin.dll
+2027-01-01 15:18:46.784   Time stamp of our file: 2026-09-24 05:33:08.000
+2027-01-01 15:18:46.784   Installing the file.
+2027-01-01 15:18:46.785   Creating directory: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\lua
+2027-01-01 15:18:46.801   Successfully installed the file.
+2027-01-01 15:18:46.801   -- File entry --
+2027-01-01 15:18:46.801   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\meta_engine\libfolder_plugin.dll
+2027-01-01 15:18:46.802   Time stamp of our file: 2026-09-24 05:32:36.000
+2027-01-01 15:18:46.802   Installing the file.
+2027-01-01 15:18:46.802   Creating directory: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\meta_engine
+2027-01-01 15:18:46.806   Successfully installed the file.
+2027-01-01 15:18:46.806   -- File entry --
+2027-01-01 15:18:46.806   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\meta_engine\libtaglib_plugin.dll
+2027-01-01 15:18:46.806   Time stamp of our file: 2026-09-24 05:32:36.000
+2027-01-01 15:18:46.806   Installing the file.
+2027-01-01 15:18:46.847   Successfully installed the file.
+2027-01-01 15:18:46.847   -- File entry --
+2027-01-01 15:18:46.848   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\misc\libaddonsfsstorage_plugin.dll
+2027-01-01 15:18:46.848   Time stamp of our file: 2026-09-24 05:32:36.000
+2027-01-01 15:18:46.848   Installing the file.
+2027-01-01 15:18:46.849   Creating directory: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\misc
+2027-01-01 15:18:46.856   Successfully installed the file.
+2027-01-01 15:18:46.856   -- File entry --
+2027-01-01 15:18:46.856   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\misc\libaddonsvorepository_plugin.dll
+2027-01-01 15:18:46.857   Time stamp of our file: 2026-09-24 05:32:36.000
+2027-01-01 15:18:46.857   Installing the file.
+2027-01-01 15:18:46.862   Successfully installed the file.
+2027-01-01 15:18:46.862   -- File entry --
+2027-01-01 15:18:46.862   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\misc\libfingerprinter_plugin.dll
+2027-01-01 15:18:46.862   Time stamp of our file: 2026-09-24 05:32:36.000
+2027-01-01 15:18:46.862   Installing the file.
+2027-01-01 15:18:46.870   Successfully installed the file.
+2027-01-01 15:18:46.870   -- File entry --
+2027-01-01 15:18:46.870   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\misc\libgnutls_plugin.dll
+2027-01-01 15:18:46.870   Time stamp of our file: 2026-09-24 05:32:38.000
+2027-01-01 15:18:46.870   Installing the file.
+2027-01-01 15:18:46.978   Successfully installed the file.
+2027-01-01 15:18:46.978   -- File entry --
+2027-01-01 15:18:46.978   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\misc\libxml_plugin.dll
+2027-01-01 15:18:46.978   Time stamp of our file: 2026-09-24 05:32:38.000
+2027-01-01 15:18:46.978   Installing the file.
+2027-01-01 15:18:47.001   Successfully installed the file.
+2027-01-01 15:18:47.001   -- File entry --
+2027-01-01 15:18:47.001   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\mux\libmux_asf_plugin.dll
+2027-01-01 15:18:47.002   Time stamp of our file: 2026-09-24 05:32:38.000
+2027-01-01 15:18:47.002   Installing the file.
+2027-01-01 15:18:47.002   Creating directory: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\mux
+2027-01-01 15:18:47.007   Successfully installed the file.
+2027-01-01 15:18:47.007   -- File entry --
+2027-01-01 15:18:47.007   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\mux\libmux_avi_plugin.dll
+2027-01-01 15:18:47.007   Time stamp of our file: 2026-09-24 05:32:38.000
+2027-01-01 15:18:47.007   Installing the file.
+2027-01-01 15:18:47.013   Successfully installed the file.
+2027-01-01 15:18:47.013   -- File entry --
+2027-01-01 15:18:47.013   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\mux\libmux_dummy_plugin.dll
+2027-01-01 15:18:47.014   Time stamp of our file: 2026-09-24 05:32:38.000
+2027-01-01 15:18:47.014   Installing the file.
+2027-01-01 15:18:47.021   Successfully installed the file.
+2027-01-01 15:18:47.021   -- File entry --
+2027-01-01 15:18:47.021   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\mux\libmux_mp4_plugin.dll
+2027-01-01 15:18:47.022   Time stamp of our file: 2026-09-24 05:32:38.000
+2027-01-01 15:18:47.022   Installing the file.
+2027-01-01 15:18:47.035   Successfully installed the file.
+2027-01-01 15:18:47.035   -- File entry --
+2027-01-01 15:18:47.035   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\mux\libmux_mpjpeg_plugin.dll
+2027-01-01 15:18:47.036   Time stamp of our file: 2026-09-24 05:32:38.000
+2027-01-01 15:18:47.036   Installing the file.
+2027-01-01 15:18:47.040   Successfully installed the file.
+2027-01-01 15:18:47.040   -- File entry --
+2027-01-01 15:18:47.041   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\mux\libmux_ogg_plugin.dll
+2027-01-01 15:18:47.041   Time stamp of our file: 2026-09-24 05:32:38.000
+2027-01-01 15:18:47.041   Installing the file.
+2027-01-01 15:18:47.049   Successfully installed the file.
+2027-01-01 15:18:47.049   -- File entry --
+2027-01-01 15:18:47.049   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\mux\libmux_ps_plugin.dll
+2027-01-01 15:18:47.050   Time stamp of our file: 2026-09-24 05:32:38.000
+2027-01-01 15:18:47.050   Installing the file.
+2027-01-01 15:18:47.056   Successfully installed the file.
+2027-01-01 15:18:47.056   -- File entry --
+2027-01-01 15:18:47.056   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\mux\libmux_ts_plugin.dll
+2027-01-01 15:18:47.056   Time stamp of our file: 2026-09-24 05:32:38.000
+2027-01-01 15:18:47.056   Installing the file.
+2027-01-01 15:18:47.066   Successfully installed the file.
+2027-01-01 15:18:47.066   -- File entry --
+2027-01-01 15:18:47.066   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\mux\libmux_wav_plugin.dll
+2027-01-01 15:18:47.066   Time stamp of our file: 2026-09-24 05:32:38.000
+2027-01-01 15:18:47.066   Installing the file.
+2027-01-01 15:18:47.070   Successfully installed the file.
+2027-01-01 15:18:47.070   -- File entry --
+2027-01-01 15:18:47.070   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\packetizer\libpacketizer_av1_plugin.dll
+2027-01-01 15:18:47.070   Time stamp of our file: 2026-09-24 05:32:38.000
+2027-01-01 15:18:47.070   Installing the file.
+2027-01-01 15:18:47.071   Creating directory: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\packetizer
+2027-01-01 15:18:47.077   Successfully installed the file.
+2027-01-01 15:18:47.077   -- File entry --
+2027-01-01 15:18:47.077   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\packetizer\libpacketizer_copy_plugin.dll
+2027-01-01 15:18:47.077   Time stamp of our file: 2026-09-24 05:32:38.000
+2027-01-01 15:18:47.077   Installing the file.
+2027-01-01 15:18:47.083   Successfully installed the file.
+2027-01-01 15:18:47.083   -- File entry --
+2027-01-01 15:18:47.083   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\packetizer\libpacketizer_dirac_plugin.dll
+2027-01-01 15:18:47.084   Time stamp of our file: 2026-09-24 05:32:38.000
+2027-01-01 15:18:47.084   Installing the file.
+2027-01-01 15:18:47.089   Successfully installed the file.
+2027-01-01 15:18:47.089   -- File entry --
+2027-01-01 15:18:47.089   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\packetizer\libpacketizer_dts_plugin.dll
+2027-01-01 15:18:47.089   Time stamp of our file: 2026-09-24 05:32:38.000
+2027-01-01 15:18:47.089   Installing the file.
+2027-01-01 15:18:47.094   Successfully installed the file.
+2027-01-01 15:18:47.094   -- File entry --
+2027-01-01 15:18:47.094   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\packetizer\libpacketizer_flac_plugin.dll
+2027-01-01 15:18:47.094   Time stamp of our file: 2026-09-24 05:32:40.000
+2027-01-01 15:18:47.094   Installing the file.
+2027-01-01 15:18:47.100   Successfully installed the file.
+2027-01-01 15:18:47.100   -- File entry --
+2027-01-01 15:18:47.100   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\packetizer\libpacketizer_h264_plugin.dll
+2027-01-01 15:18:47.101   Time stamp of our file: 2026-09-24 05:32:40.000
+2027-01-01 15:18:47.101   Installing the file.
+2027-01-01 15:18:47.107   Successfully installed the file.
+2027-01-01 15:18:47.107   -- File entry --
+2027-01-01 15:18:47.107   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\packetizer\libpacketizer_hevc_plugin.dll
+2027-01-01 15:18:47.108   Time stamp of our file: 2026-09-24 05:32:40.000
+2027-01-01 15:18:47.108   Installing the file.
+2027-01-01 15:18:47.116   Successfully installed the file.
+2027-01-01 15:18:47.116   -- File entry --
+2027-01-01 15:18:47.117   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\packetizer\libpacketizer_mlp_plugin.dll
+2027-01-01 15:18:47.117   Time stamp of our file: 2026-09-24 05:32:40.000
+2027-01-01 15:18:47.117   Installing the file.
+2027-01-01 15:18:47.122   Successfully installed the file.
+2027-01-01 15:18:47.122   -- File entry --
+2027-01-01 15:18:47.122   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\packetizer\libpacketizer_mpeg4audio_plugin.dll
+2027-01-01 15:18:47.122   Time stamp of our file: 2026-09-24 05:32:40.000
+2027-01-01 15:18:47.122   Installing the file.
+2027-01-01 15:18:47.128   Successfully installed the file.
+2027-01-01 15:18:47.128   -- File entry --
+2027-01-01 15:18:47.128   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\packetizer\libpacketizer_mpeg4video_plugin.dll
+2027-01-01 15:18:47.128   Time stamp of our file: 2026-09-24 05:32:40.000
+2027-01-01 15:18:47.128   Installing the file.
+2027-01-01 15:18:47.134   Successfully installed the file.
+2027-01-01 15:18:47.134   -- File entry --
+2027-01-01 15:18:47.134   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\packetizer\libpacketizer_mpegaudio_plugin.dll
+2027-01-01 15:18:47.135   Time stamp of our file: 2026-09-24 05:32:40.000
+2027-01-01 15:18:47.135   Installing the file.
+2027-01-01 15:18:47.140   Successfully installed the file.
+2027-01-01 15:18:47.140   -- File entry --
+2027-01-01 15:18:47.140   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\packetizer\libpacketizer_mpegvideo_plugin.dll
+2027-01-01 15:18:47.140   Time stamp of our file: 2026-09-24 05:32:40.000
+2027-01-01 15:18:47.140   Installing the file.
+2027-01-01 15:18:47.145   Successfully installed the file.
+2027-01-01 15:18:47.145   -- File entry --
+2027-01-01 15:18:47.145   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\packetizer\libpacketizer_vc1_plugin.dll
+2027-01-01 15:18:47.145   Time stamp of our file: 2026-09-24 05:32:40.000
+2027-01-01 15:18:47.145   Installing the file.
+2027-01-01 15:18:47.151   Successfully installed the file.
+2027-01-01 15:18:47.151   -- File entry --
+2027-01-01 15:18:47.151   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\services_discovery\libmicrodns_plugin.dll
+2027-01-01 15:18:47.152   Time stamp of our file: 2026-09-24 05:32:40.000
+2027-01-01 15:18:47.152   Installing the file.
+2027-01-01 15:18:47.152   Creating directory: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\services_discovery
+2027-01-01 15:18:47.158   Successfully installed the file.
+2027-01-01 15:18:47.158   -- File entry --
+2027-01-01 15:18:47.158   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\services_discovery\libupnp_plugin.dll
+2027-01-01 15:18:47.159   Time stamp of our file: 2026-09-24 05:32:40.000
+2027-01-01 15:18:47.159   Installing the file.
+2027-01-01 15:18:47.187   Successfully installed the file.
+2027-01-01 15:18:47.187   -- File entry --
+2027-01-01 15:18:47.188   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\services_discovery\libwindrive_plugin.dll
+2027-01-01 15:18:47.188   Time stamp of our file: 2026-09-24 05:32:40.000
+2027-01-01 15:18:47.188   Installing the file.
+2027-01-01 15:18:47.193   Successfully installed the file.
+2027-01-01 15:18:47.193   -- File entry --
+2027-01-01 15:18:47.193   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\spu\libaudiobargraph_v_plugin.dll
+2027-01-01 15:18:47.193   Time stamp of our file: 2026-09-24 05:32:40.000
+2027-01-01 15:18:47.193   Installing the file.
+2027-01-01 15:18:47.193   Creating directory: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\spu
+2027-01-01 15:18:47.199   Successfully installed the file.
+2027-01-01 15:18:47.199   -- File entry --
+2027-01-01 15:18:47.199   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\spu\liblogo_plugin.dll
+2027-01-01 15:18:47.200   Time stamp of our file: 2026-09-24 05:32:40.000
+2027-01-01 15:18:47.200   Installing the file.
+2027-01-01 15:18:47.205   Successfully installed the file.
+2027-01-01 15:18:47.205   -- File entry --
+2027-01-01 15:18:47.205   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\spu\libmarq_plugin.dll
+2027-01-01 15:18:47.205   Time stamp of our file: 2026-09-24 05:32:42.000
+2027-01-01 15:18:47.205   Installing the file.
+2027-01-01 15:18:47.210   Successfully installed the file.
+2027-01-01 15:18:47.210   -- File entry --
+2027-01-01 15:18:47.210   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\spu\libmosaic_plugin.dll
+2027-01-01 15:18:47.210   Time stamp of our file: 2026-09-24 05:32:42.000
+2027-01-01 15:18:47.210   Installing the file.
+2027-01-01 15:18:47.216   Successfully installed the file.
+2027-01-01 15:18:47.216   -- File entry --
+2027-01-01 15:18:47.216   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\spu\libremoteosd_plugin.dll
+2027-01-01 15:18:47.216   Time stamp of our file: 2026-09-24 05:32:42.000
+2027-01-01 15:18:47.216   Installing the file.
+2027-01-01 15:18:47.249   Successfully installed the file.
+2027-01-01 15:18:47.250   -- File entry --
+2027-01-01 15:18:47.250   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\spu\librss_plugin.dll
+2027-01-01 15:18:47.250   Time stamp of our file: 2026-09-24 05:32:42.000
+2027-01-01 15:18:47.250   Installing the file.
+2027-01-01 15:18:47.256   Successfully installed the file.
+2027-01-01 15:18:47.256   -- File entry --
+2027-01-01 15:18:47.256   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\spu\libsubsdelay_plugin.dll
+2027-01-01 15:18:47.256   Time stamp of our file: 2026-09-24 05:32:42.000
+2027-01-01 15:18:47.256   Installing the file.
+2027-01-01 15:18:47.260   Successfully installed the file.
+2027-01-01 15:18:47.260   -- File entry --
+2027-01-01 15:18:47.260   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\stream_extractor\libarchive_plugin.dll
+2027-01-01 15:18:47.261   Time stamp of our file: 2026-09-24 05:32:42.000
+2027-01-01 15:18:47.261   Installing the file.
+2027-01-01 15:18:47.261   Creating directory: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\stream_extractor
+2027-01-01 15:18:47.284   Successfully installed the file.
+2027-01-01 15:18:47.284   -- File entry --
+2027-01-01 15:18:47.284   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\stream_filter\libadf_plugin.dll
+2027-01-01 15:18:47.284   Time stamp of our file: 2026-09-24 05:32:42.000
+2027-01-01 15:18:47.284   Installing the file.
+2027-01-01 15:18:47.285   Creating directory: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\stream_filter
+2027-01-01 15:18:47.290   Successfully installed the file.
+2027-01-01 15:18:47.290   -- File entry --
+2027-01-01 15:18:47.291   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\stream_filter\libaribcam_plugin.dll
+2027-01-01 15:18:47.291   Time stamp of our file: 2026-09-24 05:32:42.000
+2027-01-01 15:18:47.291   Installing the file.
+2027-01-01 15:18:47.296   Successfully installed the file.
+2027-01-01 15:18:47.296   -- File entry --
+2027-01-01 15:18:47.296   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\stream_filter\libcache_block_plugin.dll
+2027-01-01 15:18:47.296   Time stamp of our file: 2026-09-24 05:32:42.000
+2027-01-01 15:18:47.296   Installing the file.
+2027-01-01 15:18:47.303   Successfully installed the file.
+2027-01-01 15:18:47.303   -- File entry --
+2027-01-01 15:18:47.303   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\stream_filter\libcache_read_plugin.dll
+2027-01-01 15:18:47.304   Time stamp of our file: 2026-09-24 05:32:42.000
+2027-01-01 15:18:47.304   Installing the file.
+2027-01-01 15:18:47.308   Successfully installed the file.
+2027-01-01 15:18:47.308   -- File entry --
+2027-01-01 15:18:47.308   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\stream_filter\libhds_plugin.dll
+2027-01-01 15:18:47.308   Time stamp of our file: 2026-09-24 05:32:42.000
+2027-01-01 15:18:47.308   Installing the file.
+2027-01-01 15:18:47.312   Successfully installed the file.
+2027-01-01 15:18:47.312   -- File entry --
+2027-01-01 15:18:47.313   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\stream_filter\libinflate_plugin.dll
+2027-01-01 15:18:47.313   Time stamp of our file: 2026-09-24 05:32:42.000
+2027-01-01 15:18:47.313   Installing the file.
+2027-01-01 15:18:47.319   Successfully installed the file.
+2027-01-01 15:18:47.319   -- File entry --
+2027-01-01 15:18:47.319   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\stream_filter\libprefetch_plugin.dll
+2027-01-01 15:18:47.320   Time stamp of our file: 2026-09-24 05:32:42.000
+2027-01-01 15:18:47.320   Installing the file.
+2027-01-01 15:18:47.323   Successfully installed the file.
+2027-01-01 15:18:47.323   -- File entry --
+2027-01-01 15:18:47.323   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\stream_filter\librecord_plugin.dll
+2027-01-01 15:18:47.324   Time stamp of our file: 2026-09-24 05:32:42.000
+2027-01-01 15:18:47.324   Installing the file.
+2027-01-01 15:18:47.326   Successfully installed the file.
+2027-01-01 15:18:47.326   -- File entry --
+2027-01-01 15:18:47.327   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\stream_filter\libskiptags_plugin.dll
+2027-01-01 15:18:47.327   Time stamp of our file: 2026-09-24 05:32:42.000
+2027-01-01 15:18:47.327   Installing the file.
+2027-01-01 15:18:47.332   Successfully installed the file.
+2027-01-01 15:18:47.332   -- File entry --
+2027-01-01 15:18:47.332   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\stream_out\libstream_out_autodel_plugin.dll
+2027-01-01 15:18:47.332   Time stamp of our file: 2026-09-24 05:33:08.000
+2027-01-01 15:18:47.332   Installing the file.
+2027-01-01 15:18:47.333   Creating directory: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\stream_out
+2027-01-01 15:18:47.338   Successfully installed the file.
+2027-01-01 15:18:47.338   -- File entry --
+2027-01-01 15:18:47.338   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\stream_out\libstream_out_bridge_plugin.dll
+2027-01-01 15:18:47.338   Time stamp of our file: 2026-09-24 05:33:10.000
+2027-01-01 15:18:47.338   Installing the file.
+2027-01-01 15:18:47.343   Successfully installed the file.
+2027-01-01 15:18:47.343   -- File entry --
+2027-01-01 15:18:47.343   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\stream_out\libstream_out_chromaprint_plugin.dll
+2027-01-01 15:18:47.343   Time stamp of our file: 2026-09-24 05:33:08.000
+2027-01-01 15:18:47.343   Installing the file.
+2027-01-01 15:18:47.386   Successfully installed the file.
+2027-01-01 15:18:47.386   -- File entry --
+2027-01-01 15:18:47.386   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\stream_out\libstream_out_chromecast_plugin.dll
+2027-01-01 15:18:47.386   Time stamp of our file: 2026-09-24 05:33:10.000
+2027-01-01 15:18:47.386   Installing the file.
+2027-01-01 15:18:47.420   Successfully installed the file.
+2027-01-01 15:18:47.420   -- File entry --
+2027-01-01 15:18:47.420   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\stream_out\libstream_out_delay_plugin.dll
+2027-01-01 15:18:47.420   Time stamp of our file: 2026-09-24 05:33:10.000
+2027-01-01 15:18:47.420   Installing the file.
+2027-01-01 15:18:47.424   Successfully installed the file.
+2027-01-01 15:18:47.424   -- File entry --
+2027-01-01 15:18:47.424   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\stream_out\libstream_out_description_plugin.dll
+2027-01-01 15:18:47.424   Time stamp of our file: 2026-09-24 05:33:08.000
+2027-01-01 15:18:47.424   Installing the file.
+2027-01-01 15:18:47.428   Successfully installed the file.
+2027-01-01 15:18:47.428   -- File entry --
+2027-01-01 15:18:47.428   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\stream_out\libstream_out_display_plugin.dll
+2027-01-01 15:18:47.428   Time stamp of our file: 2026-09-24 05:33:08.000
+2027-01-01 15:18:47.428   Installing the file.
+2027-01-01 15:18:47.435   Successfully installed the file.
+2027-01-01 15:18:47.435   -- File entry --
+2027-01-01 15:18:47.435   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\stream_out\libstream_out_dummy_plugin.dll
+2027-01-01 15:18:47.435   Time stamp of our file: 2026-09-24 05:33:10.000
+2027-01-01 15:18:47.435   Installing the file.
+2027-01-01 15:18:47.440   Successfully installed the file.
+2027-01-01 15:18:47.440   -- File entry --
+2027-01-01 15:18:47.440   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\stream_out\libstream_out_duplicate_plugin.dll
+2027-01-01 15:18:47.440   Time stamp of our file: 2026-09-24 05:33:08.000
+2027-01-01 15:18:47.440   Installing the file.
+2027-01-01 15:18:47.445   Successfully installed the file.
+2027-01-01 15:18:47.445   -- File entry --
+2027-01-01 15:18:47.445   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\stream_out\libstream_out_es_plugin.dll
+2027-01-01 15:18:47.445   Time stamp of our file: 2026-09-24 05:33:10.000
+2027-01-01 15:18:47.445   Installing the file.
+2027-01-01 15:18:47.451   Successfully installed the file.
+2027-01-01 15:18:47.451   -- File entry --
+2027-01-01 15:18:47.451   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\stream_out\libstream_out_gather_plugin.dll
+2027-01-01 15:18:47.451   Time stamp of our file: 2026-09-24 05:33:10.000
+2027-01-01 15:18:47.451   Installing the file.
+2027-01-01 15:18:47.455   Successfully installed the file.
+2027-01-01 15:18:47.455   -- File entry --
+2027-01-01 15:18:47.455   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\stream_out\libstream_out_mosaic_bridge_plugin.dll
+2027-01-01 15:18:47.456   Time stamp of our file: 2026-09-24 05:33:10.000
+2027-01-01 15:18:47.456   Installing the file.
+2027-01-01 15:18:47.460   Successfully installed the file.
+2027-01-01 15:18:47.460   -- File entry --
+2027-01-01 15:18:47.460   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\stream_out\libstream_out_record_plugin.dll
+2027-01-01 15:18:47.460   Time stamp of our file: 2026-09-24 05:33:10.000
+2027-01-01 15:18:47.460   Installing the file.
+2027-01-01 15:18:47.466   Successfully installed the file.
+2027-01-01 15:18:47.466   -- File entry --
+2027-01-01 15:18:47.466   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\stream_out\libstream_out_setid_plugin.dll
+2027-01-01 15:18:47.467   Time stamp of our file: 2026-09-24 05:33:12.000
+2027-01-01 15:18:47.467   Installing the file.
+2027-01-01 15:18:47.470   Successfully installed the file.
+2027-01-01 15:18:47.470   -- File entry --
+2027-01-01 15:18:47.471   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\stream_out\libstream_out_smem_plugin.dll
+2027-01-01 15:18:47.471   Time stamp of our file: 2026-09-24 05:33:12.000
+2027-01-01 15:18:47.471   Installing the file.
+2027-01-01 15:18:47.475   Successfully installed the file.
+2027-01-01 15:18:47.475   -- File entry --
+2027-01-01 15:18:47.475   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\stream_out\libstream_out_standard_plugin.dll
+2027-01-01 15:18:47.476   Time stamp of our file: 2026-09-24 05:33:10.000
+2027-01-01 15:18:47.476   Installing the file.
+2027-01-01 15:18:47.484   Successfully installed the file.
+2027-01-01 15:18:47.484   -- File entry --
+2027-01-01 15:18:47.485   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\stream_out\libstream_out_stats_plugin.dll
+2027-01-01 15:18:47.485   Time stamp of our file: 2026-09-24 05:33:10.000
+2027-01-01 15:18:47.485   Installing the file.
+2027-01-01 15:18:47.491   Successfully installed the file.
+2027-01-01 15:18:47.491   -- File entry --
+2027-01-01 15:18:47.491   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\stream_out\libstream_out_transcode_plugin.dll
+2027-01-01 15:18:47.491   Time stamp of our file: 2026-09-24 05:33:12.000
+2027-01-01 15:18:47.491   Installing the file.
+2027-01-01 15:18:47.498   Successfully installed the file.
+2027-01-01 15:18:47.498   -- File entry --
+2027-01-01 15:18:47.498   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\text_renderer\libfreetype_plugin.dll
+2027-01-01 15:18:47.498   Time stamp of our file: 2026-09-24 05:32:44.000
+2027-01-01 15:18:47.498   Installing the file.
+2027-01-01 15:18:47.498   Creating directory: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\text_renderer
+2027-01-01 15:18:47.592   Successfully installed the file.
+2027-01-01 15:18:47.592   -- File entry --
+2027-01-01 15:18:47.592   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\text_renderer\libsapi_plugin.dll
+2027-01-01 15:18:47.593   Time stamp of our file: 2026-09-24 05:32:44.000
+2027-01-01 15:18:47.593   Installing the file.
+2027-01-01 15:18:47.598   Successfully installed the file.
+2027-01-01 15:18:47.598   -- File entry --
+2027-01-01 15:18:47.598   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\text_renderer\libtdummy_plugin.dll
+2027-01-01 15:18:47.598   Time stamp of our file: 2026-09-24 05:32:42.000
+2027-01-01 15:18:47.598   Installing the file.
+2027-01-01 15:18:47.603   Successfully installed the file.
+2027-01-01 15:18:47.603   -- File entry --
+2027-01-01 15:18:47.603   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\video_chroma\libchain_plugin.dll
+2027-01-01 15:18:47.603   Time stamp of our file: 2026-09-24 05:32:44.000
+2027-01-01 15:18:47.603   Installing the file.
+2027-01-01 15:18:47.603   Creating directory: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\video_chroma
+2027-01-01 15:18:47.608   Successfully installed the file.
+2027-01-01 15:18:47.609   -- File entry --
+2027-01-01 15:18:47.609   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\video_chroma\libgrey_yuv_plugin.dll
+2027-01-01 15:18:47.609   Time stamp of our file: 2026-09-24 05:32:44.000
+2027-01-01 15:18:47.609   Installing the file.
+2027-01-01 15:18:47.612   Successfully installed the file.
+2027-01-01 15:18:47.612   -- File entry --
+2027-01-01 15:18:47.613   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\video_chroma\libi420_10_p010_plugin.dll
+2027-01-01 15:18:47.613   Time stamp of our file: 2026-09-24 05:32:44.000
+2027-01-01 15:18:47.613   Installing the file.
+2027-01-01 15:18:47.620   Successfully installed the file.
+2027-01-01 15:18:47.620   -- File entry --
+2027-01-01 15:18:47.620   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\video_chroma\libi420_nv12_plugin.dll
+2027-01-01 15:18:47.620   Time stamp of our file: 2026-09-24 05:32:44.000
+2027-01-01 15:18:47.620   Installing the file.
+2027-01-01 15:18:47.625   Successfully installed the file.
+2027-01-01 15:18:47.625   -- File entry --
+2027-01-01 15:18:47.626   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\video_chroma\libi420_rgb_mmx_plugin.dll
+2027-01-01 15:18:47.626   Time stamp of our file: 2026-09-24 05:32:44.000
+2027-01-01 15:18:47.626   Installing the file.
+2027-01-01 15:18:47.632   Successfully installed the file.
+2027-01-01 15:18:47.632   -- File entry --
+2027-01-01 15:18:47.632   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\video_chroma\libi420_rgb_plugin.dll
+2027-01-01 15:18:47.632   Time stamp of our file: 2026-09-24 05:32:46.000
+2027-01-01 15:18:47.632   Installing the file.
+2027-01-01 15:18:47.636   Successfully installed the file.
+2027-01-01 15:18:47.636   -- File entry --
+2027-01-01 15:18:47.637   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\video_chroma\libi420_rgb_sse2_plugin.dll
+2027-01-01 15:18:47.637   Time stamp of our file: 2026-09-24 05:32:44.000
+2027-01-01 15:18:47.637   Installing the file.
+2027-01-01 15:18:47.642   Successfully installed the file.
+2027-01-01 15:18:47.642   -- File entry --
+2027-01-01 15:18:47.642   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\video_chroma\libi420_yuy2_mmx_plugin.dll
+2027-01-01 15:18:47.643   Time stamp of our file: 2026-09-24 05:32:44.000
+2027-01-01 15:18:47.643   Installing the file.
+2027-01-01 15:18:47.647   Successfully installed the file.
+2027-01-01 15:18:47.647   -- File entry --
+2027-01-01 15:18:47.647   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\video_chroma\libi420_yuy2_plugin.dll
+2027-01-01 15:18:47.648   Time stamp of our file: 2026-09-24 05:32:44.000
+2027-01-01 15:18:47.648   Installing the file.
+2027-01-01 15:18:47.653   Successfully installed the file.
+2027-01-01 15:18:47.653   -- File entry --
+2027-01-01 15:18:47.653   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\video_chroma\libi420_yuy2_sse2_plugin.dll
+2027-01-01 15:18:47.654   Time stamp of our file: 2026-09-24 05:32:44.000
+2027-01-01 15:18:47.654   Installing the file.
+2027-01-01 15:18:47.658   Successfully installed the file.
+2027-01-01 15:18:47.658   -- File entry --
+2027-01-01 15:18:47.658   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\video_chroma\libi422_i420_plugin.dll
+2027-01-01 15:18:47.659   Time stamp of our file: 2026-09-24 05:32:44.000
+2027-01-01 15:18:47.659   Installing the file.
+2027-01-01 15:18:47.662   Successfully installed the file.
+2027-01-01 15:18:47.662   -- File entry --
+2027-01-01 15:18:47.662   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\video_chroma\libi422_yuy2_mmx_plugin.dll
+2027-01-01 15:18:47.662   Time stamp of our file: 2026-09-24 05:32:46.000
+2027-01-01 15:18:47.662   Installing the file.
+2027-01-01 15:18:47.666   Successfully installed the file.
+2027-01-01 15:18:47.666   -- File entry --
+2027-01-01 15:18:47.666   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\video_chroma\libi422_yuy2_plugin.dll
+2027-01-01 15:18:47.667   Time stamp of our file: 2026-09-24 05:32:46.000
+2027-01-01 15:18:47.667   Installing the file.
+2027-01-01 15:18:47.671   Successfully installed the file.
+2027-01-01 15:18:47.671   -- File entry --
+2027-01-01 15:18:47.671   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\video_chroma\libi422_yuy2_sse2_plugin.dll
+2027-01-01 15:18:47.672   Time stamp of our file: 2026-09-24 05:32:46.000
+2027-01-01 15:18:47.672   Installing the file.
+2027-01-01 15:18:47.677   Successfully installed the file.
+2027-01-01 15:18:47.677   -- File entry --
+2027-01-01 15:18:47.677   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\video_chroma\librv32_plugin.dll
+2027-01-01 15:18:47.677   Time stamp of our file: 2026-09-24 05:32:44.000
+2027-01-01 15:18:47.677   Installing the file.
+2027-01-01 15:18:47.682   Successfully installed the file.
+2027-01-01 15:18:47.683   -- File entry --
+2027-01-01 15:18:47.683   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\video_chroma\libswscale_plugin.dll
+2027-01-01 15:18:47.683   Time stamp of our file: 2026-09-24 05:32:46.000
+2027-01-01 15:18:47.683   Installing the file.
+2027-01-01 15:18:47.735   Successfully installed the file.
+2027-01-01 15:18:47.735   -- File entry --
+2027-01-01 15:18:47.735   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\video_chroma\libyuvp_plugin.dll
+2027-01-01 15:18:47.735   Time stamp of our file: 2026-09-24 05:32:44.000
+2027-01-01 15:18:47.735   Installing the file.
+2027-01-01 15:18:47.741   Successfully installed the file.
+2027-01-01 15:18:47.741   -- File entry --
+2027-01-01 15:18:47.741   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\video_chroma\libyuy2_i420_plugin.dll
+2027-01-01 15:18:47.742   Time stamp of our file: 2026-09-24 05:32:44.000
+2027-01-01 15:18:47.742   Installing the file.
+2027-01-01 15:18:47.746   Successfully installed the file.
+2027-01-01 15:18:47.746   -- File entry --
+2027-01-01 15:18:47.746   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\video_chroma\libyuy2_i422_plugin.dll
+2027-01-01 15:18:47.747   Time stamp of our file: 2026-09-24 05:32:46.000
+2027-01-01 15:18:47.747   Installing the file.
+2027-01-01 15:18:47.751   Successfully installed the file.
+2027-01-01 15:18:47.751   -- File entry --
+2027-01-01 15:18:47.751   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\video_filter\libadjust_plugin.dll
+2027-01-01 15:18:47.751   Time stamp of our file: 2026-09-24 05:32:46.000
+2027-01-01 15:18:47.751   Installing the file.
+2027-01-01 15:18:47.751   Creating directory: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\video_filter
+2027-01-01 15:18:47.757   Successfully installed the file.
+2027-01-01 15:18:47.757   -- File entry --
+2027-01-01 15:18:47.757   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\video_filter\libalphamask_plugin.dll
+2027-01-01 15:18:47.757   Time stamp of our file: 2026-09-24 05:32:46.000
+2027-01-01 15:18:47.757   Installing the file.
+2027-01-01 15:18:47.761   Successfully installed the file.
+2027-01-01 15:18:47.761   -- File entry --
+2027-01-01 15:18:47.761   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\video_filter\libanaglyph_plugin.dll
+2027-01-01 15:18:47.761   Time stamp of our file: 2026-09-24 05:32:46.000
+2027-01-01 15:18:47.761   Installing the file.
+2027-01-01 15:18:47.766   Successfully installed the file.
+2027-01-01 15:18:47.766   -- File entry --
+2027-01-01 15:18:47.766   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\video_filter\libantiflicker_plugin.dll
+2027-01-01 15:18:47.767   Time stamp of our file: 2026-09-24 05:32:46.000
+2027-01-01 15:18:47.767   Installing the file.
+2027-01-01 15:18:47.770   Successfully installed the file.
+2027-01-01 15:18:47.770   -- File entry --
+2027-01-01 15:18:47.770   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\video_filter\libball_plugin.dll
+2027-01-01 15:18:47.771   Time stamp of our file: 2026-09-24 05:32:48.000
+2027-01-01 15:18:47.771   Installing the file.
+2027-01-01 15:18:47.775   Successfully installed the file.
+2027-01-01 15:18:47.775   -- File entry --
+2027-01-01 15:18:47.775   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\video_filter\libblendbench_plugin.dll
+2027-01-01 15:18:47.776   Time stamp of our file: 2026-09-24 05:32:48.000
+2027-01-01 15:18:47.776   Installing the file.
+2027-01-01 15:18:47.779   Successfully installed the file.
+2027-01-01 15:18:47.779   -- File entry --
+2027-01-01 15:18:47.779   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\video_filter\libblend_plugin.dll
+2027-01-01 15:18:47.779   Time stamp of our file: 2026-09-24 05:32:46.000
+2027-01-01 15:18:47.779   Installing the file.
+2027-01-01 15:18:47.788   Successfully installed the file.
+2027-01-01 15:18:47.788   -- File entry --
+2027-01-01 15:18:47.788   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\video_filter\libbluescreen_plugin.dll
+2027-01-01 15:18:47.788   Time stamp of our file: 2026-09-24 05:32:48.000
+2027-01-01 15:18:47.788   Installing the file.
+2027-01-01 15:18:47.793   Successfully installed the file.
+2027-01-01 15:18:47.793   -- File entry --
+2027-01-01 15:18:47.793   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\video_filter\libcanvas_plugin.dll
+2027-01-01 15:18:47.793   Time stamp of our file: 2026-09-24 05:32:46.000
+2027-01-01 15:18:47.793   Installing the file.
+2027-01-01 15:18:47.799   Successfully installed the file.
+2027-01-01 15:18:47.799   -- File entry --
+2027-01-01 15:18:47.799   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\video_filter\libcolorthres_plugin.dll
+2027-01-01 15:18:47.799   Time stamp of our file: 2026-09-24 05:32:46.000
+2027-01-01 15:18:47.799   Installing the file.
+2027-01-01 15:18:47.803   Successfully installed the file.
+2027-01-01 15:18:47.803   -- File entry --
+2027-01-01 15:18:47.803   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\video_filter\libcroppadd_plugin.dll
+2027-01-01 15:18:47.803   Time stamp of our file: 2026-09-24 05:32:48.000
+2027-01-01 15:18:47.803   Installing the file.
+2027-01-01 15:18:47.807   Successfully installed the file.
+2027-01-01 15:18:47.807   -- File entry --
+2027-01-01 15:18:47.807   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\video_filter\libdeinterlace_plugin.dll
+2027-01-01 15:18:47.807   Time stamp of our file: 2026-09-24 05:32:50.000
+2027-01-01 15:18:47.807   Installing the file.
+2027-01-01 15:18:47.815   Successfully installed the file.
+2027-01-01 15:18:47.815   -- File entry --
+2027-01-01 15:18:47.815   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\video_filter\libedgedetection_plugin.dll
+2027-01-01 15:18:47.815   Time stamp of our file: 2026-09-24 05:32:46.000
+2027-01-01 15:18:47.815   Installing the file.
+2027-01-01 15:18:47.819   Successfully installed the file.
+2027-01-01 15:18:47.819   -- File entry --
+2027-01-01 15:18:47.819   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\video_filter\liberase_plugin.dll
+2027-01-01 15:18:47.819   Time stamp of our file: 2026-09-24 05:32:46.000
+2027-01-01 15:18:47.819   Installing the file.
+2027-01-01 15:18:47.823   Successfully installed the file.
+2027-01-01 15:18:47.823   -- File entry --
+2027-01-01 15:18:47.823   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\video_filter\libextract_plugin.dll
+2027-01-01 15:18:47.824   Time stamp of our file: 2026-09-24 05:32:46.000
+2027-01-01 15:18:47.824   Installing the file.
+2027-01-01 15:18:47.827   Successfully installed the file.
+2027-01-01 15:18:47.827   -- File entry --
+2027-01-01 15:18:47.827   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\video_filter\libfps_plugin.dll
+2027-01-01 15:18:47.828   Time stamp of our file: 2026-09-24 05:32:48.000
+2027-01-01 15:18:47.828   Installing the file.
+2027-01-01 15:18:47.831   Successfully installed the file.
+2027-01-01 15:18:47.831   -- File entry --
+2027-01-01 15:18:47.831   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\video_filter\libfreeze_plugin.dll
+2027-01-01 15:18:47.832   Time stamp of our file: 2026-09-24 05:32:48.000
+2027-01-01 15:18:47.832   Installing the file.
+2027-01-01 15:18:47.836   Successfully installed the file.
+2027-01-01 15:18:47.836   -- File entry --
+2027-01-01 15:18:47.836   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\video_filter\libgaussianblur_plugin.dll
+2027-01-01 15:18:47.837   Time stamp of our file: 2026-09-24 05:32:48.000
+2027-01-01 15:18:47.837   Installing the file.
+2027-01-01 15:18:47.841   Successfully installed the file.
+2027-01-01 15:18:47.841   -- File entry --
+2027-01-01 15:18:47.841   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\video_filter\libgradfun_plugin.dll
+2027-01-01 15:18:47.841   Time stamp of our file: 2026-09-24 05:32:48.000
+2027-01-01 15:18:47.841   Installing the file.
+2027-01-01 15:18:47.845   Successfully installed the file.
+2027-01-01 15:18:47.845   -- File entry --
+2027-01-01 15:18:47.845   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\video_filter\libgradient_plugin.dll
+2027-01-01 15:18:47.845   Time stamp of our file: 2026-09-24 05:32:50.000
+2027-01-01 15:18:47.845   Installing the file.
+2027-01-01 15:18:47.850   Successfully installed the file.
+2027-01-01 15:18:47.850   -- File entry --
+2027-01-01 15:18:47.850   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\video_filter\libgrain_plugin.dll
+2027-01-01 15:18:47.851   Time stamp of our file: 2026-09-24 05:32:48.000
+2027-01-01 15:18:47.851   Installing the file.
+2027-01-01 15:18:47.855   Successfully installed the file.
+2027-01-01 15:18:47.855   -- File entry --
+2027-01-01 15:18:47.855   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\video_filter\libhqdn3d_plugin.dll
+2027-01-01 15:18:47.856   Time stamp of our file: 2026-09-24 05:32:48.000
+2027-01-01 15:18:47.856   Installing the file.
+2027-01-01 15:18:47.860   Successfully installed the file.
+2027-01-01 15:18:47.860   -- File entry --
+2027-01-01 15:18:47.860   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\video_filter\libinvert_plugin.dll
+2027-01-01 15:18:47.860   Time stamp of our file: 2026-09-24 05:32:48.000
+2027-01-01 15:18:47.860   Installing the file.
+2027-01-01 15:18:47.865   Successfully installed the file.
+2027-01-01 15:18:47.865   -- File entry --
+2027-01-01 15:18:47.865   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\video_filter\libmagnify_plugin.dll
+2027-01-01 15:18:47.865   Time stamp of our file: 2026-09-24 05:32:48.000
+2027-01-01 15:18:47.865   Installing the file.
+2027-01-01 15:18:47.868   Successfully installed the file.
+2027-01-01 15:18:47.868   -- File entry --
+2027-01-01 15:18:47.868   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\video_filter\libmirror_plugin.dll
+2027-01-01 15:18:47.868   Time stamp of our file: 2026-09-24 05:32:48.000
+2027-01-01 15:18:47.868   Installing the file.
+2027-01-01 15:18:47.873   Successfully installed the file.
+2027-01-01 15:18:47.873   -- File entry --
+2027-01-01 15:18:47.873   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\video_filter\libmotionblur_plugin.dll
+2027-01-01 15:18:47.873   Time stamp of our file: 2026-09-24 05:32:50.000
+2027-01-01 15:18:47.873   Installing the file.
+2027-01-01 15:18:47.876   Successfully installed the file.
+2027-01-01 15:18:47.876   -- File entry --
+2027-01-01 15:18:47.877   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\video_filter\libmotiondetect_plugin.dll
+2027-01-01 15:18:47.877   Time stamp of our file: 2026-09-24 05:32:48.000
+2027-01-01 15:18:47.877   Installing the file.
+2027-01-01 15:18:47.880   Successfully installed the file.
+2027-01-01 15:18:47.881   -- File entry --
+2027-01-01 15:18:47.881   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\video_filter\liboldmovie_plugin.dll
+2027-01-01 15:18:47.881   Time stamp of our file: 2026-09-24 05:32:50.000
+2027-01-01 15:18:47.881   Installing the file.
+2027-01-01 15:18:47.885   Successfully installed the file.
+2027-01-01 15:18:47.885   -- File entry --
+2027-01-01 15:18:47.885   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\video_filter\libposterize_plugin.dll
+2027-01-01 15:18:47.885   Time stamp of our file: 2026-09-24 05:32:50.000
+2027-01-01 15:18:47.885   Installing the file.
+2027-01-01 15:18:47.889   Successfully installed the file.
+2027-01-01 15:18:47.890   -- File entry --
+2027-01-01 15:18:47.890   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\video_filter\libpsychedelic_plugin.dll
+2027-01-01 15:18:47.890   Time stamp of our file: 2026-09-24 05:32:50.000
+2027-01-01 15:18:47.890   Installing the file.
+2027-01-01 15:18:47.894   Successfully installed the file.
+2027-01-01 15:18:47.894   -- File entry --
+2027-01-01 15:18:47.894   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\video_filter\libpuzzle_plugin.dll
+2027-01-01 15:18:47.894   Time stamp of our file: 2026-09-24 05:32:48.000
+2027-01-01 15:18:47.894   Installing the file.
+2027-01-01 15:18:47.902   Successfully installed the file.
+2027-01-01 15:18:47.902   -- File entry --
+2027-01-01 15:18:47.902   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\video_filter\libripple_plugin.dll
+2027-01-01 15:18:47.902   Time stamp of our file: 2026-09-24 05:32:50.000
+2027-01-01 15:18:47.902   Installing the file.
+2027-01-01 15:18:47.906   Successfully installed the file.
+2027-01-01 15:18:47.906   -- File entry --
+2027-01-01 15:18:47.906   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\video_filter\libscale_plugin.dll
+2027-01-01 15:18:47.906   Time stamp of our file: 2026-09-24 05:32:50.000
+2027-01-01 15:18:47.906   Installing the file.
+2027-01-01 15:18:47.910   Successfully installed the file.
+2027-01-01 15:18:47.910   -- File entry --
+2027-01-01 15:18:47.910   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\video_filter\libscene_plugin.dll
+2027-01-01 15:18:47.910   Time stamp of our file: 2026-09-24 05:32:50.000
+2027-01-01 15:18:47.910   Installing the file.
+2027-01-01 15:18:47.915   Successfully installed the file.
+2027-01-01 15:18:47.915   -- File entry --
+2027-01-01 15:18:47.915   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\video_filter\libsepia_plugin.dll
+2027-01-01 15:18:47.916   Time stamp of our file: 2026-09-24 05:32:50.000
+2027-01-01 15:18:47.916   Installing the file.
+2027-01-01 15:18:47.919   Successfully installed the file.
+2027-01-01 15:18:47.920   -- File entry --
+2027-01-01 15:18:47.920   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\video_filter\libsharpen_plugin.dll
+2027-01-01 15:18:47.920   Time stamp of our file: 2026-09-24 05:32:50.000
+2027-01-01 15:18:47.920   Installing the file.
+2027-01-01 15:18:47.923   Successfully installed the file.
+2027-01-01 15:18:47.923   -- File entry --
+2027-01-01 15:18:47.923   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\video_filter\libtransform_plugin.dll
+2027-01-01 15:18:47.923   Time stamp of our file: 2026-09-24 05:32:50.000
+2027-01-01 15:18:47.923   Installing the file.
+2027-01-01 15:18:47.927   Successfully installed the file.
+2027-01-01 15:18:47.927   -- File entry --
+2027-01-01 15:18:47.927   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\video_filter\libvhs_plugin.dll
+2027-01-01 15:18:47.927   Time stamp of our file: 2026-09-24 05:32:48.000
+2027-01-01 15:18:47.927   Installing the file.
+2027-01-01 15:18:47.931   Successfully installed the file.
+2027-01-01 15:18:47.931   -- File entry --
+2027-01-01 15:18:47.931   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\video_filter\libwave_plugin.dll
+2027-01-01 15:18:47.931   Time stamp of our file: 2026-09-24 05:32:48.000
+2027-01-01 15:18:47.931   Installing the file.
+2027-01-01 15:18:47.935   Successfully installed the file.
+2027-01-01 15:18:47.936   -- File entry --
+2027-01-01 15:18:47.936   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\video_output\libcaca_plugin.dll
+2027-01-01 15:18:47.936   Time stamp of our file: 2026-09-24 05:32:50.000
+2027-01-01 15:18:47.936   Installing the file.
+2027-01-01 15:18:47.936   Creating directory: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\video_output
+2027-01-01 15:18:47.963   Successfully installed the file.
+2027-01-01 15:18:47.963   -- File entry --
+2027-01-01 15:18:47.963   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\video_output\libdirect3d11_plugin.dll
+2027-01-01 15:18:47.963   Time stamp of our file: 2026-09-24 05:32:50.000
+2027-01-01 15:18:47.963   Installing the file.
+2027-01-01 15:18:47.978   Successfully installed the file.
+2027-01-01 15:18:47.978   -- File entry --
+2027-01-01 15:18:47.978   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\video_output\libdirect3d9_plugin.dll
+2027-01-01 15:18:47.979   Time stamp of our file: 2026-09-24 05:32:52.000
+2027-01-01 15:18:47.979   Installing the file.
+2027-01-01 15:18:47.988   Successfully installed the file.
+2027-01-01 15:18:47.988   -- File entry --
+2027-01-01 15:18:47.988   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\video_output\libdirectdraw_plugin.dll
+2027-01-01 15:18:47.988   Time stamp of our file: 2026-09-24 05:32:50.000
+2027-01-01 15:18:47.988   Installing the file.
+2027-01-01 15:18:47.999   Successfully installed the file.
+2027-01-01 15:18:47.999   -- File entry --
+2027-01-01 15:18:47.999   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\video_output\libdrawable_plugin.dll
+2027-01-01 15:18:47.999   Time stamp of our file: 2026-09-24 05:32:52.000
+2027-01-01 15:18:47.999   Installing the file.
+2027-01-01 15:18:48.003   Successfully installed the file.
+2027-01-01 15:18:48.003   -- File entry --
+2027-01-01 15:18:48.003   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\video_output\libflaschen_plugin.dll
+2027-01-01 15:18:48.003   Time stamp of our file: 2026-09-24 05:32:52.000
+2027-01-01 15:18:48.003   Installing the file.
+2027-01-01 15:18:48.007   Successfully installed the file.
+2027-01-01 15:18:48.007   -- File entry --
+2027-01-01 15:18:48.007   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\video_output\libglinterop_dxva2_plugin.dll
+2027-01-01 15:18:48.007   Time stamp of our file: 2026-09-24 05:32:52.000
+2027-01-01 15:18:48.007   Installing the file.
+2027-01-01 15:18:48.012   Successfully installed the file.
+2027-01-01 15:18:48.012   -- File entry --
+2027-01-01 15:18:48.013   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\video_output\libglwin32_plugin.dll
+2027-01-01 15:18:48.013   Time stamp of our file: 2026-09-24 05:32:52.000
+2027-01-01 15:18:48.013   Installing the file.
+2027-01-01 15:18:48.027   Successfully installed the file.
+2027-01-01 15:18:48.028   -- File entry --
+2027-01-01 15:18:48.028   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\video_output\libgl_plugin.dll
+2027-01-01 15:18:48.028   Time stamp of our file: 2026-09-24 05:32:50.000
+2027-01-01 15:18:48.028   Installing the file.
+2027-01-01 15:18:48.037   Successfully installed the file.
+2027-01-01 15:18:48.037   -- File entry --
+2027-01-01 15:18:48.037   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\video_output\libvdummy_plugin.dll
+2027-01-01 15:18:48.037   Time stamp of our file: 2026-09-24 05:32:52.000
+2027-01-01 15:18:48.037   Installing the file.
+2027-01-01 15:18:48.040   Successfully installed the file.
+2027-01-01 15:18:48.040   -- File entry --
+2027-01-01 15:18:48.040   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\video_output\libvmem_plugin.dll
+2027-01-01 15:18:48.041   Time stamp of our file: 2026-09-24 05:32:52.000
+2027-01-01 15:18:48.041   Installing the file.
+2027-01-01 15:18:48.044   Successfully installed the file.
+2027-01-01 15:18:48.044   -- File entry --
+2027-01-01 15:18:48.045   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\video_output\libwgl_plugin.dll
+2027-01-01 15:18:48.045   Time stamp of our file: 2026-09-24 05:32:52.000
+2027-01-01 15:18:48.045   Installing the file.
+2027-01-01 15:18:48.053   Successfully installed the file.
+2027-01-01 15:18:48.053   -- File entry --
+2027-01-01 15:18:48.053   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\video_output\libwingdi_plugin.dll
+2027-01-01 15:18:48.053   Time stamp of our file: 2026-09-24 05:32:52.000
+2027-01-01 15:18:48.053   Installing the file.
+2027-01-01 15:18:48.061   Successfully installed the file.
+2027-01-01 15:18:48.062   -- File entry --
+2027-01-01 15:18:48.062   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\video_output\libwinhibit_plugin.dll
+2027-01-01 15:18:48.062   Time stamp of our file: 2026-09-24 05:32:52.000
+2027-01-01 15:18:48.062   Installing the file.
+2027-01-01 15:18:48.066   Successfully installed the file.
+2027-01-01 15:18:48.066   -- File entry --
+2027-01-01 15:18:48.066   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\video_output\libyuv_plugin.dll
+2027-01-01 15:18:48.066   Time stamp of our file: 2026-09-24 05:32:52.000
+2027-01-01 15:18:48.066   Installing the file.
+2027-01-01 15:18:48.071   Successfully installed the file.
+2027-01-01 15:18:48.071   -- File entry --
+2027-01-01 15:18:48.071   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\video_splitter\libclone_plugin.dll
+2027-01-01 15:18:48.072   Time stamp of our file: 2026-09-24 05:32:52.000
+2027-01-01 15:18:48.072   Installing the file.
+2027-01-01 15:18:48.072   Creating directory: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\video_splitter
+2027-01-01 15:18:48.077   Successfully installed the file.
+2027-01-01 15:18:48.077   -- File entry --
+2027-01-01 15:18:48.077   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\video_splitter\libpanoramix_plugin.dll
+2027-01-01 15:18:48.077   Time stamp of our file: 2026-09-24 05:32:52.000
+2027-01-01 15:18:48.077   Installing the file.
+2027-01-01 15:18:48.083   Successfully installed the file.
+2027-01-01 15:18:48.083   -- File entry --
+2027-01-01 15:18:48.083   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\video_splitter\libwall_plugin.dll
+2027-01-01 15:18:48.083   Time stamp of our file: 2026-09-24 05:32:52.000
+2027-01-01 15:18:48.083   Installing the file.
+2027-01-01 15:18:48.087   Successfully installed the file.
+2027-01-01 15:18:48.087   -- File entry --
+2027-01-01 15:18:48.088   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\visualization\libglspectrum_plugin.dll
+2027-01-01 15:18:48.088   Time stamp of our file: 2026-09-24 05:33:12.000
+2027-01-01 15:18:48.088   Installing the file.
+2027-01-01 15:18:48.088   Creating directory: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\visualization
+2027-01-01 15:18:48.094   Successfully installed the file.
+2027-01-01 15:18:48.094   -- File entry --
+2027-01-01 15:18:48.094   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\visualization\libgoom_plugin.dll
+2027-01-01 15:18:48.094   Time stamp of our file: 2026-09-24 05:33:12.000
+2027-01-01 15:18:48.094   Installing the file.
+2027-01-01 15:18:48.105   Successfully installed the file.
+2027-01-01 15:18:48.105   -- File entry --
+2027-01-01 15:18:48.105   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\visualization\libprojectm_plugin.dll
+2027-01-01 15:18:48.106   Time stamp of our file: 2026-09-24 05:33:12.000
+2027-01-01 15:18:48.106   Installing the file.
+2027-01-01 15:18:48.154   Successfully installed the file.
+2027-01-01 15:18:48.154   -- File entry --
+2027-01-01 15:18:48.154   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\libvlc\win-x64\plugins\visualization\libvisual_plugin.dll
+2027-01-01 15:18:48.155   Time stamp of our file: 2026-09-24 05:33:12.000
+2027-01-01 15:18:48.155   Installing the file.
+2027-01-01 15:18:48.159   Successfully installed the file.
+2027-01-01 15:18:48.159   -- File entry --
+2027-01-01 15:18:48.159   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\licenses\LGPL-2.0.txt
+2027-01-01 15:18:48.160   Time stamp of our file: 2027-01-01 12:50:58.000
+2027-01-01 15:18:48.160   Installing the file.
+2027-01-01 15:18:48.160   Creating directory: C:\Users\Bin\AppData\Local\Programs\LiveWall\licenses
+2027-01-01 15:18:48.162   Successfully installed the file.
+2027-01-01 15:18:48.162   -- File entry --
+2027-01-01 15:18:48.162   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\licenses\LGPL-2.1.txt
+2027-01-01 15:18:48.162   Time stamp of our file: 2027-01-01 12:50:56.000
+2027-01-01 15:18:48.162   Installing the file.
+2027-01-01 15:18:48.164   Successfully installed the file.
+2027-01-01 15:18:48.164   -- File entry --
+2027-01-01 15:18:48.164   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\licenses\README.md
+2027-01-01 15:18:48.165   Time stamp of our file: 2027-01-01 12:55:30.000
+2027-01-01 15:18:48.165   Installing the file.
+2027-01-01 15:18:48.167   Successfully installed the file.
+2027-01-01 15:18:48.167   -- File entry --
+2027-01-01 15:18:48.167   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\OfficialFeed\feed.json
+2027-01-01 15:18:48.167   Time stamp of our file: 2027-01-01 12:55:52.000
+2027-01-01 15:18:48.167   Installing the file.
+2027-01-01 15:18:48.167   Creating directory: C:\Users\Bin\AppData\Local\Programs\LiveWall\OfficialFeed
+2027-01-01 15:18:48.170   Successfully installed the file.
+2027-01-01 15:18:48.171   -- File entry --
+2027-01-01 15:18:48.171   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\OfficialFeed\release.html
+2027-01-01 15:18:48.171   Time stamp of our file: 2027-01-01 12:56:02.000
+2027-01-01 15:18:48.171   Installing the file.
+2027-01-01 15:18:48.173   Successfully installed the file.
+2027-01-01 15:18:48.173   -- File entry --
+2027-01-01 15:18:48.173   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\OfficialFeed\covers\open-animation-bunny.jpg
+2027-01-01 15:18:48.174   Time stamp of our file: 2027-01-01 12:55:52.000
+2027-01-01 15:18:48.174   Installing the file.
+2027-01-01 15:18:48.174   Creating directory: C:\Users\Bin\AppData\Local\Programs\LiveWall\OfficialFeed\covers
+2027-01-01 15:18:48.177   Successfully installed the file.
+2027-01-01 15:18:48.177   -- File entry --
+2027-01-01 15:18:48.177   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\OfficialFeed\covers\originals-horizons.jpg
+2027-01-01 15:18:48.177   Time stamp of our file: 2027-01-01 12:55:52.000
+2027-01-01 15:18:48.177   Installing the file.
+2027-01-01 15:18:48.182   Successfully installed the file.
+2027-01-01 15:18:48.182   -- File entry --
+2027-01-01 15:18:48.182   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\OfficialFeed\covers\originals-motion.jpg
+2027-01-01 15:18:48.182   Time stamp of our file: 2027-01-01 12:55:52.000
+2027-01-01 15:18:48.182   Installing the file.
+2027-01-01 15:18:48.185   Successfully installed the file.
+2027-01-01 15:18:48.185   -- File entry --
+2027-01-01 15:18:48.185   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\OfficialFeed\packs\open-animation-bunny-1.0.0.zip
+2027-01-01 15:18:48.185   Time stamp of our file: 2027-01-01 12:55:52.000
+2027-01-01 15:18:48.185   Installing the file.
+2027-01-01 15:18:48.185   Creating directory: C:\Users\Bin\AppData\Local\Programs\LiveWall\OfficialFeed\packs
+2027-01-01 15:18:48.236   Successfully installed the file.
+2027-01-01 15:18:48.236   -- File entry --
+2027-01-01 15:18:48.236   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\OfficialFeed\packs\originals-horizons-1.0.0.zip
+2027-01-01 15:18:48.236   Time stamp of our file: 2027-01-01 12:55:52.000
+2027-01-01 15:18:48.236   Installing the file.
+2027-01-01 15:18:48.242   Successfully installed the file.
+2027-01-01 15:18:48.242   -- File entry --
+2027-01-01 15:18:48.242   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\OfficialFeed\packs\originals-motion-1.0.0.zip
+2027-01-01 15:18:48.242   Time stamp of our file: 2027-01-01 12:55:52.000
+2027-01-01 15:18:48.242   Installing the file.
+2027-01-01 15:18:48.289   Successfully installed the file.
+2027-01-01 15:18:48.289   -- File entry --
+2027-01-01 15:18:48.289   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\Samples\4x3-scale-test.jpg
+2027-01-01 15:18:48.289   Time stamp of our file: 2027-01-01 10:40:14.000
+2027-01-01 15:18:48.289   Installing the file.
+2027-01-01 15:18:48.290   Creating directory: C:\Users\Bin\AppData\Local\Programs\LiveWall\Samples
+2027-01-01 15:18:48.295   Successfully installed the file.
+2027-01-01 15:18:48.295   -- File entry --
+2027-01-01 15:18:48.295   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\Samples\4x3-video-test.mp4
+2027-01-01 15:18:48.296   Time stamp of our file: 2027-01-01 11:12:46.000
+2027-01-01 15:18:48.296   Installing the file.
+2027-01-01 15:18:48.308   Successfully installed the file.
+2027-01-01 15:18:48.309   -- File entry --
+2027-01-01 15:18:48.309   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\Samples\大雄兔-1080p.mp4
+2027-01-01 15:18:48.309   Time stamp of our file: 2027-01-01 08:07:50.000
+2027-01-01 15:18:48.309   Installing the file.
+2027-01-01 15:18:48.348   Successfully installed the file.
+2027-01-01 15:18:48.348   -- File entry --
+2027-01-01 15:18:48.349   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\Samples\大雄兔-轻量.webm
+2027-01-01 15:18:48.349   Time stamp of our file: 2027-01-01 09:40:08.000
+2027-01-01 15:18:48.349   Installing the file.
+2027-01-01 15:18:48.367   Successfully installed the file.
+2027-01-01 15:18:48.367   -- File entry --
+2027-01-01 15:18:48.367   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\Samples\极光山脉.png
+2027-01-01 15:18:48.367   Time stamp of our file: 2027-01-01 09:53:30.000
+2027-01-01 15:18:48.367   Installing the file.
+2027-01-01 15:18:48.375   Successfully installed the file.
+2027-01-01 15:18:48.375   -- File entry --
+2027-01-01 15:18:48.375   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\Samples\流光.gif
+2027-01-01 15:18:48.375   Time stamp of our file: 2027-01-01 09:53:30.000
+2027-01-01 15:18:48.375   Installing the file.
+2027-01-01 15:18:48.400   Successfully installed the file.
+2027-01-01 15:18:48.400   -- File entry --
+2027-01-01 15:18:48.400   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\Samples\海面晨光.jpg
+2027-01-01 15:18:48.400   Time stamp of our file: 2027-01-01 09:53:30.000
+2027-01-01 15:18:48.400   Installing the file.
+2027-01-01 15:18:48.405   Successfully installed the file.
+2027-01-01 15:18:48.405   -- File entry --
+2027-01-01 15:18:48.405   Dest filename: C:\Users\Bin\AppData\Local\Programs\LiveWall\x64\SQLite.Interop.dll
+2027-01-01 15:18:48.406   Time stamp of our file: 2024-09-29 03:18:20.000
+2027-01-01 15:18:48.406   Installing the file.
+2027-01-01 15:18:48.406   Creating directory: C:\Users\Bin\AppData\Local\Programs\LiveWall\x64
+2027-01-01 15:18:48.477   Successfully installed the file.
+2027-01-01 15:18:48.477   -- Icon entry --
+2027-01-01 15:18:48.477   Dest filename: C:\Users\Bin\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\LiveWall\LiveWall.lnk
+2027-01-01 15:18:48.477   Creating directory: C:\Users\Bin\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\LiveWall
+2027-01-01 15:18:48.487   Creating the icon.
+2027-01-01 15:18:48.537   Successfully created the icon.
+2027-01-01 15:18:48.541   Saving uninstall information.
+2027-01-01 15:18:48.541   Creating new uninstall key: HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Uninstall\{9D8E2F6B-3C4A-4F19-9B7D-6E2A8C15F0D4}_is1
+2027-01-01 15:18:48.541   Writing uninstall key values.
+2027-01-01 15:18:48.542   Detected previous administrative 64-bit install? No
+2027-01-01 15:18:48.542   Detected previous administrative 32-bit install? No
+2027-01-01 15:18:48.545   Installation process succeeded.
+2027-01-01 15:18:48.553   Need to restart Windows? No
+2027-01-01 15:18:48.558   Deinitializing Setup.
+2027-01-01 15:18:48.563   Log closed.

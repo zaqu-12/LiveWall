@@ -1,0 +1,22 @@
+2027-01-01 13:07:51.331 [INFO] [T1] ===== LiveWall session start =====
+2027-01-01 13:07:51.332 [INFO] [T1] OS: Microsoft Windows NT 10.0.19045.0; CLR: 4.0.30319.42000; 64-bit process: True; logical CPUs: 8
+2027-01-01 13:07:51.332 [INFO] [T1] Process ID: 17028; executable: C:\Users\Bin\AppData\Local\LiveWall\Stage4Test\LiveWall.exe
+2027-01-01 13:07:51.332 [INFO] [T1] Data directory: E:\AI\logs\stage5\ui-data; log directory: E:\AI\logs\stage5\ui-data\Logs
+2027-01-01 13:07:51.334 [INFO] [T1] Monitors: \\.\DISPLAY1 primary=True bounds=(0,0) 1920x1080
+2027-01-01 13:07:51.338 [INFO] [T1] Settings loaded. Theme mode: Dark
+2027-01-01 13:07:51.339 [INFO] [T1] Theme applied: mode=Dark; effective=Dark
+2027-01-01 13:07:51.764 [INFO] [T1] Library initialized. Wallpapers: 0; playlists: 0
+2027-01-01 13:07:51.928 [INFO] [T1] Tray icon created.
+2027-01-01 13:07:51.976 [INFO] [T1] Showing page: Library
+2027-01-01 13:07:51.976 [INFO] [T1] Main window initialized. Library items: 0; displays: 1; startup visibility: window
+2027-01-01 13:07:52.083 [INFO] [T1] Main window Show() called.
+2027-01-01 13:08:01.256 [INFO] [T1] Showing page: Settings
+2027-01-01 13:08:31.319 [INFO] [T1] Showing page: Featured
+2027-01-01 13:08:31.363 [INFO] [T1] Official catalog checked. Packs: 1; usedCache: False; appLatest: 0.5.0; source: online-feed; warning: (none)
+2027-01-01 13:08:48.243 [WARN] [T1] Default online official feed unavailable; falling back to bundled feed: 无法读取官方精选目录：网络连接失败，请检查网络或更新源地址。
+2027-01-01 13:08:48.247 [INFO] [T1] Official catalog checked. Packs: 3; usedCache: False; appLatest: 1.0.0; source: bundled-feed; warning: 无法连接在线官方源，已使用内置离线目录：无法读取官方精选目录：网络连接失败，请检查网络或更新源地址。
+2027-01-01 13:08:52.606 [INFO] [T1] Showing page: Settings
+2027-01-01 13:09:00.824 [INFO] [T1] Exit requested by user.
+2027-01-01 13:09:00.836 [INFO] [T1] Playback service disposed.
+2027-01-01 13:09:00.840 [INFO] [T1] Application exiting. Exit code: 0; startupCompleted: True
+2027-01-01 13:09:00.840 [INFO] [T1] ===== LiveWall session end =====

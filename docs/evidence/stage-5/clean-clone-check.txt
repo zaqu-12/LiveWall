@@ -1,0 +1,285 @@
+LiveWall 1.0.0 - clean-clone reproducibility check
+Recorded: 2027-01-01 16:12:52
+Clone source: local repository E:\AI
+Clone path: E:\AI\logs\stage5\clean-clone-check (ignored test directory)
+Clone HEAD: 3108d3c316689537a75c399efaba56ff18675e74
+Restore: performed in the clone with the isolated NuGet cache; exit 0 (app, Core, and all three harness projects).
+Commands below: Release rebuild with --no-restore, then three harness runs. Clone exe hash differs from release FF7B because embedded source-revision/build metadata differs; release artifacts remain the validated FF7B package.
+
+--- App Release rebuild ---
+  LiveWall.Core -> E:\AI\logs\stage5\clean-clone-check\src\LiveWall.Core\bin\Release\net48\LiveWall.Core.dll
+  LiveWall.App -> E:\AI\logs\stage5\clean-clone-check\src\LiveWall.App\bin\Release\net48\LiveWall.exe
+
+已成功生成。
+    0 个警告
+    0 个错误
+
+已用时间 00:00:09.14
+EXIT: 0
+Clone LiveWall.exe SHA256: 098B030AC711FCCADD80C711C030705F717B5493C6BBD071985D7094A6678F0C
+--- Stage4Harness rebuild ---
+  LiveWall.Core -> E:\AI\logs\stage5\clean-clone-check\src\LiveWall.Core\bin\Release\net48\LiveWall.Core.dll
+  LiveWall.Stage4Harness -> E:\AI\logs\stage5\clean-clone-check\tests\LiveWall.Stage4Harness\bin\Release\net48\LiveWall.Stage4Harness.exe
+
+已成功生成。
+    0 个警告
+    0 个错误
+
+已用时间 00:00:00.85
+EXIT: 0
+--- Stage3Harness rebuild ---
+  LiveWall.Core -> E:\AI\logs\stage5\clean-clone-check\src\LiveWall.Core\bin\Release\net48\LiveWall.Core.dll
+  LiveWall.Stage3Harness -> E:\AI\logs\stage5\clean-clone-check\tests\LiveWall.Stage3Harness\bin\Release\net48\LiveWall.Stage3Harness.exe
+
+已成功生成。
+    0 个警告
+    0 个错误
+
+已用时间 00:00:17.18
+EXIT: 0
+--- Stage2Harness rebuild ---
+  LiveWall.Core -> E:\AI\logs\stage5\clean-clone-check\src\LiveWall.Core\bin\Release\net48\LiveWall.Core.dll
+  LiveWall.Stage2Harness -> E:\AI\logs\stage5\clean-clone-check\tests\LiveWall.Stage2Harness\bin\Release\net48\LiveWall.Stage2Harness.exe
+
+已成功生成。
+    0 个警告
+    0 个错误
+
+已用时间 00:00:02.44
+EXIT: 0
+--- Stage4Harness run ---
+===== LiveWall Stage 4 pack/update harness =====
+PASS  valid feed parses with two items
+PASS  relative package URL resolves against HTTPS feed
+PASS  relative cover URL resolves against HTTPS feed
+PASS  relative app download page resolves
+PASS  item SHA-256 is normalized lowercase
+PASS  feed with a UTF-8 BOM remains readable
+PASS  unsupported feed schema is rejected [不支持的官方精选目录版本：2。]
+PASS  invalid pack id is rejected [壁纸包标识无效，只允许小写字母、数字和连字符：Bad_ID]
+PASS  invalid package SHA-256 is rejected [壁纸包 demo-pack 的 SHA-256 无效。]
+PASS  path traversal item name is rejected [壁纸包 demo-pack 的第 1 个条目的文件名无效或格式不受支持：../evil.png]
+PASS  unsupported item extension is rejected [壁纸包 demo-pack 的第 1 个条目的文件名无效或格式不受支持：evil.exe]
+PASS  duplicate item file name is rejected [壁纸包 demo-pack中存在重复的文件名：极光测试.png]
+PASS  remote feed cannot point a package at a local file [壁纸包 demo-pack 的下载地址不能指向本机文件。]
+PASS  feed without app update information is rejected [官方精选目录缺少程序更新信息。]
+PASS  non-numeric app version is rejected [最新程序版本无效：0.5-beta]
+PASS  cover URL without a hash is rejected [壁纸包 demo-pack 的封面地址和哈希必须同时提供。]
+PASS  empty catalog is rejected [官方精选目录中没有壁纸包。]
+PASS  version comparison detects a newer app version
+PASS  equal versions with different component counts are not newer
+PASS  older version is not treated as an update
+PASS  invalid candidate version is not an update
+PASS  SHA-256 shape check works
+PASS  local path normalizes to a file feed URI
+PASS  file feed check succeeds without cache
+PASS  file feed resolves package URL to a local file URI
+PASS  cover downloads and matches its SHA-256
+PASS  verified cover is available from offline cache
+PASS  file feed package imports both items from a fresh download
+PASS  install progress reaches 100%
+PASS  manifest titles and official source are recorded in the library
+PASS  installed pack state records version and wallpaper ids
+PASS  same-version pack is installed and has no update
+PASS  verified package remains in offline cache
+PASS  staging directory is cleaned after install
+PASS  installed pack state survives service restart
+PASS  reinstalling same version uses cache and skips existing wallpapers
+PASS  reinstall does not duplicate library items
+PASS  missing pack asset is detected after manual deletion
+PASS  cached package can restore a deleted asset without network
+PASS  repaired pack is complete again
+PASS  HTTP feed downloads and resolves package URLs
+PASS  app update check reads latest version, notes target and download page
+PASS  cover cache is populated over HTTP
+PASS  HTTP package downloads, verifies and imports
+PASS  first HTTP pack version is recorded
+PASS  newer pack version is detected as an update
+PASS  pack update imports new items and skips unchanged items
+PASS  update adds new asset, keeps prior library item and records new version
+PASS  library keeps both items from old and new versions
+PASS  offline check falls back to validated cached catalog
+PASS  verified package cache installs without network and without state change
+PASS  offline cached install keeps latest installed version
+PASS  package with wrong outer SHA-256 is rejected [壁纸包 SHA-256 校验失败，已拒绝导入。]
+PASS  outer hash rejection explains SHA-256 failure
+PASS  outer hash failure leaves library, state and cache unchanged
+PASS  outer hash failure leaves no staging files
+PASS  package with a mismatched child file SHA-256 is rejected [壁纸包内文件 SHA-256 校验失败：child.png。]
+PASS  child hash rejection names the failing file check
+PASS  child hash failure does not import or record the pack
+PASS  child hash failure leaves no staging files
+PASS  package with an undeclared extra entry is rejected [壁纸包包含未在清单中声明的文件：unexpected.txt，已拒绝导入。]
+PASS  extra entry rejection explains the unsafe archive
+PASS  extra entry failure leaves library and state unchanged
+PASS  cover image with wrong SHA-256 is rejected [官方精选封面校验失败，已忽略该封面。]
+PASS  rejected cover is not cached
+PASS  pack whose media fails metadata import is rejected [壁纸包校验通过，但导入失败：bad.png（无法解析图片或 GIF 文件。）。未保留任何本次新增素材。]
+PASS  media import failure explains that the pack was not kept
+PASS  newly imported valid item is rolled back when a sibling file fails
+PASS  failed atomic import records neither install state nor installed pack file
+PASS  failed import never reports 100% completion
+PASS  failed import cleans staging
+PASS  verified package remains cached for diagnosis; it is not marked installed
+PASS  bundled feed.json exists
+PASS  bundled feed exposes 3 packs and 7 wallpapers
+PASS  bundled feed app version matches the LiveWall 1.0.0 release build
+PASS  bundled feed download page file exists
+PASS  bundled package matches size and SHA-256: originals-horizons
+PASS  bundled cover matches SHA-256: originals-horizons
+PASS  bundled archive contains pack.json and declared items only: originals-horizons
+PASS  bundled package matches size and SHA-256: originals-motion
+PASS  bundled cover matches SHA-256: originals-motion
+PASS  bundled archive contains pack.json and declared items only: originals-motion
+PASS  bundled package matches size and SHA-256: open-animation-bunny
+PASS  bundled cover matches SHA-256: open-animation-bunny
+PASS  bundled archive contains pack.json and declared items only: open-animation-bunny
+PASS  bundled open-animation pack records CC BY 3.0 attribution
+PASS  bundled original packs record CC0 and include animated GIF content
+RESULT: ALL CHECKS PASSED (87 checks)
+Data directory kept for inspection: E:\AI\logs\stage5\clean-clone-harness-data-2\stage4
+EXIT: 0
+--- Stage3Harness run ---
+===== LiveWall Stage 3 rule harness =====
+PASS  daily parser accepts comma and Chinese comma
+PASS  daily parser sorts and deduplicates times
+PASS  daily parser accepts one-digit hour and semicolon
+PASS  empty daily time is valid (disabled)
+PASS  daily parser rejects 25:00
+PASS  daily parser rejects 08:60
+PASS  daily parser rejects non HH:mm text
+PASS  daily parser formats sorted HH:mm
+PASS  interval schedule starts from reset time
+PASS  interval not due early
+PASS  interval due at N minutes
+PASS  interval advances after trigger
+PASS  duplicate daily times are removed
+PASS  daily due is today when still ahead
+PASS  daily not due early
+PASS  daily trigger fires once
+PASS  daily trigger advances to tomorrow
+PASS  daily does not fire twice in the same minute
+PASS  daily takes precedence when interval is also due
+PASS  daily trigger resets interval timer
+PASS  old interval due time no longer triggers after daily reset
+PASS  interval resumes after reset period
+PASS  daily wins when interval and daily are exactly simultaneous
+PASS  simultaneous daily resets interval to now plus interval
+PASS  paused schedule does not fire
+PASS  paused schedule keeps overdue time pending
+PASS  overdue daily fires once after resume
+PASS  overdue daily advances after firing
+PASS  daily time already passed schedules tomorrow
+PASS  disabled schedule never fires
+PASS  sequential next A -> B
+PASS  sequential next B -> C
+PASS  sequential wraps C -> A
+PASS  sequential starts at first when current is absent
+PASS  single-item playlist returns same item
+PASS  empty playlist returns null
+PASS  random next never chooses current item when alternatives exist
+PASS  random next returns an item
+PASS  no windows leads to no fullscreen pauses
+PASS  desktop shell window is ignored
+PASS  taskbar shell window is ignored
+PASS  own process window is ignored
+PASS  cloaked UWP window is ignored
+PASS  borderless fullscreen pauses only its display by default
+PASS  unaffected second display keeps playing by default
+PASS  pause-all mode pauses every connected display
+PASS  browser fullscreen on display 2 pauses display 2 only
+PASS  maximized window leaving taskbar space is not fullscreen
+PASS  window spanning both displays pauses both affected displays
+PASS  default fullscreen pause mode affects only the active display
+PASS  new settings have no per-display records
+PASS  per-display settings persist after restart
+PASS  wallpaper and playlist assignment persist
+PASS  scale mode and speed persist
+PASS  rotation settings persist
+PASS  fullscreen pause mode persists
+PASS  selected target display persists
+PASS  speed is clamped to 3.0 on save
+PASS  negative interval is clamped to zero on save
+PASS  clearing a deleted wallpaper reference updates display settings
+PASS  clearing a deleted playlist reference updates display settings
+PASS  Stage 2 theme-only settings remain readable
+PASS  legacy settings get safe Stage 3 defaults
+PASS  settings with a UTF-8 BOM remain readable
+RESULT: ALL CHECKS PASSED
+EXIT: 0
+--- Stage2Harness run ---
+PASS  required sample media present (png/jpg/gif/mp4)
+PASS  fresh library starts empty
+Import summary: imported=5, duplicates=1, failures=2
+  duplicate: sample-image-1-copy.png
+  failure: corrupt-video.mp4 => 无法解析视频文件。
+  failure: unsupported.txt => 不支持的文件类型：.txt
+PASS  all supported non-duplicate files imported
+PASS  duplicate copy skipped and reported
+PASS  corrupt video and unsupported text reported as failures
+PASS  unsupported file reason is clear
+PASS  library count matches imports
+PASS  managed copy exists: 6b2afedd9fa041fdff5d9e1d6d909c393268669005041c572abcc5923c939c58.webm
+PASS  thumbnail exists: sample-video
+PASS  dimensions read: sample-video
+PASS  size/source recorded: sample-video
+PASS  video duration read: sample-video (10000 ms)
+PASS  video frame rate read: sample-video (30)
+PASS  WebM frame rate parsed as 30 fps (stored 30)
+PASS  WebM frame rate label is 30 fps
+PASS  sha256 stored: sample-video
+PASS  managed copy exists: e131ad42621442758a3acb899bfbdfeeab0b40c7e2f7c7e66683f58a09a99aee.mp4
+PASS  thumbnail exists: sample-video
+PASS  dimensions read: sample-video
+PASS  size/source recorded: sample-video
+PASS  video duration read: sample-video (10000 ms)
+PASS  video frame rate read: sample-video (60)
+PASS  MP4 frame rate normalized to 60 fps (stored 60)
+PASS  MP4 frame rate label is 60 fps
+PASS  sha256 stored: sample-video
+PASS  managed copy exists: 55d704a7f64936db703e2563b02fbca8cb496eb869829fdc5bbb2cee019de7e6.gif
+PASS  thumbnail exists: sample-animation
+PASS  dimensions read: sample-animation
+PASS  size/source recorded: sample-animation
+PASS  gif duration read: sample-animation (1440 ms)
+PASS  sha256 stored: sample-animation
+PASS  managed copy exists: d9817303e02efb5e04cfcf5d0c98c460a3ad479ea1f4d6b170ecf02db788ef07.jpg
+PASS  thumbnail exists: sample-image-2
+PASS  dimensions read: sample-image-2
+PASS  size/source recorded: sample-image-2
+PASS  sha256 stored: sample-image-2
+PASS  managed copy exists: 3bfef96516f4a8d34a6748b94236c28505fbf0dbfcceaa7e28e879729308b60a.png
+PASS  thumbnail exists: sample-image-1
+PASS  dimensions read: sample-image-1
+PASS  size/source recorded: sample-image-1
+PASS  sha256 stored: sample-image-1
+PASS  managed files survive deleting original files
+PASS  library persists after restart
+PASS  wallpaper metadata persists after restart
+PASS  re-importing existing library yields no imports
+PASS  re-importing existing library reports duplicates
+PASS  fresh library has no playlists
+PASS  two playlists created
+PASS  playlist names are trimmed
+PASS  duplicate playlist name rejected
+PASS  empty playlist name rejected
+PASS  three distinct wallpapers added to playlist
+PASS  playlist item count persisted
+PASS  playlist rename persisted
+PASS  playlist item removal persisted
+PASS  removed item absent from playlist
+PASS  wallpaper can belong to multiple playlists
+PASS  playlist membership can be adjusted
+PASS  playlist deletion persisted
+PASS  wallpaper deletion updates library
+PASS  wallpaper deletion removes managed file
+PASS  wallpaper deletion removes thumbnail
+PASS  wallpaper deletion cascades playlist items
+PASS  playlist count updates after wallpaper deletion
+PASS  SetPlaylistWallpapers adds selected items
+PASS  SetPlaylistWallpapers removes unchecked items
+PASS  default theme is dark
+PASS  theme setting persists
+Data directory kept for inspection: E:\AI\logs\stage5\clean-clone-harness-data-2\stage2
+RESULT: ALL CHECKS PASSED
+EXIT: 0

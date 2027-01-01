@@ -1,0 +1,19 @@
+2027-01-01 15:19:12.073 [INFO] [T1] ===== LiveWall session start =====
+2027-01-01 15:19:12.075 [INFO] [T1] OS: Microsoft Windows NT 10.0.19045.0; CLR: 4.0.30319.42000; 64-bit process: True; logical CPUs: 8
+2027-01-01 15:19:12.075 [INFO] [T1] Process ID: 11296; executable: C:\Users\Bin\AppData\Local\Programs\LiveWall\LiveWall.exe
+2027-01-01 15:19:12.075 [INFO] [T1] Data directory: E:\AI\logs\stage5\install-upgrade-data; log directory: E:\AI\logs\stage5\install-upgrade-data\Logs
+2027-01-01 15:19:12.076 [INFO] [T1] Monitors: \\.\DISPLAY1 primary=True bounds=(0,0) 1920x1080
+2027-01-01 15:19:12.118 [INFO] [T1] Settings loaded. Theme mode: Dark
+2027-01-01 15:19:12.119 [INFO] [T1] Theme applied: mode=Dark; effective=Dark
+2027-01-01 15:19:12.254 [INFO] [T1] Library initialized. Wallpapers: 7; playlists: 0
+2027-01-01 15:19:12.891 [INFO] [T1] Tray icon created.
+2027-01-01 15:19:12.904 [INFO] [T1] Applying wallpaper '大雄兔·1080p' (Video) to 主显示器: E:\AI\logs\stage5\install-upgrade-data\Library\e131ad42621442758a3acb899bfbdfeeab0b40c7e2f7c7e66683f58a09a99aee.mp4
+2027-01-01 15:19:12.920 [INFO] [T1] LibVLC core initialized.
+2027-01-01 15:19:13.439 [INFO] [T1] Desktop video attached: progman=0x68076A, workerW=0x30C06E8, messages=0x052C(0xD,0x1)->ret=0x1,lastErr=0; hostHwnd=0x2B00648; bounds=(0,0) 1920x1080
+2027-01-01 15:19:13.443 [INFO] [T1] Video playback requested on 主显示器: state=Opening; length=0ms; screen=(0,0) 1920x1080; scale=Fill; speed=1x
+2027-01-01 15:19:13.451 [INFO] [T1] Wallpaper playback started on 主显示器: 大雄兔·1080p
+2027-01-01 15:19:13.520 [INFO] [T1] Showing page: Library
+2027-01-01 15:19:13.520 [INFO] [T1] Main window initialized. Library items: 7; displays: 1; startup visibility: window
+2027-01-01 15:19:13.744 [INFO] [T1] Main window Show() called.
+2027-01-01 15:19:14.264 [INFO] [T1] Player state changed on 主显示器: Opening -> Playing
+2027-01-01 15:19:18.760 [INFO] [T1] Playback progress on 主显示器: state=Playing; time=4900ms; length=10000ms; paused=False; host=0x2B00648

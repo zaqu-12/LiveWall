@@ -6,7 +6,7 @@
 
 ## 下载与安装
 
-首次正式发布后，安装包、免安装便携版与 SHA-256 校验值位于 [Releases](/releases/latest)。官方静态目录和更新说明页由 GitHub Pages 提供。
+仓库位于 [zaqu-12/LiveWall](https://github.com/zaqu-12/LiveWall)。安装包、免安装便携版与 SHA-256 校验值位于 [Releases](https://github.com/zaqu-12/LiveWall/releases/latest)；官方静态目录和更新说明页由 [GitHub Pages](https://zaqu-12.github.io/LiveWall/) 提供。首次公开发布后这些地址生效。
 
 - **安装版**：运行 `LiveWall-1.0.0-setup.exe`，当前用户安装，不需要管理员权限；默认目录为 `%LocalAppData%\Programs\LiveWall`。
 - **便携版**：解压 ZIP，保留完整目录后运行 `LiveWall.exe`；不要遗漏 `libvlc`、`x64`、`OfficialFeed` 等目录。

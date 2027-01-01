@@ -1,0 +1,35 @@
+LiveWall 1.0.0 final candidate - UI observation via Windows UI Automation
+Time: 2027-01-01 15:16-15:17 local
+Instance: long-run test copy at C:\Users\Bin\AppData\Local\LiveWall\Stage4Test\LiveWall.exe
+Executable SHA-256: FF7B3D8CC375B3C9A09E267C157793CB6E5F9D148241351B2266009B07E7B87A
+Note: this long-run test copy kept official-source.txt comment-only; the final staged package contains the public Pages URL.
+
+Library page (selected):
+- Sidebar version text: "v1.0.0"
+- NowTitle: "大雄兔·1080p"
+- InspectorSource: "官方精选 · 开源动画：大雄兔"
+- NowPauseButton: "暂停" (playback active)
+
+Featured page (selected after the 2-hour run):
+- SourceSummaryText: "内置离线目录"
+- SourceStatusText: "上次检查：2027-01-01 15:16:30 · 目录已校验 · 3 个壁纸包"
+- Pack names: "山海晨昏", "流光夜色", "开源动画：大雄兔"
+- AppStatusBadge: "已是最新"
+- AppVersionLine: "当前版本 1.0.0 · 目录最新 1.0.0 · 发布日期 2027-01-01"
+
+Settings page (selected):
+- Sidebar version text: "v1.0.0"
+- OfficialFeedUrlBox: "" (empty custom URL)
+- OfficialFeedUrlStatusText: "当前使用：内置离线目录（在线官方源尚未配置）" (test copy only)
+- UseBuiltinOfficialFeedCheck: "仅使用内置离线目录（不联网检查更新）" = false
+- AutoStartCheck: "登录 Windows 后自动启动 LiveWall" = false
+- Version label: "版本 1.0.0 · 首个正式版"
+- Text: "后续改进" and "持续改进"
+
+Exit:
+- Invoked ExitAppButton "退出 LiveWall".
+- Application log: "Exit requested by user.", "Original Windows wallpaper reapplied after playback stopped", "Playback service disposed.", "Application exiting. Exit code: 0", "LiveWall session end".
+- No LiveWall process remained.
+
+Screenshot note:
+- Multiple window.getScreenshot() attempts for LiveWall and GitHub Desktop returned WINDOW_CHANGED; no Stage 5 screenshots were saved.

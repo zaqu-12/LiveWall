@@ -1,0 +1,10 @@
+LiveWall 1.0.0 final candidate package (public URL configured, before public deployment)
+Recorded: 2027-01-01 14:12:40
+LiveWall-1.0.0-setup.exe  bytes=40573856  sha256=25642af39ce7f88b7344242483c89d2ef9482a0f64738f30c10376f80b933d4a
+LiveWall-1.0.0-win64.zip  bytes=67260312  sha256=1b8a221784a3519319ce1fc2508465677cb48cf5dd816937bd73377aa153d18a
+SHA256SUMS.txt  bytes=261  sha256=7818fb973c775e1856bf942fca1e00339aa99acefe8c7d972d0a42dd8b3daa12
+LiveWall.exe  bytes=333824  sha256=ff7b3d8cc375b3c9a09e267c157793cb6e5f9d148241351b2266009b07e7b87a  FileVersion=1.0.0.0
+Staged files: 456
+Official source URL: https://zaqu-12.github.io/LiveWall/feed.json
+Staged official-source matches repository: True
+Authenticode of setup: NotSigned

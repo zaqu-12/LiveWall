@@ -1,0 +1,38 @@
+LiveWall 1.0.0 - installer / upgrade / uninstall verification summary
+Verified: 2027-01-01 15:18-15:21 local time
+
+Old candidate installer: prefinal-D691-setup.exe SHA256 9848eee23cba5579bf020a06b8d063208816c79923c8905a98480a378d980808 (exe D6917C21...)
+Final candidate installer: LiveWall-1.0.0-setup.exe SHA256 25642af39ce7f88b7344242483c89d2ef9482a0f64738f30c10376f80b933d4a (exe FF7B3D8C...)
+Final portable ZIP: LiveWall-1.0.0-win64.zip SHA256 1b8a221784a3519319ce1fc2508465677cb48cf5dd816937bd73377aa153d18a
+
+1. Per-user silent install of previous candidate: exit 0; 457 files; FileVersion 1.0.0.0; exe D6917C21...; Start Menu shortcut present; desktop shortcut absent by default; one HKCU LiveWall uninstall entry; OfficialFeed 8 files.
+2. Installed previous candidate launched from installed exe with isolated --data-dir: 7 wallpapers loaded, saved 1080p video applied, 0 ERROR/0 WARN; test harness force-stopped it and restored the original Windows wallpaper. Session: installed-old-candidate-session.txt.
+3. Final package installed over previous candidate at same directory (per-user, /TASKS=desktopicon): exit 0; installed exe FF7B3D8C...; FileVersion 1.0.0.0; 458 files; OfficialFeed 9 files including official-source.txt with https://zaqu-12.github.io/LiveWall/feed.json; Start Menu and Desktop shortcuts present; one uninstall entry; LICENSE, LGPL-2.0/2.1 and notices present.
+4. Installed final candidate launched from installed exe with same isolated data: 7 wallpapers loaded, saved 1080p video applied, 0 ERROR/0 WARN; test harness force-stopped it and restored the original Windows wallpaper. Session: installed-final-session.txt.
+5. Final package reinstalled without launching the app: exit 0; installed exe still FF7B3D8C...; shortcuts present; all tracked user-data hashes/counts exactly unchanged.
+6. Simulated HKCU Run LiveWall pointing at the installed exe; silent uninstall: exit 0; program directory removed; Start Menu folder/shortcut removed; Desktop shortcut removed; HKCU uninstall entry removed; HKCU Run LiveWall removed; all tracked default and isolated test data preserved; no LiveWall process remained; original Windows wallpaper path retained.
+7. Portable ZIP: extracted to a clean per-user test directory; 456 files; OfficialFeed 9 files; extracted exe FF7B3D8C...; launched with isolated --data-dir, loaded 7 wallpapers and applied saved 1080p video, 0 ERROR/0 WARN; test harness force-stopped it and restored the original Windows wallpaper. Session: portable-final-session.txt.
+
+Data preservation checks (SHA-256 / file counts):
+  Baseline captured before installing old candidate (default data = pre-existing user data; upgrade data = independent copy of long-run test data):
+    DefaultSettings=F8016A3327F81530A1560EBF653054025EC9E712E7D5E743C54CAE6D282C50EB
+    DefaultLibraryDb=D67FAE5D192DBCFFF141F070569C44DD2743FC1DB236A751EF411EA1CA3619BB
+    DefaultLibraryFiles=3
+    DefaultThumbFiles=3
+    UpgradeSettings=48897A197C6C37092CB2D53DDA9C9F0632A9C42D526BA7423C1761545DF4C7AE
+    UpgradeLibraryDb=97F4999A35F4D20A15626CD9CB33151532CC44BC7680D762337DB8B5F699EA03
+    UpgradeLibraryFiles=7
+    UpgradeThumbFiles=7
+  DefaultSettings: unchanged across final reinstall=True; preserved after uninstall=True
+  DefaultLibraryDb: unchanged across final reinstall=True; preserved after uninstall=True
+  DefaultLibraryFiles: unchanged across final reinstall=True; preserved after uninstall=True
+  DefaultThumbFiles: unchanged across final reinstall=True; preserved after uninstall=True
+  UpgradeSettings: unchanged across final reinstall=True; preserved after uninstall=True
+  UpgradeLibraryDb: unchanged across final reinstall=True; preserved after uninstall=True
+  UpgradeLibraryFiles: unchanged across final reinstall=True; preserved after uninstall=True
+  UpgradeThumbFiles: unchanged across final reinstall=True; preserved after uninstall=True
+  Note: UpgradeSettings SHA-256 differed from the pre-launch baseline after the old app was launched; a field-level JSON comparison showed no semantic settings changes. During the no-launch reinstall, exact hashes were unchanged. The installer did not modify settings.
+
+Upgrade scope: no earlier public LiveWall version exists. This validates overwrite installation between the preceding Stage 5 candidate and the final candidate, not an upgrade from a previously released version.
+Signatures: final installer/exe NotSigned as documented (no code-signing certificate purchased).
+TOTAL preservation failures: 0
