@@ -1,0 +1,332 @@
+<UserControl x:Class="LiveWall.App.Views.PlaylistsView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             FontFamily="Microsoft YaHei UI"
+             Foreground="{DynamicResource TextBrush}">
+  <Grid Margin="32,24,32,24">
+    <Grid.ColumnDefinitions>
+      <ColumnDefinition Width="286" />
+      <ColumnDefinition Width="24" />
+      <ColumnDefinition Width="*" />
+    </Grid.ColumnDefinitions>
+
+    <Grid Grid.Column="0">
+      <Grid.RowDefinitions>
+        <RowDefinition Height="Auto" />
+        <RowDefinition Height="*" />
+      </Grid.RowDefinitions>
+      <StackPanel Margin="0,0,0,18">
+        <TextBlock Text="播放列表"
+                   FontSize="26"
+                   FontWeight="Bold" />
+        <TextBlock Text="把喜欢的壁纸整理成自己的合集。"
+                   Margin="0,6,0,0"
+                   FontSize="12.5"
+                   Foreground="{DynamicResource Text2Brush}" />
+      </StackPanel>
+
+      <Border Grid.Row="1"
+              Background="{DynamicResource SurfaceBrush}"
+              BorderBrush="{DynamicResource BorderBrush}"
+              BorderThickness="1"
+              CornerRadius="14"
+              Padding="12,12,12,12">
+        <Grid>
+          <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="*" />
+          </Grid.RowDefinitions>
+          <Grid Margin="4,0,2,12">
+            <Grid.ColumnDefinitions>
+              <ColumnDefinition Width="*" />
+              <ColumnDefinition Width="Auto" />
+            </Grid.ColumnDefinitions>
+            <StackPanel Orientation="Horizontal" VerticalAlignment="Center">
+              <TextBlock Text="你的列表"
+                         FontSize="13"
+                         FontWeight="SemiBold" />
+              <TextBlock x:Name="PlaylistCountLabel"
+                         Margin="8,0,0,0"
+                         FontSize="11.5"
+                         Foreground="{DynamicResource Text3Brush}"
+                         VerticalAlignment="Center" />
+            </StackPanel>
+            <Button x:Name="NewPlaylistButton"
+                    Grid.Column="1"
+                    Style="{StaticResource SmallButton}"
+                    Height="30"
+                    Padding="10,0"
+                    Content="新建"
+                    AutomationProperties.AutomationId="NewPlaylistButton"
+                    Click="NewPlaylistButton_Click" />
+          </Grid>
+
+          <Grid Grid.Row="1">
+            <ListBox x:Name="PlaylistList"
+                     Background="Transparent"
+                     BorderThickness="0"
+                     Padding="0"
+                     FocusVisualStyle="{x:Null}"
+                     ScrollViewer.HorizontalScrollBarVisibility="Disabled"
+                     ScrollViewer.VerticalScrollBarVisibility="Auto"
+                     ItemContainerStyle="{StaticResource PlaylistListItem}"
+                     AutomationProperties.AutomationId="PlaylistList"
+                     SelectionChanged="PlaylistList_SelectionChanged">
+              <ListBox.ItemTemplate>
+                <DataTemplate>
+                  <StackPanel>
+                    <TextBlock Text="{Binding Name}"
+                               FontSize="13.5"
+                               FontWeight="SemiBold"
+                               TextTrimming="CharacterEllipsis" />
+                    <TextBlock Margin="0,4,0,0"
+                               FontSize="11.5"
+                               Foreground="{DynamicResource Text3Brush}">
+                      <Run Text="{Binding ItemCount, Mode=OneWay}" /><Run Text=" 项 · 更新于 " /><Run Text="{Binding UpdatedAtText, Mode=OneWay}" />
+                    </TextBlock>
+                  </StackPanel>
+                </DataTemplate>
+              </ListBox.ItemTemplate>
+            </ListBox>
+            <StackPanel x:Name="PlaylistListEmpty"
+                        HorizontalAlignment="Center"
+                        VerticalAlignment="Center"
+                        Margin="10"
+                        Visibility="Collapsed">
+              <TextBlock Text="还没有播放列表"
+                         HorizontalAlignment="Center"
+                         FontSize="14"
+                         FontWeight="SemiBold" />
+              <TextBlock Text="点击“新建”，开始整理你的第一组壁纸。"
+                         Margin="0,6,0,0"
+                         HorizontalAlignment="Center"
+                         TextAlignment="Center"
+                         TextWrapping="Wrap"
+                         LineHeight="19"
+                         FontSize="12"
+                         Foreground="{DynamicResource Text2Brush}" />
+            </StackPanel>
+          </Grid>
+        </Grid>
+      </Border>
+    </Grid>
+
+    <Border Grid.Column="2"
+            Background="{DynamicResource SurfaceBrush}"
+            BorderBrush="{DynamicResource BorderBrush}"
+            BorderThickness="1"
+            CornerRadius="14"
+            Padding="24,22,24,20">
+      <Grid>
+        <StackPanel x:Name="PlaylistDetailEmpty"
+                    HorizontalAlignment="Center"
+                    VerticalAlignment="Center"
+                    Margin="20">
+          <Border Width="66"
+                  Height="66"
+                  HorizontalAlignment="Center"
+                  CornerRadius="18"
+                  Background="{DynamicResource Surface2Brush}"
+                  BorderBrush="{DynamicResource BorderBrush}"
+                  BorderThickness="1">
+            <TextBlock Text="&#xE8FD;"
+                       FontFamily="Segoe MDL2 Assets"
+                       FontSize="25"
+                       Foreground="{DynamicResource Text3Brush}"
+                       HorizontalAlignment="Center"
+                       VerticalAlignment="Center" />
+          </Border>
+          <TextBlock Text="选择一个播放列表"
+                     Margin="0,15,0,0"
+                     HorizontalAlignment="Center"
+                     FontSize="17"
+                     FontWeight="SemiBold" />
+          <TextBlock Text="在左侧新建或选择播放列表，然后把喜欢的壁纸整理进去。"
+                     Margin="0,7,0,0"
+                     HorizontalAlignment="Center"
+                     TextAlignment="Center"
+                     TextWrapping="Wrap"
+                     LineHeight="20"
+                     FontSize="12.5"
+                     Foreground="{DynamicResource Text2Brush}" />
+          <Button Content="新建播放列表"
+                  Margin="0,16,0,0"
+                  HorizontalAlignment="Center"
+                  Style="{StaticResource SecondaryButton}"
+                  Height="36"
+                  Padding="16,0"
+                  AutomationProperties.AutomationId="EmptyNewPlaylistButton"
+                  Click="NewPlaylistButton_Click" />
+        </StackPanel>
+
+        <Grid x:Name="PlaylistDetailContent" Visibility="Collapsed">
+          <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="*" />
+          </Grid.RowDefinitions>
+
+          <Grid Grid.Row="0">
+            <Grid.ColumnDefinitions>
+              <ColumnDefinition Width="*" />
+              <ColumnDefinition Width="Auto" />
+              <ColumnDefinition Width="Auto" />
+            </Grid.ColumnDefinitions>
+            <StackPanel>
+              <TextBlock x:Name="PlaylistDetailTitle"
+                         FontSize="22"
+                         FontWeight="Bold"
+                         TextTrimming="CharacterEllipsis" />
+              <TextBlock x:Name="PlaylistDetailMeta"
+                         Margin="0,6,0,0"
+                         FontSize="12"
+                         Foreground="{DynamicResource Text3Brush}" />
+            </StackPanel>
+            <Button x:Name="RenamePlaylistButton"
+                    Grid.Column="1"
+                    Style="{StaticResource SmallButton}"
+                    Height="32"
+                    Margin="12,0,8,0"
+                    Content="重命名"
+                    VerticalAlignment="Center"
+                    AutomationProperties.AutomationId="RenamePlaylistButton"
+                    Click="RenamePlaylistButton_Click" />
+            <Button x:Name="DeletePlaylistButton"
+                    Grid.Column="2"
+                    Style="{StaticResource SmallButton}"
+                    Height="32"
+                    Content="删除列表"
+                    Foreground="{DynamicResource DangerBrush}"
+                    VerticalAlignment="Center"
+                    AutomationProperties.AutomationId="DeletePlaylistButton"
+                    Click="DeletePlaylistButton_Click" />
+          </Grid>
+
+          <StackPanel Grid.Row="1"
+                      Margin="0,16,0,0"
+                      Orientation="Horizontal">
+            <Button x:Name="AddWallpapersButton"
+                    Style="{StaticResource PrimaryButton}"
+                    Height="34"
+                    Padding="14,0"
+                    AutomationProperties.AutomationId="AddWallpapersButton"
+                    Click="AddWallpapersButton_Click">
+              <StackPanel Orientation="Horizontal">
+                <TextBlock Text="&#xE710;"
+                           FontFamily="Segoe MDL2 Assets"
+                           FontSize="12"
+                           VerticalAlignment="Center"
+                           Margin="0,0,7,0" />
+                <TextBlock Text="添加壁纸" VerticalAlignment="Center" />
+              </StackPanel>
+            </Button>
+            <TextBlock Text="阶段 2 仅整理列表；自动轮换与定时规则将在后续阶段提供。"
+                       Margin="12,0,0,0"
+                       VerticalAlignment="Center"
+                       FontSize="11.5"
+                       Foreground="{DynamicResource Text3Brush}"
+                       TextWrapping="Wrap" />
+          </StackPanel>
+
+          <Grid Grid.Row="2" Margin="0,16,0,0">
+            <ScrollViewer x:Name="PlaylistItemsScroll"
+                          HorizontalScrollBarVisibility="Disabled"
+                          VerticalScrollBarVisibility="Auto">
+              <ItemsControl x:Name="PlaylistItemsList"
+                            Margin="0,0,4,0"
+                            AutomationProperties.AutomationId="PlaylistItemsList">
+                <ItemsControl.ItemTemplate>
+                  <DataTemplate>
+                    <Border Margin="0,0,0,8"
+                            Padding="10"
+                            Background="{DynamicResource Surface2Brush}"
+                            BorderBrush="{DynamicResource BorderSoftBrush}"
+                            BorderThickness="1"
+                            CornerRadius="10">
+                      <Grid>
+                        <Grid.ColumnDefinitions>
+                          <ColumnDefinition Width="28" />
+                          <ColumnDefinition Width="Auto" />
+                          <ColumnDefinition Width="*" />
+                          <ColumnDefinition Width="Auto" />
+                          <ColumnDefinition Width="Auto" />
+                        </Grid.ColumnDefinitions>
+                        <TextBlock Grid.Column="0"
+                                   Text="{Binding Index}"
+                                   VerticalAlignment="Center"
+                                   FontSize="12"
+                                   Foreground="{DynamicResource Text3Brush}" />
+                        <Border Grid.Column="1"
+                                Width="108"
+                                Height="61"
+                                Margin="0,0,12,0"
+                                Background="{DynamicResource Surface3Brush}"
+                                CornerRadius="7"
+                                ClipToBounds="True">
+                          <Image Source="{Binding Item.ThumbnailPath, Converter={StaticResource ImagePathConverter}}"
+                                 Stretch="UniformToFill" />
+                        </Border>
+                        <StackPanel Grid.Column="2" VerticalAlignment="Center">
+                          <TextBlock Text="{Binding Item.Title}"
+                                     FontSize="13.5"
+                                     FontWeight="SemiBold"
+                                     TextTrimming="CharacterEllipsis" />
+                          <TextBlock Text="{Binding MetaText}"
+                                     Margin="0,4,0,0"
+                                     FontSize="11.5"
+                                     Foreground="{DynamicResource Text3Brush}"
+                                     TextTrimming="CharacterEllipsis" />
+                        </StackPanel>
+                        <StackPanel Grid.Column="3"
+                                    Orientation="Horizontal"
+                                    VerticalAlignment="Center"
+                                    Margin="0,0,12,0"
+                                    Visibility="{Binding IsPlaying, Converter={StaticResource BoolToVisibility}}">
+                          <Ellipse Width="6"
+                                   Height="6"
+                                   Margin="0,0,5,0"
+                                   VerticalAlignment="Center"
+                                   Fill="{DynamicResource SuccessBrush}" />
+                          <TextBlock Text="播放中"
+                                     FontSize="11"
+                                     Foreground="{DynamicResource SuccessBrush}" />
+                        </StackPanel>
+                        <Button Grid.Column="4"
+                                Content="移除"
+                                Tag="{Binding Item.Id}"
+                                Style="{StaticResource GhostButton}"
+                                Height="30"
+                                Padding="9,0"
+                                FontSize="11.5"
+                                VerticalAlignment="Center"
+                                Click="RemoveFromPlaylistButton_Click" />
+                      </Grid>
+                    </Border>
+                  </DataTemplate>
+                </ItemsControl.ItemTemplate>
+              </ItemsControl>
+            </ScrollViewer>
+
+            <StackPanel x:Name="PlaylistEmptyItems"
+                        HorizontalAlignment="Center"
+                        VerticalAlignment="Center"
+                        Visibility="Collapsed">
+              <TextBlock Text="这个列表还是空的"
+                         HorizontalAlignment="Center"
+                         FontSize="15"
+                         FontWeight="SemiBold" />
+              <TextBlock Text="点击上方“添加壁纸”，从素材库选择要放入的壁纸。"
+                         Margin="0,7,0,0"
+                         HorizontalAlignment="Center"
+                         TextAlignment="Center"
+                         TextWrapping="Wrap"
+                         LineHeight="20"
+                         FontSize="12"
+                         Foreground="{DynamicResource Text2Brush}" />
+            </StackPanel>
+          </Grid>
+        </Grid>
+      </Grid>
+    </Border>
+  </Grid>
+</UserControl>

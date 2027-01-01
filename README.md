@@ -1,16 +1,16 @@
 # LiveWall（工作代号）
 
-面向 Windows 10/11 x64 的免费开源动态壁纸软件。项目按阶段推进，每个阶段由用户验收后再进入下一阶段。第 1 阶段已通过用户验收（2027-01-01）；当前进入 **第 2 阶段：素材库与界面骨架**，正在确认信息架构和界面草图。
+面向 Windows 10/11 x64 的免费开源动态壁纸软件。项目按阶段推进，每个阶段由用户验收后再进入下一阶段。第 1 阶段已于 2027-01-01 通过用户验收；当前第 2 阶段“素材库与界面骨架”已完成开发者验证，**等待用户验收**。
 
-> `LiveWall` 是工作代号，正式名称在核心功能稳定后确定。许可证尚未最终确定；公开发布前会补全许可证和第三方声明。
+> `LiveWall` 是工作代号，正式名称在核心功能稳定后确定。许可证尚未最终确定，当前倾向 GPL-3.0；公开发布前会补全许可证和第三方声明。
 
 ## 当前状态
 
 - 需求基线已确认（2027-01-01）。
-- 技术路线：C# + .NET Framework 4.8 + WPF；视频播放采用 LibVLCSharp/LibVLC；壁纸默认静音。
-- 第 1 阶段开发者验证完成：桌面图标后方循环播放、窗口层级、资源管理器重启自动恢复、停止/退出清理、原壁纸恢复和性能基线均已实测。
-- 性能实测：1080p/60fps 测试片下，整机 CPU 平均 0.59%、GPU 视频解码平均约 12.5%，工作集平均 504.8 MB；内存目标已按用户确认校准为 **工作集平均 ≤ 550 MB**。
-- 第 1 阶段：开发者验证与用户验收均已通过（用户反馈：“第 1 阶段通过，内存目标按 ≤550MB 校准”）。
+- 技术路线：C# + .NET Framework 4.8 + WPF；视频使用 LibVLCSharp/LibVLC；本地数据库使用 SQLite；素材库、播放列表和设置都只保存在本机。
+- 第 1 阶段：可行性原型已通过用户验收，用户确认“第 1 阶段通过，内存目标按 ≤550MB 校准”。长跑 10 分钟、桌面层、资源管理器重启恢复和清理均已验证。
+- 第 2 阶段：开发者验证完成。已实现五种格式导入复制、去重、缩略图与元数据、素材库与详情界面、图片/GIF/视频主屏播放、播放列表管理、深色/浅色/跟随系统主题、托盘隐藏、单实例唤回和本地持久化。
+- 第 2 阶段性能实测（托盘隐藏、1080p/60fps 视频、3 分钟采样）：整机 CPU 平均 0.53%，GPU 视频解码平均 12.6%，工作集平均 546.3 MB，满足校准后的平均 ≤550 MB 目标；内存余量约 3.7 MB，后续需继续关注。
 - 源码暂不公开。
 
 ## 文档
@@ -21,31 +21,47 @@
 - [第 1 阶段验收报告](docs/04-stage-1-report.md)
 - [第 1 阶段运行说明](docs/05-run-instructions.md)
 - [第 1 阶段证据索引](docs/evidence/stage-1/README.md)
-- [第 2 阶段界面与信息架构设计（待确认）](docs/06-stage-2-ui-design.md)
+- [第 2 阶段界面与信息架构设计（已确认）](docs/06-stage-2-ui-design.md)
+- [第 2 阶段验收标准](docs/07-stage-2-acceptance.md)
+- [第 2 阶段验收报告](docs/08-stage-2-report.md)
+- [第 2 阶段运行与人工验收说明](docs/09-stage-2-run-instructions.md)
+- [第 2 阶段证据索引](docs/evidence/stage-2/README.md)
 - [第三方组件与素材说明](THIRD-PARTY-NOTICES.md)
 
-第 2 阶段界面草图：`docs/design/stage2/`，包含深色/浅色壁纸库、播放列表和设置页预览图，以及对应的 HTML/CSS 源文件。
+界面设计源文件与预览图位于 `docs/design/stage2/`，包含深色/浅色壁纸库、播放列表、设置页和对应的 HTML/CSS。
 
-## 立即试用
+## 立即试用（第 2 阶段）
 
-运行 `artifacts/stage1/LiveWall-Prototype-win64/LiveWall.Prototype.exe`（或解压同名 ZIP 后运行）。程序会自动选中测试短片；点击“开始壁纸”后主窗口缩到托盘。详细步骤和人工验收清单见 [运行说明](docs/05-run-instructions.md)。
+1. 解压 `artifacts/stage2/LiveWall-Stage2-win64.zip`，或打开项目中的 `artifacts/stage2/LiveWall-Stage2-win64`。
+2. 双击 `LiveWall.exe`。无需安装或管理员权限。
+3. 点击“导入壁纸”，选择 `Samples` 中的五个示例文件；也可以把本地文件或受支持的文件夹拖入窗口。
+4. 选择卡片并点击“设为壁纸”。详细操作、托盘行为和人工验收清单见 [第 2 阶段运行说明](docs/09-stage-2-run-instructions.md)。
 
 ## 本阶段交付
 
-- 最小原型源码：`src/LiveWall.Prototype/`
-- 普通权限可直接运行的交付文件夹：`artifacts/stage1/LiveWall-Prototype-win64/`
-- 可复制分发的压缩包：`artifacts/stage1/LiveWall-Prototype-win64.zip`
-- 构建/测量脚本：`scripts/`
-- 全部证据：`docs/evidence/stage-1/`
+- 应用源码：`src/LiveWall.App/`
+- 数据核心：`src/LiveWall.Core/`
+- 自动化测试：`tests/LiveWall.Stage2Harness/`
+- 普通权限可直接运行的交付文件夹：`artifacts/stage2/LiveWall-Stage2-win64/`
+- 可复制分发的压缩包：`artifacts/stage2/LiveWall-Stage2-win64.zip`
+- 构建、样例与性能测量脚本：`scripts/`
+- 全部证据：`docs/evidence/stage-2/`
+
+第 1 阶段的原型源码 `src/LiveWall.Prototype/`、文档和 `artifacts/stage1/` 保持保留，供对照和回归。
+
+## 第 2 阶段范围外
+
+多显示器独立壁纸、裁剪/缩放/播放速度、间隔与每日定时轮换、全屏自动暂停、开机自启动、官方精选包、在线更新、安装包、代码签名和正式许可证文本。侧边栏和设置页中对应的未来功能以禁用状态或“即将推出”显示。
 
 ## 目录规划
 
-- `src/`：应用源码与阶段原型
+- `src/`：应用与数据核心源码，以及第 1 阶段原型
 - `tests/`：自动化测试
-- `assets/`：图标、样例素材及其来源说明（只放允许分发的素材）
-- `docs/`：需求、设计、验收和发布文档
-- `scripts/`：构建、测试、打包和性能测量脚本
+- `assets/`：保留给图标和正式素材
+- `docs/`：需求、设计、验收、报告和证据
+- `scripts/`：样例生成、图标生成、构建和性能测量
+- `artifacts/`：本机生成的阶段交付包（不纳入 Git）
 
 ## 本机验证环境
 
-Windows 10 专业版 22H2、Intel Core i3-12100、Intel UHD Graphics 730、单显示器 1920×1080。Windows 11 与多显示器暂无真机，发布前需由朋友补测；未实测的能力不会标记为“已验证”。
+Windows 10 专业版 22H2、Intel Core i3-12100、Intel UHD Graphics 730、单显示器 1920×1080。Windows 11 与多显示器暂无真机，发布前需补测；未实测的能力不会标记为“已验证”。

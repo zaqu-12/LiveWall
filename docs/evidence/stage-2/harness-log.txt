@@ -1,0 +1,13 @@
+2027-01-01 10:19:54.290 [INFO] [T1] ===== Stage 2 harness start =====
+2027-01-01 10:19:54.915 [INFO] [T1] Imported wallpaper 'sample-image-1' as 3bfef96516f4a8d34a6748b94236c28505fbf0dbfcceaa7e28e879729308b60a.png
+2027-01-01 10:19:55.051 [INFO] [T1] Imported wallpaper 'sample-image-2' as d9817303e02efb5e04cfcf5d0c98c460a3ad479ea1f4d6b170ecf02db788ef07.jpg
+2027-01-01 10:19:55.148 [INFO] [T1] Imported wallpaper 'sample-animation' as 55d704a7f64936db703e2563b02fbca8cb496eb869829fdc5bbb2cee019de7e6.gif
+2027-01-01 10:19:55.857 [INFO] [T1] Imported wallpaper 'sample-video' as e131ad42621442758a3acb899bfbdfeeab0b40c7e2f7c7e66683f58a09a99aee.mp4
+2027-01-01 10:19:55.914 [INFO] [T1] WebM container metadata used for 'E:\AI\logs\stage2\harness-final-data\Library\6b2afedd9fa041fdff5d9e1d6d909c393268669005041c572abcc5923c939c58.webm': 640x360 @ 30 fps, 10000 ms.
+2027-01-01 10:19:56.398 [INFO] [T1] Imported wallpaper 'sample-video' as 6b2afedd9fa041fdff5d9e1d6d909c393268669005041c572abcc5923c939c58.webm
+2027-01-01 10:19:56.856 [ERROR] [T1] Import failed for 'E:\AI\logs\stage2\harness-final-data\Incoming\corrupt-video.mp4'
+System.InvalidOperationException: 无法解析视频文件。
+   在 LiveWall.Core.Importing.MediaMetadataReader.ReadVideo(String filePath, String thumbnailPath) 位置 E:\AI\src\LiveWall.Core\Importing\MediaMetadataReader.cs:行号 119
+   在 LiveWall.Core.Services.LibraryService.ImportOne(String sourceFile, ImportResult result, HashSet`1 importedHashes) 位置 E:\AI\src\LiveWall.Core\Services\LibraryService.cs:行号 109
+2027-01-01 10:19:58.247 [INFO] [T1] Deleted wallpaper 'sample-image-1' (7968748e1582466d9650413186a8c2ab).
+2027-01-01 10:19:58.588 [INFO] [T1] ===== Stage 2 harness end: failures=0 =====

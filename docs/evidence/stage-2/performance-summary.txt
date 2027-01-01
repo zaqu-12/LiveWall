@@ -1,0 +1,21 @@
+﻿LiveWall Stage 2 - performance summary
+Measured process PID: 1540
+Process path: C:\Users\Bin\AppData\Local\LiveWall\Stage2Test\LiveWall.exe
+Window/process integrity: normal user (Medium) - verified separately during the run
+Test media: Big Buck Bunny 1920x1080 / H.264 MP4, 10 s loop
+Sampling started (local): 2027-01-01 10:13:54
+Sampling duration requested: 180 s
+Sampling interval: 5 s
+Samples collected: 30
+Logical processors: 8
+
+Average CPU (total-system normalized, Task Manager style): 0.526 %
+Peak CPU (total-system normalized): 1.185 %
+Average CPU (one logical core equivalent): 4.208 %
+Working set: start 550.6 MB, min 521.5 MB, max 551.1 MB, average 546.3 MB, end 541.8 MB
+Private bytes: average 513.9 MB, max 518.5 MB
+GPU Video Decode engine utilization: average 12.6 %, peak 17.7 %
+GPU 3D engine utilization: average 9.8 %, peak 10.2 %
+GPU counter query failures: 0
+Ended (local): 2027-01-01 10:16:57
+Samples CSV: E:\AI\logs\stage2\performance-samples.csv

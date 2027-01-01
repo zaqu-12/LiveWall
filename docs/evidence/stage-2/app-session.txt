@@ -1,0 +1,328 @@
+2027-01-01 09:54:18.347 [INFO] [T1] ===== LiveWall session start =====
+2027-01-01 09:54:18.349 [INFO] [T1] OS: Microsoft Windows NT 10.0.19045.0; CLR: 4.0.30319.42000; 64-bit process: True; logical CPUs: 8
+2027-01-01 09:54:18.349 [INFO] [T1] Process ID: 17364; executable: C:\Users\Bin\AppData\Local\LiveWall\Stage2Test\LiveWall.exe
+2027-01-01 09:54:18.349 [INFO] [T1] Data directory: E:\AI\logs\stage2\ui-data; log directory: E:\AI\logs\stage2\ui-data\Logs
+2027-01-01 09:54:18.350 [INFO] [T1] Monitors: \\.\DISPLAY1 primary=True bounds=(0,0) 1920x1080
+2027-01-01 09:54:18.353 [INFO] [T1] Settings loaded. Theme mode: Dark
+2027-01-01 09:54:18.354 [INFO] [T1] Theme applied: mode=Dark; effective=Dark
+2027-01-01 09:54:18.804 [INFO] [T1] Library initialized. Wallpapers: 0; playlists: 0
+2027-01-01 09:54:18.952 [INFO] [T1] Tray icon created.
+2027-01-01 09:54:18.953 [INFO] [T1] Showing page: Library
+2027-01-01 09:54:18.954 [INFO] [T1] Main window initialized. Library items: 0
+2027-01-01 09:54:19.038 [INFO] [T1] Main window Show() called.
+2027-01-01 09:54:31.415 [INFO] [T1] Import requested for 5 path(s).
+2027-01-01 09:54:31.565 [INFO] [T1] Imported wallpaper '极光山脉' as 0b4fd7b5276f04ea59097de7fc2892d4da6b02a52f3d9b508a18b391db0f6d49.png
+2027-01-01 09:54:31.706 [INFO] [T1] Imported wallpaper '海面晨光' as 00380e0cdd1d893305c07bf75faad7229233d50a9c48a4b7c2a62c307da1d07a.jpg
+2027-01-01 09:54:31.831 [INFO] [T1] Imported wallpaper '流光' as 55d704a7f64936db703e2563b02fbca8cb496eb869829fdc5bbb2cee019de7e6.gif
+2027-01-01 09:54:32.466 [INFO] [T1] Imported wallpaper '大雄兔-1080p' as e131ad42621442758a3acb899bfbdfeeab0b40c7e2f7c7e66683f58a09a99aee.mp4
+2027-01-01 09:54:32.517 [INFO] [T1] WebM container metadata used for 'E:\AI\logs\stage2\ui-data\Library\6b2afedd9fa041fdff5d9e1d6d909c393268669005041c572abcc5923c939c58.webm': 640x360 @ 30 fps, 10000 ms.
+2027-01-01 09:54:32.958 [INFO] [T1] Imported wallpaper '大雄兔-轻量' as 6b2afedd9fa041fdff5d9e1d6d909c393268669005041c572abcc5923c939c58.webm
+2027-01-01 09:54:32.988 [INFO] [T1] Showing page: Library
+2027-01-01 09:55:10.934 [INFO] [T1] Applying wallpaper '极光山脉' (Image): E:\AI\logs\stage2\ui-data\Library\0b4fd7b5276f04ea59097de7fc2892d4da6b02a52f3d9b508a18b391db0f6d49.png
+2027-01-01 09:55:10.970 [INFO] [T1] Desktop image attached: progman=0x1200794, workerW=0xBA60748, messages=0x052C(0xD,0x1)->ret=0x1,lastErr=0; hostHwnd=0xC9D056A; bounds=(0,0) 1920x1080
+2027-01-01 09:55:10.970 [INFO] [T1] Image playback requested: kind=Image; screen=(0,0) 1920x1080
+2027-01-01 09:55:10.970 [INFO] [T1] Wallpaper playback started: 极光山脉
+2027-01-01 09:55:55.975 [INFO] [T1] DisposePlaybackObjects: begin.
+2027-01-01 09:55:55.983 [INFO] [T1] DisposePlaybackObjects: wallpaper host disposed.
+2027-01-01 09:55:56.047 [INFO] [T1] Original Windows wallpaper reapplied after playback stopped: E:\Bin\Pictures\Saved Pictures\20230731170726527.jpg
+2027-01-01 09:55:56.047 [INFO] [T1] DisposePlaybackObjects: complete.
+2027-01-01 09:55:56.047 [INFO] [T1] Playback stopped: replacing current wallpaper
+2027-01-01 09:55:56.047 [INFO] [T1] Applying wallpaper '流光' (Gif): E:\AI\logs\stage2\ui-data\Library\55d704a7f64936db703e2563b02fbca8cb496eb869829fdc5bbb2cee019de7e6.gif
+2027-01-01 09:55:56.059 [INFO] [T1] Desktop GIF attached: progman=0x1200794, workerW=0xBA60748, messages=0x052C(0xD,0x1)->ret=0x1,lastErr=0; hostHwnd=0x37AE044C; bounds=(0,0) 1920x1080
+2027-01-01 09:55:56.059 [INFO] [T1] Image playback requested: kind=Gif; screen=(0,0) 1920x1080
+2027-01-01 09:55:56.059 [INFO] [T1] Wallpaper playback started: 流光
+2027-01-01 09:56:24.167 [INFO] [T1] DisposePlaybackObjects: begin.
+2027-01-01 09:56:24.168 [INFO] [T1] DisposePlaybackObjects: wallpaper host disposed.
+2027-01-01 09:56:24.222 [INFO] [T1] Original Windows wallpaper reapplied after playback stopped: E:\Bin\Pictures\Saved Pictures\20230731170726527.jpg
+2027-01-01 09:56:24.222 [INFO] [T1] DisposePlaybackObjects: complete.
+2027-01-01 09:56:24.222 [INFO] [T1] Playback stopped: replacing current wallpaper
+2027-01-01 09:56:24.222 [INFO] [T1] Applying wallpaper '大雄兔-1080p' (Video): E:\AI\logs\stage2\ui-data\Library\e131ad42621442758a3acb899bfbdfeeab0b40c7e2f7c7e66683f58a09a99aee.mp4
+2027-01-01 09:56:24.232 [INFO] [T1] LibVLC core initialized.
+2027-01-01 09:56:24.472 [INFO] [T1] Desktop video attached: progman=0x1200794, workerW=0xBA60748, messages=0x052C(0xD,0x1)->ret=0x1,lastErr=0; hostHwnd=0x3A0032; bounds=(0,0) 1920x1080
+2027-01-01 09:56:24.475 [INFO] [T1] Video playback requested: state=NothingSpecial; length=0ms; screen=(0,0) 1920x1080
+2027-01-01 09:56:24.475 [INFO] [T1] Wallpaper playback started: 大雄兔-1080p
+2027-01-01 09:56:25.227 [INFO] [T1] Player state changed: NothingSpecial -> Playing
+2027-01-01 09:56:29.727 [INFO] [T1] Playback progress: state=Playing; time=4652ms; length=10000ms; host=0x3A0032
+2027-01-01 09:56:34.976 [INFO] [T1] Playback progress: state=Playing; time=9802ms; length=10000ms; host=0x3A0032
+2027-01-01 09:56:40.228 [INFO] [T1] Playback progress: state=Playing; time=5401ms; length=10000ms; host=0x3A0032
+2027-01-01 09:56:45.473 [INFO] [T1] Playback progress: state=Playing; time=401ms; length=10000ms; host=0x3A0032
+2027-01-01 09:56:50.721 [INFO] [T1] Playback progress: state=Playing; time=5651ms; length=10000ms; host=0x3A0032
+2027-01-01 09:56:55.982 [INFO] [T1] Playback progress: state=Playing; time=1151ms; length=10000ms; host=0x3A0032
+2027-01-01 09:57:01.227 [INFO] [T1] Playback progress: state=Playing; time=6401ms; length=10000ms; host=0x3A0032
+2027-01-01 09:57:06.471 [INFO] [T1] Playback progress: state=Playing; time=1651ms; length=10000ms; host=0x3A0032
+2027-01-01 09:57:11.726 [INFO] [T1] Playback progress: state=Playing; time=6901ms; length=10000ms; host=0x3A0032
+2027-01-01 09:57:16.973 [INFO] [T1] Playback progress: state=Playing; time=1901ms; length=10000ms; host=0x3A0032
+2027-01-01 09:57:22.244 [INFO] [T1] Playback progress: state=Playing; time=7150ms; length=10000ms; host=0x3A0032
+2027-01-01 09:57:27.491 [INFO] [T1] Playback progress: state=Playing; time=2400ms; length=10000ms; host=0x3A0032
+2027-01-01 09:57:32.739 [INFO] [T1] Playback progress: state=Playing; time=7650ms; length=10000ms; host=0x3A0032
+2027-01-01 09:57:37.991 [INFO] [T1] Playback progress: state=Playing; time=2652ms; length=10000ms; host=0x3A0032
+2027-01-01 09:57:43.242 [INFO] [T1] Playback progress: state=Playing; time=7901ms; length=10000ms; host=0x3A0032
+2027-01-01 09:57:48.489 [INFO] [T1] Playback progress: state=Playing; time=3151ms; length=10000ms; host=0x3A0032
+2027-01-01 09:57:53.740 [INFO] [T1] Playback progress: state=Playing; time=8651ms; length=10000ms; host=0x3A0032
+2027-01-01 09:57:58.992 [INFO] [T1] Playback progress: state=Playing; time=3901ms; length=10000ms; host=0x3A0032
+2027-01-01 09:58:04.242 [INFO] [T1] Playback progress: state=Playing; time=9201ms; length=10000ms; host=0x3A0032
+2027-01-01 09:58:09.502 [INFO] [T1] Playback progress: state=Playing; time=4400ms; length=10000ms; host=0x3A0032
+2027-01-01 09:58:14.739 [INFO] [T1] Playback progress: state=Playing; time=9502ms; length=10000ms; host=0x3A0032
+2027-01-01 09:58:19.991 [INFO] [T1] Playback progress: state=Playing; time=4901ms; length=10000ms; host=0x3A0032
+2027-01-01 09:58:25.239 [INFO] [T1] Playback progress: state=Playing; time=9903ms; length=10000ms; host=0x3A0032
+2027-01-01 09:58:30.489 [INFO] [T1] Playback progress: state=Playing; time=5150ms; length=10000ms; host=0x3A0032
+2027-01-01 09:58:35.742 [INFO] [T1] Playback progress: state=Playing; time=400ms; length=10000ms; host=0x3A0032
+2027-01-01 09:58:40.993 [INFO] [T1] Playback progress: state=Playing; time=5650ms; length=10000ms; host=0x3A0032
+2027-01-01 09:58:46.243 [INFO] [T1] Playback progress: state=Playing; time=651ms; length=10000ms; host=0x3A0032
+2027-01-01 09:58:51.487 [INFO] [T1] Playback progress: state=Playing; time=5901ms; length=10000ms; host=0x3A0032
+2027-01-01 09:58:56.744 [INFO] [T1] Playback progress: state=Playing; time=1401ms; length=10000ms; host=0x3A0032
+2027-01-01 09:59:01.987 [INFO] [T1] Playback progress: state=Playing; time=6651ms; length=10000ms; host=0x3A0032
+2027-01-01 09:59:07.240 [INFO] [T1] Playback progress: state=Playing; time=1651ms; length=10000ms; host=0x3A0032
+2027-01-01 09:59:12.491 [INFO] [T1] Playback progress: state=Playing; time=7151ms; length=10000ms; host=0x3A0032
+2027-01-01 09:59:17.742 [INFO] [T1] Playback progress: state=Playing; time=2401ms; length=10000ms; host=0x3A0032
+2027-01-01 09:59:22.992 [INFO] [T1] Playback progress: state=Playing; time=7650ms; length=10000ms; host=0x3A0032
+2027-01-01 09:59:28.237 [WARN] [T1] Desktop attachment lost (host-window-invalid(host=0x3A0032)); starting automatic recovery.
+2027-01-01 09:59:28.238 [INFO] [T1] Automatic recovery: retiring detached playback objects before creating fresh ones.
+2027-01-01 09:59:28.238 [WARN] [T1] Detached playback resources were set aside to avoid blocking cleanup. Retired sessions: 1
+2027-01-01 09:59:28.249 [ERROR] [T1] Automatic desktop recovery attempt failed; will retry
+System.InvalidOperationException: 找不到 Windows 桌面窗口（Progman）。
+   在 LiveWall.App.Desktop.DesktopAttachment.FindOrCreateDesktopHost(String& diagnostics)
+   在 LiveWall.App.Desktop.WallpaperHostBase.AttachForm(Form form, Rectangle bounds, String contentKind)
+   在 LiveWall.App.Desktop.VideoWallpaperHost.Attach(MediaPlayer player, Rectangle bounds)
+   在 LiveWall.App.Playback.WallpaperPlaybackService.CreateVideoSession()
+   在 LiveWall.App.Playback.WallpaperPlaybackService.TryReattach()
+2027-01-01 09:59:28.254 [INFO] [T1] DisposePlaybackObjects: begin.
+2027-01-01 09:59:28.255 [INFO] [T1] DisposePlaybackObjects: complete.
+2027-01-01 09:59:30.506 [WARN] [T1] Desktop attachment lost (host-not-created); starting automatic recovery.
+2027-01-01 09:59:30.506 [INFO] [T1] Automatic recovery: retiring detached playback objects before creating fresh ones.
+2027-01-01 09:59:30.528 [INFO] [T1] Desktop video attached: progman=0xAD040E, workerW=0x3C08EC, messages=0x052C(0xD,0x1)->ret=0x1,lastErr=0; hostHwnd=0x30009A0; bounds=(0,0) 1920x1080
+2027-01-01 09:59:30.529 [INFO] [T1] Video playback requested: state=NothingSpecial; length=0ms; screen=(0,0) 1920x1080
+2027-01-01 09:59:30.529 [INFO] [T1] Automatic desktop recovery succeeded. Reattach count: 1
+2027-01-01 09:59:31.279 [INFO] [T1] Player state changed: NothingSpecial -> Playing
+2027-01-01 09:59:35.779 [INFO] [T1] Playback progress: state=Playing; time=4901ms; length=10000ms; host=0x30009A0
+2027-01-01 09:59:41.019 [INFO] [T1] Playback progress: state=Playing; time=9804ms; length=10000ms; host=0x30009A0
+2027-01-01 09:59:46.269 [INFO] [T1] Playback progress: state=Playing; time=5152ms; length=10000ms; host=0x30009A0
+2027-01-01 09:59:51.537 [INFO] [T1] Playback progress: state=Playing; time=652ms; length=10000ms; host=0x30009A0
+2027-01-01 09:59:56.785 [INFO] [T1] Playback progress: state=Playing; time=5652ms; length=10000ms; host=0x30009A0
+2027-01-01 09:59:58.478 [INFO] [T1] DisposePlaybackObjects: begin.
+2027-01-01 09:59:58.514 [INFO] [T1] DisposePlaybackObjects: player.Stop completed.
+2027-01-01 09:59:58.515 [INFO] [T1] DisposePlaybackObjects: wallpaper host disposed.
+2027-01-01 09:59:58.574 [INFO] [T1] Original Windows wallpaper reapplied after playback stopped: E:\Bin\Pictures\Saved Pictures\20230731170726527.jpg
+2027-01-01 09:59:58.574 [INFO] [T1] DisposePlaybackObjects: media player disposed.
+2027-01-01 09:59:58.574 [INFO] [T1] DisposePlaybackObjects: complete.
+2027-01-01 09:59:58.574 [INFO] [T1] Playback stopped: replacing current wallpaper
+2027-01-01 09:59:58.575 [INFO] [T1] Applying wallpaper '大雄兔-轻量' (Video): E:\AI\logs\stage2\ui-data\Library\6b2afedd9fa041fdff5d9e1d6d909c393268669005041c572abcc5923c939c58.webm
+2027-01-01 09:59:58.589 [INFO] [T1] Desktop video attached: progman=0xAD040E, workerW=0x3C08EC, messages=0x052C(0xD,0x1)->ret=0x1,lastErr=0; hostHwnd=0x21F20776; bounds=(0,0) 1920x1080
+2027-01-01 09:59:58.589 [INFO] [T1] Video playback requested: state=NothingSpecial; length=0ms; screen=(0,0) 1920x1080
+2027-01-01 09:59:58.589 [INFO] [T1] Wallpaper playback started: 大雄兔-轻量
+2027-01-01 09:59:59.331 [INFO] [T1] Player state changed: NothingSpecial -> Playing
+2027-01-01 10:00:03.838 [INFO] [T1] Playback progress: state=Playing; time=4967ms; length=10000ms; host=0x21F20776
+2027-01-01 10:00:08.958 [INFO] [T1] DisposePlaybackObjects: begin.
+2027-01-01 10:00:08.986 [INFO] [T1] DisposePlaybackObjects: player.Stop completed.
+2027-01-01 10:00:08.987 [INFO] [T1] DisposePlaybackObjects: wallpaper host disposed.
+2027-01-01 10:00:09.049 [INFO] [T1] Original Windows wallpaper reapplied after playback stopped: E:\Bin\Pictures\Saved Pictures\20230731170726527.jpg
+2027-01-01 10:00:09.049 [INFO] [T1] DisposePlaybackObjects: media player disposed.
+2027-01-01 10:00:09.049 [INFO] [T1] DisposePlaybackObjects: complete.
+2027-01-01 10:00:09.049 [INFO] [T1] Playback stopped: requested
+2027-01-01 10:00:36.788 [INFO] [T1] Showing page: Settings
+2027-01-01 10:00:49.638 [INFO] [T1] Theme applied: mode=Light; effective=Light
+2027-01-01 10:01:06.556 [INFO] [T1] Theme applied: mode=System; effective=Light
+2027-01-01 10:01:08.128 [INFO] [T1] Theme applied: mode=Dark; effective=Dark
+2027-01-01 10:01:16.582 [INFO] [T1] Exit requested from User.
+2027-01-01 10:01:16.599 [INFO] [T1] DisposePlaybackObjects: begin.
+2027-01-01 10:01:16.599 [INFO] [T1] DisposePlaybackObjects: complete.
+2027-01-01 10:01:16.599 [INFO] [T1] Playback stopped: application exit
+2027-01-01 10:01:16.600 [INFO] [T1] Application exiting. Exit code: 0; startupCompleted: True
+2027-01-01 10:01:16.600 [INFO] [T1] ===== LiveWall session end =====
+2027-01-01 10:03:02.593 [INFO] [T1] ===== LiveWall session start =====
+2027-01-01 10:03:02.595 [INFO] [T1] OS: Microsoft Windows NT 10.0.19045.0; CLR: 4.0.30319.42000; 64-bit process: True; logical CPUs: 8
+2027-01-01 10:03:02.595 [INFO] [T1] Process ID: 17564; executable: C:\Users\Bin\AppData\Local\LiveWall\Stage2Test\LiveWall.exe
+2027-01-01 10:03:02.595 [INFO] [T1] Data directory: E:\AI\logs\stage2\ui-data; log directory: E:\AI\logs\stage2\ui-data\Logs
+2027-01-01 10:03:02.597 [INFO] [T1] Monitors: \\.\DISPLAY1 primary=True bounds=(0,0) 1920x1080
+2027-01-01 10:03:02.620 [INFO] [T1] Settings loaded. Theme mode: Dark
+2027-01-01 10:03:02.621 [INFO] [T1] Theme applied: mode=Dark; effective=Dark
+2027-01-01 10:03:02.739 [INFO] [T1] Library initialized. Wallpapers: 5; playlists: 0
+2027-01-01 10:03:02.888 [INFO] [T1] Tray icon created.
+2027-01-01 10:03:02.888 [INFO] [T1] Showing page: Library
+2027-01-01 10:03:02.889 [INFO] [T1] Main window initialized. Library items: 5
+2027-01-01 10:03:03.104 [INFO] [T1] Main window Show() called.
+2027-01-01 10:03:16.997 [INFO] [T1] Showing page: Settings
+2027-01-01 10:03:18.471 [INFO] [T1] Theme applied: mode=Light; effective=Light
+2027-01-01 10:04:53.484 [INFO] [T1] Exit requested from User.
+2027-01-01 10:04:53.496 [INFO] [T1] DisposePlaybackObjects: begin.
+2027-01-01 10:04:53.496 [INFO] [T1] DisposePlaybackObjects: complete.
+2027-01-01 10:04:53.496 [INFO] [T1] Playback stopped: application exit
+2027-01-01 10:04:53.497 [INFO] [T1] Application exiting. Exit code: 0; startupCompleted: True
+2027-01-01 10:04:53.497 [INFO] [T1] ===== LiveWall session end =====
+2027-01-01 10:05:16.598 [INFO] [T1] ===== LiveWall session start =====
+2027-01-01 10:05:16.599 [INFO] [T1] OS: Microsoft Windows NT 10.0.19045.0; CLR: 4.0.30319.42000; 64-bit process: True; logical CPUs: 8
+2027-01-01 10:05:16.599 [INFO] [T1] Process ID: 20788; executable: C:\Users\Bin\AppData\Local\LiveWall\Stage2Test\LiveWall.exe
+2027-01-01 10:05:16.599 [INFO] [T1] Data directory: E:\AI\logs\stage2\ui-data; log directory: E:\AI\logs\stage2\ui-data\Logs
+2027-01-01 10:05:16.600 [INFO] [T1] Monitors: \\.\DISPLAY1 primary=True bounds=(0,0) 1920x1080
+2027-01-01 10:05:16.624 [INFO] [T1] Settings loaded. Theme mode: Light
+2027-01-01 10:05:16.625 [INFO] [T1] Theme applied: mode=Light; effective=Light
+2027-01-01 10:05:16.742 [INFO] [T1] Library initialized. Wallpapers: 5; playlists: 0
+2027-01-01 10:05:16.887 [INFO] [T1] Tray icon created.
+2027-01-01 10:05:16.888 [INFO] [T1] Showing page: Library
+2027-01-01 10:05:16.889 [INFO] [T1] Main window initialized. Library items: 5
+2027-01-01 10:05:17.102 [INFO] [T1] Main window Show() called.
+2027-01-01 10:05:25.864 [INFO] [T1] Showing page: Settings
+2027-01-01 10:05:29.430 [INFO] [T1] Theme applied: mode=Dark; effective=Dark
+2027-01-01 10:06:53.205 [INFO] [T1] Showing page: Library
+2027-01-01 10:07:09.815 [INFO] [T1] Showing page: Playlists
+2027-01-01 10:08:18.757 [INFO] [T1] Showing page: Library
+2027-01-01 10:08:21.780 [INFO] [T1] Applying wallpaper '流光' (Gif): E:\AI\logs\stage2\ui-data\Library\55d704a7f64936db703e2563b02fbca8cb496eb869829fdc5bbb2cee019de7e6.gif
+2027-01-01 10:08:21.814 [INFO] [T1] Desktop GIF attached: progman=0xAD040E, workerW=0x3C08EC, messages=0x052C(0xD,0x1)->ret=0x1,lastErr=0; hostHwnd=0x17EC032E; bounds=(0,0) 1920x1080
+2027-01-01 10:08:21.814 [INFO] [T1] Image playback requested: kind=Gif; screen=(0,0) 1920x1080
+2027-01-01 10:08:21.814 [INFO] [T1] Wallpaper playback started: 流光
+2027-01-01 10:08:28.907 [INFO] [T1] DisposePlaybackObjects: begin.
+2027-01-01 10:08:28.915 [INFO] [T1] DisposePlaybackObjects: wallpaper host disposed.
+2027-01-01 10:08:28.972 [INFO] [T1] Original Windows wallpaper reapplied after playback stopped: E:\Bin\Pictures\Saved Pictures\20230731170726527.jpg
+2027-01-01 10:08:28.972 [INFO] [T1] DisposePlaybackObjects: complete.
+2027-01-01 10:08:28.972 [INFO] [T1] Playback stopped: requested
+2027-01-01 10:08:29.081 [INFO] [T1] Deleted wallpaper '流光' (15f0a268f5bf4b099b8bef326ea933bd).
+2027-01-01 10:08:35.370 [INFO] [T1] Showing page: Playlists
+2027-01-01 10:08:41.353 [INFO] [T1] Showing page: Library
+2027-01-01 10:08:45.939 [INFO] [T1] Import requested for 1 path(s).
+2027-01-01 10:08:46.055 [INFO] [T1] Imported wallpaper '流光' as 55d704a7f64936db703e2563b02fbca8cb496eb869829fdc5bbb2cee019de7e6.gif
+2027-01-01 10:08:46.059 [INFO] [T1] Showing page: Library
+2027-01-01 10:08:54.235 [INFO] [T1] Import requested for 1 path(s).
+2027-01-01 10:09:01.647 [INFO] [T1] Showing page: Playlists
+2027-01-01 10:09:22.749 [INFO] [T1] Showing page: Settings
+2027-01-01 10:09:24.128 [INFO] [T1] Exit requested from User.
+2027-01-01 10:09:24.140 [INFO] [T1] DisposePlaybackObjects: begin.
+2027-01-01 10:09:24.140 [INFO] [T1] DisposePlaybackObjects: complete.
+2027-01-01 10:09:24.140 [INFO] [T1] Playback stopped: application exit
+2027-01-01 10:09:24.143 [INFO] [T1] Application exiting. Exit code: 0; startupCompleted: True
+2027-01-01 10:09:24.143 [INFO] [T1] ===== LiveWall session end =====
+2027-01-01 10:10:24.495 [INFO] [T1] ===== LiveWall session start =====
+2027-01-01 10:10:24.496 [INFO] [T1] OS: Microsoft Windows NT 10.0.19045.0; CLR: 4.0.30319.42000; 64-bit process: True; logical CPUs: 8
+2027-01-01 10:10:24.496 [INFO] [T1] Process ID: 1540; executable: C:\Users\Bin\AppData\Local\LiveWall\Stage2Test\LiveWall.exe
+2027-01-01 10:10:24.496 [INFO] [T1] Data directory: E:\AI\logs\stage2\ui-data; log directory: E:\AI\logs\stage2\ui-data\Logs
+2027-01-01 10:10:24.497 [INFO] [T1] Monitors: \\.\DISPLAY1 primary=True bounds=(0,0) 1920x1080
+2027-01-01 10:10:24.519 [INFO] [T1] Settings loaded. Theme mode: Dark
+2027-01-01 10:10:24.520 [INFO] [T1] Theme applied: mode=Dark; effective=Dark
+2027-01-01 10:10:24.637 [INFO] [T1] Library initialized. Wallpapers: 5; playlists: 1
+2027-01-01 10:10:24.782 [INFO] [T1] Tray icon created.
+2027-01-01 10:10:24.782 [INFO] [T1] Showing page: Library
+2027-01-01 10:10:24.784 [INFO] [T1] Main window initialized. Library items: 5
+2027-01-01 10:10:25.004 [INFO] [T1] Main window Show() called.
+2027-01-01 10:10:34.383 [INFO] [T1] Showing page: Settings
+2027-01-01 10:10:38.037 [INFO] [T1] Theme applied: mode=Light; effective=Light
+2027-01-01 10:10:49.038 [INFO] [T1] Theme applied: mode=Dark; effective=Dark
+2027-01-01 10:11:00.075 [INFO] [T1] Opened folder in Explorer: E:\AI\logs\stage2\ui-data\Logs
+2027-01-01 10:11:21.939 [INFO] [T1] Showing page: Library
+2027-01-01 10:11:24.841 [INFO] [T1] Applying wallpaper '大雄兔-1080p' (Video): E:\AI\logs\stage2\ui-data\Library\e131ad42621442758a3acb899bfbdfeeab0b40c7e2f7c7e66683f58a09a99aee.mp4
+2027-01-01 10:11:24.852 [INFO] [T1] LibVLC core initialized.
+2027-01-01 10:11:25.083 [INFO] [T1] Desktop video attached: progman=0xAD040E, workerW=0x3C08EC, messages=0x052C(0xD,0x1)->ret=0x1,lastErr=0; hostHwnd=0x4D01FA; bounds=(0,0) 1920x1080
+2027-01-01 10:11:25.085 [INFO] [T1] Video playback requested: state=NothingSpecial; length=0ms; screen=(0,0) 1920x1080
+2027-01-01 10:11:25.085 [INFO] [T1] Wallpaper playback started: 大雄兔-1080p
+2027-01-01 10:11:25.840 [INFO] [T1] Player state changed: NothingSpecial -> Playing
+2027-01-01 10:11:30.338 [INFO] [T1] Playback progress: state=Playing; time=4651ms; length=10000ms; host=0x4D01FA
+2027-01-01 10:11:31.930 [INFO] [T1] Main window closed to tray.
+2027-01-01 10:11:35.582 [INFO] [T1] Playback progress: state=Playing; time=9913ms; length=10000ms; host=0x4D01FA
+2027-01-01 10:11:40.834 [INFO] [T1] Playback progress: state=Playing; time=5152ms; length=10000ms; host=0x4D01FA
+2027-01-01 10:11:46.086 [INFO] [T1] Playback progress: state=Playing; time=651ms; length=10000ms; host=0x4D01FA
+2027-01-01 10:11:51.341 [INFO] [T1] Playback progress: state=Playing; time=5901ms; length=10000ms; host=0x4D01FA
+2027-01-01 10:11:56.582 [INFO] [T1] Playback progress: state=Playing; time=1151ms; length=10000ms; host=0x4D01FA
+2027-01-01 10:12:01.839 [INFO] [T1] Playback progress: state=Playing; time=6400ms; length=10000ms; host=0x4D01FA
+2027-01-01 10:12:07.083 [INFO] [T1] Playback progress: state=Playing; time=1651ms; length=10000ms; host=0x4D01FA
+2027-01-01 10:12:12.339 [INFO] [T1] Playback progress: state=Playing; time=6652ms; length=10000ms; host=0x4D01FA
+2027-01-01 10:12:17.583 [INFO] [T1] Playback progress: state=Playing; time=1651ms; length=10000ms; host=0x4D01FA
+2027-01-01 10:12:22.845 [INFO] [T1] Playback progress: state=Playing; time=6901ms; length=10000ms; host=0x4D01FA
+2027-01-01 10:12:28.082 [INFO] [T1] Playback progress: state=Playing; time=2400ms; length=10000ms; host=0x4D01FA
+2027-01-01 10:12:33.343 [INFO] [T1] Playback progress: state=Playing; time=7650ms; length=10000ms; host=0x4D01FA
+2027-01-01 10:12:38.584 [INFO] [T1] Playback progress: state=Playing; time=2902ms; length=10000ms; host=0x4D01FA
+2027-01-01 10:12:43.834 [INFO] [T1] Playback progress: state=Playing; time=8151ms; length=10000ms; host=0x4D01FA
+2027-01-01 10:12:49.082 [INFO] [T1] Playback progress: state=Playing; time=3400ms; length=10000ms; host=0x4D01FA
+2027-01-01 10:12:54.333 [INFO] [T1] Playback progress: state=Playing; time=8651ms; length=10000ms; host=0x4D01FA
+2027-01-01 10:12:59.585 [INFO] [T1] Playback progress: state=Playing; time=3901ms; length=10000ms; host=0x4D01FA
+2027-01-01 10:13:04.842 [INFO] [T1] Playback progress: state=Playing; time=9200ms; length=10000ms; host=0x4D01FA
+2027-01-01 10:13:10.082 [INFO] [T1] Playback progress: state=Playing; time=4152ms; length=10000ms; host=0x4D01FA
+2027-01-01 10:13:15.332 [INFO] [T1] Playback progress: state=Playing; time=9502ms; length=10000ms; host=0x4D01FA
+2027-01-01 10:13:20.583 [INFO] [T1] Playback progress: state=Playing; time=4651ms; length=10000ms; host=0x4D01FA
+2027-01-01 10:13:25.844 [INFO] [T1] Playback progress: state=Playing; time=9801ms; length=10000ms; host=0x4D01FA
+2027-01-01 10:13:31.083 [INFO] [T1] Playback progress: state=Playing; time=5150ms; length=10000ms; host=0x4D01FA
+2027-01-01 10:13:36.337 [INFO] [T1] Playback progress: state=Playing; time=400ms; length=10000ms; host=0x4D01FA
+2027-01-01 10:13:41.581 [INFO] [T1] Playback progress: state=Playing; time=5653ms; length=10000ms; host=0x4D01FA
+2027-01-01 10:13:46.837 [INFO] [T1] Playback progress: state=Playing; time=900ms; length=10000ms; host=0x4D01FA
+2027-01-01 10:13:52.084 [INFO] [T1] Playback progress: state=Playing; time=5901ms; length=10000ms; host=0x4D01FA
+2027-01-01 10:13:57.331 [INFO] [T1] Playback progress: state=Playing; time=1401ms; length=10000ms; host=0x4D01FA
+2027-01-01 10:14:02.581 [INFO] [T1] Playback progress: state=Playing; time=6651ms; length=10000ms; host=0x4D01FA
+2027-01-01 10:14:07.832 [INFO] [T1] Playback progress: state=Playing; time=1651ms; length=10000ms; host=0x4D01FA
+2027-01-01 10:14:13.084 [INFO] [T1] Playback progress: state=Playing; time=7150ms; length=10000ms; host=0x4D01FA
+2027-01-01 10:14:18.338 [INFO] [T1] Playback progress: state=Playing; time=2400ms; length=10000ms; host=0x4D01FA
+2027-01-01 10:14:23.583 [INFO] [T1] Playback progress: state=Playing; time=7653ms; length=10000ms; host=0x4D01FA
+2027-01-01 10:14:28.833 [INFO] [T1] Playback progress: state=Playing; time=2651ms; length=10000ms; host=0x4D01FA
+2027-01-01 10:14:34.083 [INFO] [T1] Playback progress: state=Playing; time=8150ms; length=10000ms; host=0x4D01FA
+2027-01-01 10:14:39.340 [INFO] [T1] Playback progress: state=Playing; time=2903ms; length=10000ms; host=0x4D01FA
+2027-01-01 10:14:44.583 [INFO] [T1] Playback progress: state=Playing; time=8400ms; length=10000ms; host=0x4D01FA
+2027-01-01 10:14:49.838 [INFO] [T1] Playback progress: state=Playing; time=3401ms; length=10000ms; host=0x4D01FA
+2027-01-01 10:14:55.082 [INFO] [T1] Playback progress: state=Playing; time=8901ms; length=10000ms; host=0x4D01FA
+2027-01-01 10:15:00.339 [INFO] [T1] Playback progress: state=Playing; time=4152ms; length=10000ms; host=0x4D01FA
+2027-01-01 10:15:05.585 [INFO] [T1] Playback progress: state=Playing; time=9300ms; length=10000ms; host=0x4D01FA
+2027-01-01 10:15:10.843 [INFO] [T1] Playback progress: state=Playing; time=4402ms; length=10000ms; host=0x4D01FA
+2027-01-01 10:15:16.083 [INFO] [T1] Playback progress: state=Playing; time=9805ms; length=10000ms; host=0x4D01FA
+2027-01-01 10:15:21.339 [INFO] [T1] Playback progress: state=Playing; time=4901ms; length=10000ms; host=0x4D01FA
+2027-01-01 10:15:26.584 [INFO] [T1] Playback progress: state=Playing; time=400ms; length=10000ms; host=0x4D01FA
+2027-01-01 10:15:31.838 [INFO] [T1] Playback progress: state=Playing; time=5650ms; length=10000ms; host=0x4D01FA
+2027-01-01 10:15:37.084 [INFO] [T1] Playback progress: state=Playing; time=900ms; length=10000ms; host=0x4D01FA
+2027-01-01 10:15:42.332 [INFO] [T1] Playback progress: state=Playing; time=6151ms; length=10000ms; host=0x4D01FA
+2027-01-01 10:15:47.584 [INFO] [T1] Playback progress: state=Playing; time=1151ms; length=10000ms; host=0x4D01FA
+2027-01-01 10:15:52.837 [INFO] [T1] Playback progress: state=Playing; time=6401ms; length=10000ms; host=0x4D01FA
+2027-01-01 10:15:58.087 [INFO] [T1] Playback progress: state=Playing; time=1651ms; length=10000ms; host=0x4D01FA
+2027-01-01 10:16:03.342 [INFO] [T1] Playback progress: state=Playing; time=6651ms; length=10000ms; host=0x4D01FA
+2027-01-01 10:16:08.584 [INFO] [T1] Playback progress: state=Playing; time=2150ms; length=10000ms; host=0x4D01FA
+2027-01-01 10:16:13.834 [INFO] [T1] Playback progress: state=Playing; time=7151ms; length=10000ms; host=0x4D01FA
+2027-01-01 10:16:19.082 [INFO] [T1] Playback progress: state=Playing; time=2650ms; length=10000ms; host=0x4D01FA
+2027-01-01 10:16:24.336 [INFO] [T1] Playback progress: state=Playing; time=7651ms; length=10000ms; host=0x4D01FA
+2027-01-01 10:16:29.581 [INFO] [T1] Playback progress: state=Playing; time=3151ms; length=10000ms; host=0x4D01FA
+2027-01-01 10:16:34.842 [INFO] [T1] Playback progress: state=Playing; time=8152ms; length=10000ms; host=0x4D01FA
+2027-01-01 10:16:40.083 [INFO] [T1] Playback progress: state=Playing; time=3403ms; length=10000ms; host=0x4D01FA
+2027-01-01 10:16:45.339 [INFO] [T1] Playback progress: state=Playing; time=8652ms; length=10000ms; host=0x4D01FA
+2027-01-01 10:16:50.591 [INFO] [T1] Playback progress: state=Playing; time=4150ms; length=10000ms; host=0x4D01FA
+2027-01-01 10:16:55.832 [INFO] [T1] Playback progress: state=Playing; time=9200ms; length=10000ms; host=0x4D01FA
+2027-01-01 10:17:01.083 [INFO] [T1] Playback progress: state=Playing; time=4401ms; length=10000ms; host=0x4D01FA
+2027-01-01 10:17:06.337 [INFO] [T1] Playback progress: state=Playing; time=9600ms; length=10000ms; host=0x4D01FA
+2027-01-01 10:17:11.582 [INFO] [T1] Playback progress: state=Playing; time=4901ms; length=10000ms; host=0x4D01FA
+2027-01-01 10:17:14.835 [INFO] [T1] Main window restored by a second launch request.
+2027-01-01 10:17:16.838 [INFO] [T1] Playback progress: state=Playing; time=9901ms; length=10000ms; host=0x4D01FA
+2027-01-01 10:17:22.084 [INFO] [T1] Playback progress: state=Playing; time=5400ms; length=10000ms; host=0x4D01FA
+2027-01-01 10:17:27.334 [INFO] [T1] Playback progress: state=Playing; time=651ms; length=10000ms; host=0x4D01FA
+2027-01-01 10:17:32.585 [INFO] [T1] Playback progress: state=Playing; time=5901ms; length=10000ms; host=0x4D01FA
+2027-01-01 10:17:37.837 [INFO] [T1] Playback progress: state=Playing; time=1152ms; length=10000ms; host=0x4D01FA
+2027-01-01 10:17:40.990 [INFO] [T1] DisposePlaybackObjects: begin.
+2027-01-01 10:17:41.032 [INFO] [T1] DisposePlaybackObjects: player.Stop completed.
+2027-01-01 10:17:41.037 [INFO] [T1] DisposePlaybackObjects: wallpaper host disposed.
+2027-01-01 10:17:41.095 [INFO] [T1] Original Windows wallpaper reapplied after playback stopped: E:\Bin\Pictures\Saved Pictures\20230731170726527.jpg
+2027-01-01 10:17:41.096 [INFO] [T1] DisposePlaybackObjects: media player disposed.
+2027-01-01 10:17:41.096 [INFO] [T1] DisposePlaybackObjects: complete.
+2027-01-01 10:17:41.156 [INFO] [T1] Playback stopped: replacing current wallpaper
+2027-01-01 10:17:41.157 [INFO] [T1] Applying wallpaper '海面晨光' (Image): E:\AI\logs\stage2\ui-data\Library\00380e0cdd1d893305c07bf75faad7229233d50a9c48a4b7c2a62c307da1d07a.jpg
+2027-01-01 10:17:41.175 [INFO] [T1] Desktop image attached: progman=0xAD040E, workerW=0x3C08EC, messages=0x052C(0xD,0x1)->ret=0x1,lastErr=0; hostHwnd=0x15D065A; bounds=(0,0) 1920x1080
+2027-01-01 10:17:41.175 [INFO] [T1] Image playback requested: kind=Image; screen=(0,0) 1920x1080
+2027-01-01 10:17:41.175 [INFO] [T1] Wallpaper playback started: 海面晨光
+2027-01-01 10:18:28.442 [WARN] [T1] Desktop attachment lost (host-window-invalid(host=0x15D065A)); starting automatic recovery.
+2027-01-01 10:18:28.443 [INFO] [T1] Automatic recovery: retiring detached playback objects before creating fresh ones.
+2027-01-01 10:18:28.443 [WARN] [T1] Detached playback resources were set aside to avoid blocking cleanup. Retired sessions: 1
+2027-01-01 10:18:28.450 [ERROR] [T1] Automatic desktop recovery attempt failed; will retry
+System.InvalidOperationException: 找不到 Windows 桌面窗口（Progman）。
+   在 LiveWall.App.Desktop.DesktopAttachment.FindOrCreateDesktopHost(String& diagnostics)
+   在 LiveWall.App.Desktop.WallpaperHostBase.AttachForm(Form form, Rectangle bounds, String contentKind)
+   在 LiveWall.App.Desktop.ImageWallpaperHost.Attach(String filePath, MediaKind kind, Rectangle bounds)
+   在 LiveWall.App.Playback.WallpaperPlaybackService.CreateImageSession()
+   在 LiveWall.App.Playback.WallpaperPlaybackService.TryReattach()
+2027-01-01 10:18:28.457 [INFO] [T1] DisposePlaybackObjects: begin.
+2027-01-01 10:18:28.457 [INFO] [T1] DisposePlaybackObjects: complete.
+2027-01-01 10:18:30.709 [WARN] [T1] Desktop attachment lost (host-not-created); starting automatic recovery.
+2027-01-01 10:18:30.709 [INFO] [T1] Automatic recovery: retiring detached playback objects before creating fresh ones.
+2027-01-01 10:18:30.737 [INFO] [T1] Desktop image attached: progman=0x68076A, workerW=0x30C06E8, messages=0x052C(0xD,0x1)->ret=0x1,lastErr=0; hostHwnd=0x2C90466; bounds=(0,0) 1920x1080
+2027-01-01 10:18:30.737 [INFO] [T1] Image playback requested: kind=Image; screen=(0,0) 1920x1080
+2027-01-01 10:18:30.737 [INFO] [T1] Automatic desktop recovery succeeded. Reattach count: 1
+2027-01-01 10:18:53.737 [INFO] [T1] Showing page: Playlists
+2027-01-01 10:19:08.933 [INFO] [T1] Showing page: Settings
+2027-01-01 10:19:10.420 [INFO] [T1] Theme applied: mode=Light; effective=Light
+2027-01-01 10:19:23.955 [INFO] [T1] Theme applied: mode=Dark; effective=Dark
+2027-01-01 10:19:26.170 [INFO] [T1] Exit requested from User.
+2027-01-01 10:19:26.180 [INFO] [T1] DisposePlaybackObjects: begin.
+2027-01-01 10:19:26.182 [INFO] [T1] DisposePlaybackObjects: wallpaper host disposed.
+2027-01-01 10:19:26.244 [INFO] [T1] Original Windows wallpaper reapplied after playback stopped: E:\Bin\Pictures\Saved Pictures\20230731170726527.jpg
+2027-01-01 10:19:26.244 [INFO] [T1] DisposePlaybackObjects: complete.
+2027-01-01 10:19:26.244 [INFO] [T1] Playback stopped: application exit
+2027-01-01 10:19:26.246 [INFO] [T1] Application exiting. Exit code: 0; startupCompleted: True
+2027-01-01 10:19:26.246 [INFO] [T1] ===== LiveWall session end =====

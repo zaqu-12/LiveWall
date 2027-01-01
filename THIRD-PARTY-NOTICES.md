@@ -1,6 +1,6 @@
-# 第三方组件与素材说明（第 1 阶段）
+# 第三方组件与素材说明（第 2 阶段）
 
-本项目主体源代码的许可证尚未最终确定，计划在公开源码前完成选择（当前倾向 GPL-3.0）。以下为第 1 阶段原型使用的第三方组件和测试素材。第 1 阶段交付包仅用于当前用户测试，不是正式公开发行版。
+本项目主体源代码的许可证尚未最终确定，计划在公开源码前完成选择（当前倾向 GPL-3.0）。以下为截至第 2 阶段使用的第三方组件和测试素材。当前交付包仅用于本机阶段验收，不是正式公开发行版。
 
 ## 运行时组件
 
@@ -10,7 +10,10 @@
 - **VideoLAN.LibVLC.Windows 3.0.24（libVLC 3.0.24）**
   - 项目：https://www.videolan.org/vlc/ ，源码：https://code.videolan.org/videolan/vlc
   - libVLC / libvlccore：LGPL v2.0 或更高版本；部分插件使用 GPLv3 或更高版本等更严格的许可证。
-  - 交付包中包含 libVLC 运行库及插件；正式公开分发前需补齐许可证文本、第三方声明，并最终确认主体许可证（当前建议 GPL-3.0）。
+  - 交付包中包含 x64 的 libVLC 运行库及插件。正式公开分发前需补齐许可证文本、第三方声明，并最终确认主体许可证（当前建议 GPL-3.0）。
+- **System.Data.SQLite.Core 1.0.119**
+  - 项目：https://system.data.sqlite.org/
+  - 许可证：System.Data.SQLite 由作者贡献至公共领域（public domain）；SQLite 本身亦为公共领域。
 - **.NET Framework 4.8 / WPF / Windows Forms**
   - 微软 Windows 组件，未重新分发运行框架。
 
@@ -19,12 +22,29 @@
 - .NET SDK 10.0.405（仅用于构建面向 .NET Framework 4.8 的项目）
 - MinGit 2.56.1.2（本地版本管理）
 - Windows / .NET Framework 4.8 引用程序集
+- Microsoft Edge 无界面模式（仅用于把界面设计稿渲染为 PNG）
+- Pillow（仅用于生成原创测试图片、GIF 和应用图标）
+
+## 应用图标
+
+- LiveWall 应用图标由本项目使用 Pillow 原创绘制，不含第三方图形素材。
 
 ## 测试素材
 
-- **Big Buck Bunny（10 秒测试片）**：© 2008 Blender Foundation / www.bigbuckbunny.org，CC BY 3.0（https://creativecommons.org/licenses/by/3.0/）。通过 Test-Videos.co.uk 提供的 H.264 MP4 转码文件获取；该站说明素材可免费下载和使用，与原作授权一致（https://test-videos.co.uk/）。测试片仅用于第 1 阶段验证，不属于正式壁纸内容包。
+- **原创测试图片和 GIF**
+  - `极光山脉.png`、`海面晨光.jpg`、`流光.gif`，以及自动化测试使用的 `sample-image-1.png`、`sample-image-2.jpg`、`sample-animation.gif`。
+  - 由本项目脚本 `scripts/generate-stage2-samples.py` 原创生成，以 CC0 1.0 公共领域贡献发布（https://creativecommons.org/publicdomain/zero/1.0/）。
+  - 仅作为导入流程和桌面播放的测试素材，不属于正式官方壁纸包。
+- **Big Buck Bunny（10 秒测试片，H.264 MP4）**
+  - 影片：© 2008 Blender Foundation / www.bigbuckbunny.org，CC BY 3.0（https://creativecommons.org/licenses/by/3.0/）。
+  - 通过 Test-Videos.co.uk 提供的 H.264 MP4 转码文件获取（https://test-videos.co.uk/）；该站说明素材可免费下载和使用，与原作授权一致。
+  - 交付包和仓库测试目录中的 `大雄兔-1080p.mp4`、`sample-video.mp4` 均为该测试片，仅用于验证，不属于正式壁纸内容包。
+- **Big Buck Bunny（10 秒测试片，VP9 WebM，640×360）**
+  - 原作授权同上（© 2008 Blender Foundation，CC BY 3.0）。
+  - 从 Test-Videos.co.uk 的 VP9 WebM 转码获取：https://test-videos.co.uk/vids/bigbuckbunny/webm/vp9/360/Big_Buck_Bunny_360_10s_1MB.webm
+  - 交付包和仓库测试目录中的 `大雄兔-轻量.webm`、`sample-video.webm` 均为该测试片，仅用于验证，不属于正式壁纸内容包。
 
 ## 尚未包含
 
 - 正式开源源码许可证文本和完整 LGPL/GPL 合规材料：计划在公开源码前补齐。
-- 代码签名证书：第 1 阶段未购买，Windows 可能提示未知发布者。
+- 代码签名证书：当前阶段未购买，Windows 可能提示未知发布者。

@@ -1,0 +1,37 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <SolidColorBrush x:Key="BgBrush" Color="#F3F6FB" />
+  <SolidColorBrush x:Key="SidebarBrush" Color="#FFFFFF" />
+  <SolidColorBrush x:Key="SidebarBottomBrush" Color="#F7FAFF" />
+  <SolidColorBrush x:Key="SidebarBorderBrush" Color="#E1EAF4" />
+  <SolidColorBrush x:Key="SurfaceBrush" Color="#FFFFFF" />
+  <SolidColorBrush x:Key="Surface2Brush" Color="#F3F7FC" />
+  <SolidColorBrush x:Key="Surface3Brush" Color="#E9F0F8" />
+  <SolidColorBrush x:Key="BorderBrush" Color="#DBE5F0" />
+  <SolidColorBrush x:Key="BorderSoftBrush" Color="#13142846" />
+  <SolidColorBrush x:Key="BorderStrongBrush" Color="#C5D4E5" />
+  <SolidColorBrush x:Key="TextBrush" Color="#142033" />
+  <SolidColorBrush x:Key="Text2Brush" Color="#52637A" />
+  <SolidColorBrush x:Key="Text3Brush" Color="#8190A5" />
+  <SolidColorBrush x:Key="AccentBrush" Color="#2F6FDD" />
+  <SolidColorBrush x:Key="Accent2Brush" Color="#255FC9" />
+  <SolidColorBrush x:Key="AccentTextBrush" Color="#245FC4" />
+  <SolidColorBrush x:Key="AccentSoftBrush" Color="#1A2F6FDD" />
+  <SolidColorBrush x:Key="AccentBorderBrush" Color="#522F6FDD" />
+  <SolidColorBrush x:Key="OnAccentBrush" Color="#FFFFFF" />
+  <SolidColorBrush x:Key="SuccessBrush" Color="#1C9C6E" />
+  <SolidColorBrush x:Key="SuccessSoftBrush" Color="#171C9C6E" />
+  <SolidColorBrush x:Key="SuccessBorderBrush" Color="#3D1C9C6E" />
+  <SolidColorBrush x:Key="DangerBrush" Color="#C94C4C" />
+  <SolidColorBrush x:Key="DangerSoftBrush" Color="#18C94C4C" />
+  <SolidColorBrush x:Key="DangerBorderBrush" Color="#40C94C4C" />
+  <SolidColorBrush x:Key="NowBarBrush" Color="#F0FFFFFF" />
+  <SolidColorBrush x:Key="ChipBrush" Color="#BD050B12" />
+  <SolidColorBrush x:Key="ChipBorderBrush" Color="#29FFFFFF" />
+  <SolidColorBrush x:Key="ChipTextBrush" Color="#F4F8FF" />
+  <SolidColorBrush x:Key="SegmentActiveBrush" Color="#E6EFFF" />
+  <SolidColorBrush x:Key="ScrollTrackBrush" Color="Transparent" />
+  <SolidColorBrush x:Key="ScrollThumbBrush" Color="#C5D4E5" />
+  <SolidColorBrush x:Key="OverlayBrush" Color="#CCF3F6FB" />
+  <SolidColorBrush x:Key="DialogShadowBrush" Color="#33000000" />
+</ResourceDictionary>
