@@ -1,4 +1,4 @@
-PASS  required sample media present (png/jpg/gif/mp4)
+﻿PASS  required sample media present (png/jpg/gif/mp4)
 PASS  fresh library starts empty
 Import summary: imported=5, duplicates=1, failures=2
   duplicate: sample-image-1-copy.png
@@ -70,5 +70,5 @@ PASS  SetPlaylistWallpapers adds selected items
 PASS  SetPlaylistWallpapers removes unchecked items
 PASS  default theme is dark
 PASS  theme setting persists
-Data directory kept for inspection: E:\AI\logs\stage5\stage2-regression-data
+Data directory kept for inspection: E:\AI\logs\stage5\final-regression\stage2-data
 RESULT: ALL CHECKS PASSED

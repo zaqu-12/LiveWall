@@ -1,4 +1,4 @@
-===== LiveWall Stage 4 pack/update harness =====
+﻿===== LiveWall Stage 4 pack/update harness =====
 PASS  valid feed parses with two items
 PASS  relative package URL resolves against HTTPS feed
 PASS  relative cover URL resolves against HTTPS feed
@@ -87,4 +87,4 @@ PASS  bundled archive contains pack.json and declared items only: open-animation
 PASS  bundled open-animation pack records CC BY 3.0 attribution
 PASS  bundled original packs record CC0 and include animated GIF content
 RESULT: ALL CHECKS PASSED (87 checks)
-Data directory kept for inspection: E:\AI\logs\stage5\harness-data
+Data directory kept for inspection: E:\AI\logs\stage5\final-regression\stage4-data

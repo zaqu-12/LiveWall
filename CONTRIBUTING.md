@@ -25,7 +25,7 @@ dotnet restore src\LiveWall.App\LiveWall.App.csproj
 dotnet build src\LiveWall.App\LiveWall.App.csproj -c Release --no-restore
 ```
 
-再还原并构建要运行的测试工程（把 `<Harness>` 替换为 `Stage4Harness`、`Stage3Harness`、`Stage2Harness` 或 `FullscreenProbe`）：
+再还原并构建要运行的测试工程（把 `<Harness>` 替换为 `Stage4Harness`、`GalleryHarness`、`Stage3Harness`、`Stage2Harness` 或 `FullscreenProbe`）：
 
 ```powershell
 dotnet restore tests\LiveWall.<Harness>\LiveWall.<Harness>.csproj
@@ -43,6 +43,10 @@ dotnet build tests\LiveWall.<Harness>\LiveWall.<Harness>.csproj -c Release --no-
 tests\LiveWall.Stage4Harness\bin\Release\net48\LiveWall.Stage4Harness.exe `
   "$env:TEMP\livewall-stage4-test" "src\LiveWall.App\OfficialFeed"
 
+# 在线图库（19 项；需要先生成 release-site，见 scripts/build-pages.ps1）
+tests\LiveWall.GalleryHarness\bin\Release\net48\LiveWall.GalleryHarness.exe `
+  "$env:TEMP\livewall-gallery-test" "release-site"
+
 # 第 3 阶段回归（64 项；不需要外部素材）
 tests\LiveWall.Stage3Harness\bin\Release\net48\LiveWall.Stage3Harness.exe
 
@@ -51,19 +55,20 @@ tests\LiveWall.Stage2Harness\bin\Release\net48\LiveWall.Stage2Harness.exe `
   "$env:TEMP\livewall-stage2-test" "tests\fixtures\stage2"
 ```
 
-三个控制台程序最后应输出 `RESULT: ALL CHECKS PASSED`（Stage 4 还会报告检查数量）。`Stage2/3/4Harness` 的目标框架为 x64，`Stage4Harness` 自带仅监听回环地址的测试服务器，不会访问外部网络。
+四个控制台程序最后应输出 `RESULT: ALL CHECKS PASSED`（Stage 4 报 87 项、在线图库报 19 项）。它们的平台目标均为 x64；`Stage4Harness` 自带仅监听回环地址的测试服务器，不会访问外部网络；`GalleryHarness` 使用本地 `release-site` 文件验证按需下载导入，不访问公网。
 
 ## 内容与脚本
 
 - `scripts/generate-stage4-feed.py` 是官方精选静态内容的生成源：读取 `tests/fixtures/stage2` 中的 Big Buck Bunny 夹具和内置绘制函数，重建 `src/LiveWall.App/OfficialFeed` 下的图片/GIF、封面、`pack.json`、ZIP 与 `feed.json`。运行前请安装 Pillow。
+- `scripts/build-gallery.py` 读取 `release-assets/OpenGallery/catalog.json`、17 张静态图和 `CREDITS.md`，生成 `gallery-site/gallery.json` 与 640×360 缩略图。在线图库完整图片留在 `release-assets/OpenGallery`，**不进入安装包**；`scripts/build-pages.ps1` 把它们与缩略图一起放入 Pages 站点。修改图库后依次运行 `build-gallery.py`、`build-pages.ps1`，并按需重新打包安装包。
 - `scripts/generate-stage2-samples.py` 与本项目其他生成脚本的默认输出相对于仓库根目录；本机 `test-assets`、`logs`、`artifacts` 不进版本库。
 - 官方包的版本、文件清单与 SHA-256 由生成脚本统一写入；不要手工改 ZIP 中的媒体文件而不更新清单与哈希。
 
 ## 代码结构
 
-- `src/LiveWall.Core`：模型、SQLite 仓储、素材库/播放列表、设置与第 4 阶段 `Official` 下载校验服务。尽量不依赖 WPF，便于自动测试。
-- `src/LiveWall.App`：WPF 界面、LibVLC/图片/GIF 桌面宿主、托盘、显示器/官方页/设置页。
-- `tests/`：Stage2/3/4 自动回归与开发用全屏探针；`tests/fixtures` 是固定测试素材。
+- `src/LiveWall.Core`：模型、SQLite 仓储、素材库/播放列表、设置、第 4 阶段 `Official` 下载校验服务与 `Gallery` 在线图库清单/校验/按需下载服务。尽量不依赖 WPF，便于自动测试。
+- `src/LiveWall.App`：WPF 界面、LibVLC/图片/GIF 桌面宿主、托盘、显示器/官方页/在线图库/设置页。
+- `tests/`：Stage2/3/4、在线图库自动回归与开发用全屏探针；`tests/fixtures` 是固定测试素材。
 - `docs/`：需求、界面设计、阶段验收/报告、运行说明和证据。
 - `scripts/`：素材/静态目录生成和性能测量。
 

@@ -9,6 +9,7 @@ artifacts/
 # Build outputs
 **/bin/
 **/obj/
+release-site/gallery/images/
 *.user
 *.suo
 .vs/

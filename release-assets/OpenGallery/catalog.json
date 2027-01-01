@@ -1,0 +1,158 @@
+{
+  "schemaVersion": 1,
+  "items": [
+    {
+      "id": "nature-wilderness",
+      "file": "nature/01-wilderness.jpg",
+      "title": "苍翠荒野",
+      "description": "薄雾中的山野、岩石与松林，绿意沉静。",
+      "license": "CC0-1.0",
+      "source": "Wikimedia Commons",
+      "author": "David Marcu"
+    },
+    {
+      "id": "nature-mist-pond",
+      "file": "nature/02-mist-pond.jpg",
+      "title": "薄雾池塘",
+      "description": "晨雾笼罩的池塘、芦苇与远树，安静的自然一角。",
+      "license": "Public Domain",
+      "source": "Wikimedia Commons",
+      "author": "George Chernilevsky"
+    },
+    {
+      "id": "nature-crete-valley",
+      "file": "nature/03-crete-valley.jpg",
+      "title": "克里特山谷",
+      "description": "蓝天白云下的绿色山谷与远处雪峰。",
+      "license": "CC0-1.0",
+      "source": "Wikimedia Commons",
+      "author": "Jebulon"
+    },
+    {
+      "id": "nature-murlough-coast",
+      "file": "nature/04-murlough-coast.jpg",
+      "title": "默洛湾海岸",
+      "description": "绿草、礁石、孤独的树与蓝色海湾。",
+      "license": "CC0-1.0",
+      "source": "Wikimedia Commons",
+      "author": "Salvatore Gerace"
+    },
+    {
+      "id": "nature-soft-dunes",
+      "file": "nature/05-soft-dunes.jpg",
+      "title": "柔光沙丘",
+      "description": "粉紫色天光下的起伏沙丘，极简柔和。",
+      "license": "CC0-1.0",
+      "source": "Wikimedia Commons",
+      "author": "Joe Mania"
+    },
+    {
+      "id": "nature-gobi-sunset",
+      "file": "nature/06-gobi-sunset.jpg",
+      "title": "戈壁落日",
+      "description": "沙漠落日、长长影子与一个仰望的人影。",
+      "license": "CC0-1.0",
+      "source": "Wikimedia Commons",
+      "author": "Orgio89"
+    },
+    {
+      "id": "nature-blue-milkyway",
+      "file": "nature/07-blue-milkyway.jpg",
+      "title": "蓝色星河",
+      "description": "深邃蓝色夜空中的银河与密集繁星。",
+      "license": "CC0-1.0",
+      "source": "Wikimedia Commons",
+      "author": "Felix Mittermeier"
+    },
+    {
+      "id": "nature-lake-stars",
+      "file": "nature/08-lake-stars.jpg",
+      "title": "山湖星空",
+      "description": "星空下的雪山、森林与静谧湖面倒影。",
+      "license": "CC0-1.0",
+      "source": "Wikimedia Commons",
+      "author": "Priscilla Du Preez"
+    },
+    {
+      "id": "nature-purple-night",
+      "file": "nature/09-purple-night.jpg",
+      "title": "紫夜星河",
+      "description": "紫色暮光与银河横跨山脉剪影。",
+      "license": "CC0-1.0",
+      "source": "Wikimedia Commons",
+      "author": "Vincentiu Solomon"
+    },
+    {
+      "id": "nature-color-geometry",
+      "file": "nature/10-color-geometry.jpg",
+      "title": "彩色几何",
+      "description": "高对比色块与几何曲面构成的现代抽象壁纸。",
+      "license": "CC0-1.0",
+      "source": "Wikimedia Commons",
+      "author": "KawsarRushan"
+    },
+    {
+      "id": "cosmos-cosmic-cliffs",
+      "file": "cosmos/01-cosmic-cliffs.png",
+      "title": "宇宙悬崖",
+      "description": "韦布望远镜拍摄的船底座星云 NGC 3324 宇宙悬崖。",
+      "license": "NASA/ESA/CSA/STScI (credit required)",
+      "source": "NASA Image and Video Library",
+      "author": "NASA, ESA, CSA, STScI"
+    },
+    {
+      "id": "cosmos-earth-daylight",
+      "file": "cosmos/02-earth-daylight.jpg",
+      "title": "地球边缘的日光",
+      "description": "从国际空间站看到的地球边缘、云层与日光。",
+      "license": "Public Domain (NASA)",
+      "source": "NASA Image and Video Library",
+      "author": "NASA / JSC"
+    },
+    {
+      "id": "cosmos-station-night",
+      "file": "cosmos/03-station-night-earth.jpg",
+      "title": "太空站俯瞰地球夜景",
+      "description": "国际空间站与夜间城市灯火交相辉映。",
+      "license": "Public Domain (NASA)",
+      "source": "NASA Image and Video Library",
+      "author": "NASA / JSC"
+    },
+    {
+      "id": "cosmos-green-aurora",
+      "file": "cosmos/04-green-aurora.jpg",
+      "title": "环绕地球的绿色极光",
+      "description": "绿色极光带沿地球边缘铺展，星空下熠熠生辉。",
+      "license": "Public Domain (NASA)",
+      "source": "NASA Image and Video Library",
+      "author": "NASA / JSC"
+    },
+    {
+      "id": "cosmos-aurora-citylights",
+      "file": "cosmos/05-aurora-citylights.jpg",
+      "title": "极光与城市灯火",
+      "description": "极光、夜曲式地平线与地面暖色灯火。",
+      "license": "Public Domain (NASA)",
+      "source": "NASA Image and Video Library",
+      "author": "NASA / JSC"
+    },
+    {
+      "id": "cosmos-aurora-earth",
+      "file": "cosmos/06-aurora-earth.jpg",
+      "title": "极光漫过地球",
+      "description": "红绿极光漫过地球上空的壮丽瞬间。",
+      "license": "Public Domain (NASA)",
+      "source": "NASA Image and Video Library",
+      "author": "NASA / JSC"
+    },
+    {
+      "id": "cosmos-aurora-starnight",
+      "file": "cosmos/07-aurora-starnight.jpg",
+      "title": "极光星夜",
+      "description": "繁星下绿色与蓝白色极光弧线越过黑夜。",
+      "license": "Public Domain (NASA)",
+      "source": "NASA Image and Video Library",
+      "author": "NASA / JSC"
+    }
+  ]
+}

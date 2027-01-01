@@ -23,6 +23,7 @@
 - **专注播放**：全屏应用出现时自动暂停（默认仅暂停受影响显示器，可切换全部暂停），退出全屏后恢复。
 - **托盘与自启动**：关闭窗口继续托盘运行；托盘打开、暂停/继续、下一张、开机自启动开关、退出；再次启动唤回已有窗口；自动启动隐藏到托盘并恢复壁纸。
 - **官方精选**：内置 3 个官方包/7 张素材；静态目录与包清单、HTTP/HTTPS/本地源、SHA-256 校验、安全解压、失败回滚、离线缓存、增量更新、来源与许可证显示。
+- **在线图库**：相册式浏览 17 张开放许可高清壁纸（CC0、公有领域、NASA/Webb 署名）；每张图片独立按需下载，核对 SHA-256 后加入壁纸库，并可一键设为当前显示器的桌面壁纸；也可仅下载到壁纸库。图片不随安装包分发，安装包保持精简。
 - **程序更新检查**：显示当前/最新版本与说明、发现新版本时提示并打开下载页；不静默安装。
 
 ![官方精选](docs/evidence/stage-4/featured-installed.png)
@@ -57,6 +58,7 @@ dotnet build src\LiveWall.App\LiveWall.App.csproj -c Release --no-restore
 
 - [1.0.0 发布说明](docs/17-release-notes-1.0.0.md)
 - [安装、升级、卸载与验收说明](docs/18-stage-5-run-instructions.md)
+- [在线图库与按需下载](docs/21-online-gallery.md)
 - [第 5 阶段验收与发布计划](docs/16-stage-5-acceptance.md)
 - [需求基线](docs/01-requirements-baseline.md) · [全流程路线图](docs/02-roadmap.md)
 - 历史阶段：[需求与第 1 阶段](docs/04-stage-1-report.md) · [第 2 阶段报告](docs/08-stage-2-report.md) · [第 3 阶段报告](docs/11-stage-3-report.md) · [第 4 阶段报告](docs/14-stage-4-report.md)

@@ -1,0 +1,20 @@
+﻿PASS  pages gallery.json exists
+PASS  online gallery exposes 17 items
+PASS  every item records license, source and author
+PASS  catalog uses relative same-site asset URLs
+PASS  all 17 image files and thumbnails exist; images match declared size and SHA-256
+PASS  CC0 nature item is present
+PASS  Webb Cosmic Cliffs records NASA/ESA/CSA/STScI credit
+PASS  unsupported gallery schema is rejected
+PASS  invalid image SHA-256 is rejected
+PASS  duplicate gallery item id is rejected
+PASS  remote gallery cannot point an image at a local file
+PASS  remote gallery images must stay on the same site
+PASS  download imports an item with its title and official-gallery source
+PASS  imported item has a thumbnail and appears in the library
+PASS  second item downloads and imports
+PASS  duplicate request resolves to the existing library item
+PASS  imported item is found by SHA-256
+PASS  SHA-256 mismatch rejects a download before import
+PASS  rejected download did not add an item to the library
+RESULT: ALL CHECKS PASSED (19 checks)

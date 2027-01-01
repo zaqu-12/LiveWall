@@ -1,0 +1,12 @@
+LiveWall 1.0.0 final package - isolated install / launch / uninstall and default upgrade verification
+Verified: 2027-01-01 17:12-17:13 local time
+Setup: LiveWall-1.0.0-setup.exe bytes=40579434 sha256=a92d1e27cad1feaf0bfabbeefe9e4562176bc8fee7fa902f4a032a12499a84fe signature=NotSigned
+Final exe: bytes=351232 sha256=CD3B180B084A7A38A19AEC48177B162AEEE66B01CBB3B1E60105A7019D2A1FB3 FileVersion=1.0.0.0
+Final Core: bytes=123392 sha256=E6A487F599D74A57EE34B06CBAEB0A7900183DA031D1DCD93B07AC1F17ABA97D
+1. Isolated install into C:\Users\Bin\AppData\Local\LiveWall\Tools\final-verify-install: exit 0; 458 files; OfficialFeed 9 files; 0 gallery images; README and release.html mention 在线图库; Start Menu shortcut present; one LiveWall uninstall entry (1.0.0); LICENSE present.
+2. Isolated installed app launched with isolated test data copied from the 7-wallpaper long-run data: Library initialized. Wallpapers: 7; saved 1080p video restored; app log 0 ERROR/0 WARN; test harness force-stopped process and restored original Windows wallpaper. Session log: online-gallery-installer-session.txt.
+3. Simulated HKCU Run\LiveWall pointing at isolated install exe; silent uninstall exit 0: isolated install directory removed; Start Menu shortcut removed; uninstall registry entry removed; HKCU Run value removed; no LiveWall process; real default user data settings.json/library.db hashes and Library/Thumbnails (21/21) unchanged; isolated test data retained. Log: online-gallery-installer-uninstall.txt.
+4. Default per-user installation upgraded in place to final package: exit 0; installed exe CD3B180B...; Core E6A487F5...; 458 files; OfficialFeed 9 files; 0 gallery images; README/release.html mention 在线图库; Start Menu shortcut present; one uninstall entry (1.0.0); real default settings.json/library.db hashes unchanged; Library still 21 items. Log: online-gallery-upgrade-default.txt.
+5. Package size: setup 40,579,434 bytes (about 40.6 MB), only 5,578 bytes larger than the previous pre-gallery package; the online-gallery 17 source images (~54.7 MB) are not included in the installer or portable ZIP.
+TOTAL failures: 0
+Note: historical tests of the earlier D691/FF7B packages remain in installer-tests.txt and installer-*.txt. This file records the final package containing the online gallery UI.

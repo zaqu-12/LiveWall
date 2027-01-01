@@ -9,6 +9,7 @@
         <ResourceDictionary Source="Themes/Styles.xaml" />
       </ResourceDictionary.MergedDictionaries>
       <converters:ImagePathConverter x:Key="ImagePathConverter" />
+      <converters:ImageUrlConverter x:Key="ImageUrlConverter" />
       <BooleanToVisibilityConverter x:Key="BoolToVisibility" />
     </ResourceDictionary>
   </Application.Resources>

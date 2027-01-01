@@ -1,0 +1,212 @@
+<UserControl x:Class="LiveWall.App.Views.GalleryView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             FontFamily="Microsoft YaHei UI"
+             Foreground="{DynamicResource TextBrush}">
+  <Grid Margin="32,24,32,24">
+    <Grid.RowDefinitions>
+      <RowDefinition Height="Auto" />
+      <RowDefinition Height="*" />
+    </Grid.RowDefinitions>
+
+    <Grid Margin="0,0,0,16">
+      <Grid.ColumnDefinitions>
+        <ColumnDefinition Width="*" />
+        <ColumnDefinition Width="Auto" />
+      </Grid.ColumnDefinitions>
+      <StackPanel>
+        <TextBlock Text="在线图库"
+                   FontSize="26"
+                   FontWeight="Bold" />
+        <TextBlock Text="开放许可的精选壁纸。看中哪张就点“设为桌面”：应用会按需下载、校验并加入你的壁纸库，再应用到当前显示器。安装包保持精简，不包含这些图片。"
+                   Margin="0,6,0,0"
+                   FontSize="12.5"
+                   LineHeight="19"
+                   Foreground="{DynamicResource Text2Brush}"
+                   TextWrapping="Wrap" />
+      </StackPanel>
+      <Button x:Name="RefreshGalleryButton"
+              Grid.Column="1"
+              Content="刷新图库"
+              Style="{StaticResource PrimaryButton}"
+              Height="38"
+              MinWidth="112"
+              Padding="16,0"
+              Margin="18,0,0,0"
+              VerticalAlignment="Center"
+              AutomationProperties.AutomationId="RefreshGalleryButton"
+              Click="RefreshGalleryButton_Click" />
+    </Grid>
+
+    <ScrollViewer Grid.Row="1"
+                  HorizontalScrollBarVisibility="Disabled"
+                  VerticalScrollBarVisibility="Auto">
+      <StackPanel MaxWidth="1100"
+                  HorizontalAlignment="Left"
+                  Margin="0,0,20,4">
+        <Border Padding="18,14"
+                Background="{DynamicResource SurfaceBrush}"
+                BorderBrush="{DynamicResource BorderBrush}"
+                BorderThickness="1"
+                CornerRadius="14">
+          <Grid>
+            <Grid.ColumnDefinitions>
+              <ColumnDefinition Width="Auto" />
+              <ColumnDefinition Width="*" />
+            </Grid.ColumnDefinitions>
+            <Border Width="38"
+                    Height="38"
+                    VerticalAlignment="Top"
+                    CornerRadius="10"
+                    Background="{DynamicResource AccentSoftBrush}">
+              <TextBlock Text="&#xE91B;"
+                         FontFamily="Segoe MDL2 Assets"
+                         FontSize="17"
+                         Foreground="{DynamicResource AccentTextBrush}"
+                         HorizontalAlignment="Center"
+                         VerticalAlignment="Center" />
+            </Border>
+            <StackPanel Grid.Column="1" Margin="14,0,0,0">
+              <TextBlock x:Name="GalleryStatusText"
+                         Text="尚未加载在线图库"
+                         FontSize="14"
+                         FontWeight="SemiBold" />
+              <TextBlock x:Name="GalleryDetailText"
+                         Margin="0,4,0,0"
+                         FontSize="12"
+                         LineHeight="19"
+                         Foreground="{DynamicResource Text2Brush}"
+                         TextWrapping="Wrap"
+                         Text="点击右上角“刷新图库”读取官方在线目录；无需账号，不上传你的素材。" />
+            </StackPanel>
+          </Grid>
+        </Border>
+
+        <ItemsControl x:Name="GalleryItems"
+                      Margin="0,14,0,0"
+                      AutomationProperties.AutomationId="GalleryItems">
+          <ItemsControl.ItemsPanel>
+            <ItemsPanelTemplate>
+              <UniformGrid Columns="3" />
+            </ItemsPanelTemplate>
+          </ItemsControl.ItemsPanel>
+          <ItemsControl.ItemTemplate>
+            <DataTemplate>
+              <Border Margin="0,0,14,14"
+                      Background="{DynamicResource SurfaceBrush}"
+                      BorderBrush="{DynamicResource BorderBrush}"
+                      BorderThickness="1"
+                      CornerRadius="14">
+                <Grid>
+                  <Grid.RowDefinitions>
+                    <RowDefinition Height="176" />
+                    <RowDefinition Height="Auto" />
+                  </Grid.RowDefinitions>
+                  <Border Grid.Row="0"
+                          CornerRadius="13,14,0,0"
+                          Background="{DynamicResource Surface2Brush}"
+                          ClipToBounds="True">
+                    <Grid>
+                      <TextBlock Text="&#xE91B;"
+                                 FontFamily="Segoe MDL2 Assets"
+                                 FontSize="32"
+                                 Foreground="{DynamicResource Text3Brush}"
+                                 HorizontalAlignment="Center"
+                                 VerticalAlignment="Center" />
+                      <Image Source="{Binding ThumbUrl, Converter={StaticResource ImageUrlConverter}}"
+                             Stretch="UniformToFill" />
+                    </Grid>
+                  </Border>
+                  <StackPanel Grid.Row="1" Margin="14,11,14,13">
+                    <TextBlock Text="{Binding Title}"
+                               FontSize="15.5"
+                               FontWeight="SemiBold"
+                               TextTrimming="CharacterEllipsis" />
+                    <TextBlock Text="{Binding Description}"
+                               Margin="0,4,0,0"
+                               FontSize="11.5"
+                               LineHeight="17"
+                               MaxHeight="36"
+                               Foreground="{DynamicResource Text2Brush}"
+                               TextWrapping="Wrap" />
+                    <TextBlock Text="{Binding MetaLine}"
+                               Margin="0,7,0,0"
+                               FontSize="11"
+                               Foreground="{DynamicResource Text3Brush}"
+                               TextWrapping="Wrap" />
+                    <TextBlock Text="{Binding SourceLine}"
+                               Margin="0,4,0,0"
+                               FontSize="11"
+                               Foreground="{DynamicResource Text3Brush}"
+                               TextTrimming="CharacterEllipsis" />
+                    <StackPanel Margin="0,8,0,0"
+                                Visibility="{Binding IsBusy, Converter={StaticResource BoolToVisibility}}">
+                      <ProgressBar Height="5"
+                                   Minimum="0"
+                                   Maximum="100"
+                                   Value="{Binding ProgressPercent, Mode=OneWay}"
+                                   Background="{DynamicResource Surface3Brush}"
+                                   Foreground="{DynamicResource AccentBrush}"
+                                   BorderThickness="0" />
+                      <TextBlock Text="{Binding ProgressText}"
+                                 Margin="0,5,0,0"
+                                 FontSize="11"
+                                 Foreground="{DynamicResource AccentTextBrush}"
+                                 TextWrapping="Wrap" />
+                    </StackPanel>
+                    <Button Content="{Binding ActionText}"
+                            IsEnabled="{Binding CanActivate}"
+                            Style="{StaticResource PrimaryButton}"
+                            Height="34"
+                            Margin="0,10,0,0"
+                            Padding="10,0"
+                            FontSize="12"
+                            AutomationProperties.AutomationId="{Binding PrimaryAutomationId}"
+                            Click="SetDesktopButton_Click" />
+                    <Button Content="{Binding SecondaryText}"
+                            IsEnabled="{Binding CanSecondary}"
+                            Style="{StaticResource SecondaryButton}"
+                            Height="32"
+                            Margin="0,6,0,0"
+                            Padding="10,0"
+                            FontSize="11.5"
+                            AutomationProperties.AutomationId="{Binding SecondaryAutomationId}"
+                            Click="DownloadOnlyButton_Click" />
+                    <TextBlock Text="{Binding StatusText}"
+                               Margin="0,7,0,0"
+                               FontSize="11"
+                               LineHeight="16"
+                               Foreground="{DynamicResource Text2Brush}"
+                               TextWrapping="Wrap" />
+                  </StackPanel>
+                </Grid>
+              </Border>
+            </DataTemplate>
+          </ItemsControl.ItemTemplate>
+        </ItemsControl>
+
+        <Border x:Name="GalleryEmpty"
+                Padding="22"
+                Background="{DynamicResource Surface2Brush}"
+                BorderBrush="{DynamicResource BorderBrush}"
+                BorderThickness="1"
+                CornerRadius="14"
+                Visibility="Collapsed">
+          <TextBlock x:Name="GalleryEmptyText"
+                     HorizontalAlignment="Center"
+                     FontSize="12.5"
+                     Foreground="{DynamicResource Text3Brush}"
+                     TextWrapping="Wrap"
+                     Text="尚未加载在线图库。" />
+        </Border>
+
+        <TextBlock Margin="2,4,2,0"
+                   FontSize="11.5"
+                   LineHeight="19"
+                   Foreground="{DynamicResource Text3Brush}"
+                   TextWrapping="Wrap"
+                   Text="在线图库的图片只在点击下载或设为桌面时从官方静态站点获取；下载后先核对大小与 SHA-256，再导入本机壁纸库。不设账号、不上传你的素材，也不随安装包分发大体积图片。" />
+      </StackPanel>
+    </ScrollViewer>
+  </Grid>
+</UserControl>

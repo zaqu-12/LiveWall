@@ -1,4 +1,4 @@
-===== LiveWall Stage 3 rule harness =====
+﻿===== LiveWall Stage 3 rule harness =====
 PASS  daily parser accepts comma and Chinese comma
 PASS  daily parser sorts and deduplicates times
 PASS  daily parser accepts one-digit hour and semicolon

@@ -1,0 +1,33 @@
+﻿2027-01-01 17:07:44.661 [INFO] [T1] ===== LiveWall session start =====
+2027-01-01 17:07:44.662 [INFO] [T1] OS: Microsoft Windows NT 10.0.19045.0; CLR: 4.0.30319.42000; 64-bit process: True; logical CPUs: 8
+2027-01-01 17:07:44.662 [INFO] [T1] Process ID: 20052; executable: C:\Users\Bin\AppData\Local\LiveWall\Stage4Test\LiveWall.exe
+2027-01-01 17:07:44.662 [INFO] [T1] Data directory: E:\AI\logs\stage5\gallery-ui-data; log directory: E:\AI\logs\stage5\gallery-ui-data\Logs
+2027-01-01 17:07:44.664 [INFO] [T1] Monitors: \\.\DISPLAY1 primary=True bounds=(0,0) 1920x1080
+2027-01-01 17:07:44.668 [INFO] [T1] Settings loaded. Theme mode: Dark
+2027-01-01 17:07:44.670 [INFO] [T1] Theme applied: mode=Dark; effective=Dark
+2027-01-01 17:07:45.203 [INFO] [T1] Library initialized. Wallpapers: 0; playlists: 0
+2027-01-01 17:07:45.357 [INFO] [T1] Tray icon created.
+2027-01-01 17:07:45.403 [INFO] [T1] Showing page: Library
+2027-01-01 17:07:45.403 [INFO] [T1] Main window initialized. Library items: 0; displays: 1; startup visibility: window
+2027-01-01 17:07:45.502 [INFO] [T1] Main window Show() called.
+2027-01-01 17:07:56.319 [INFO] [T1] Showing page: Gallery
+2027-01-01 17:07:56.346 [INFO] [T7] Online gallery catalog loaded. Items: 17; source: http://127.0.0.1:8765/gallery.json
+2027-01-01 17:07:56.348 [INFO] [T1] Online gallery page loaded. Items: 17; url: http://127.0.0.1:8765/gallery.json
+2027-01-01 17:08:01.004 [INFO] [T1] Online gallery image downloaded and verified: nature-wilderness (1990661 bytes)
+2027-01-01 17:08:01.424 [INFO] [T1] Imported wallpaper '苍翠荒野' as 07c71783fa990e963e5ba36ee9ad533777dac3749326fb16ca6dd24168510898.jpg
+2027-01-01 17:08:01.439 [INFO] [T1] Online gallery wallpaper added to library: '苍翠荒野' (nature-wilderness)
+2027-01-01 17:08:01.453 [INFO] [T1] Applying wallpaper '苍翠荒野' (Image) to 主显示器: E:\AI\logs\stage5\gallery-ui-data\Library\07c71783fa990e963e5ba36ee9ad533777dac3749326fb16ca6dd24168510898.jpg
+2027-01-01 17:08:01.706 [INFO] [T1] Desktop image attached: progman=0x68076A, workerW=0x30C06E8, messages=0x052C(0xD,0x1)->ret=0x1,lastErr=0; hostHwnd=0xBCC0748; bounds=(0,0) 1920x1080
+2027-01-01 17:08:01.706 [INFO] [T1] Image playback requested on 主显示器: kind=Image; screen=(0,0) 1920x1080; scale=Fill; speed=1x
+2027-01-01 17:08:01.707 [INFO] [T1] Wallpaper playback started on 主显示器: 苍翠荒野
+2027-01-01 17:08:01.708 [INFO] [T1] Online gallery action completed. item: nature-wilderness; apply: True
+2027-01-01 17:08:27.067 [INFO] [T1] Online gallery image downloaded and verified: cosmos-earth-daylight (966804 bytes)
+2027-01-01 17:08:27.424 [INFO] [T1] Imported wallpaper '地球边缘的日光' as 7e8ed905d588ecd40fe53ad1b238a8b0e7a08ad3cede36727fc32d0fa0865ed2.jpg
+2027-01-01 17:08:27.428 [INFO] [T1] Online gallery wallpaper added to library: '地球边缘的日光' (cosmos-earth-daylight)
+2027-01-01 17:08:27.461 [INFO] [T1] Online gallery action completed. item: cosmos-earth-daylight; apply: False
+2027-01-01 17:08:57.427 [INFO] [T1] Showing page: Settings
+2027-01-01 17:08:58.669 [INFO] [T1] Exit requested by user.
+2027-01-01 17:08:58.779 [INFO] [T1] Original Windows wallpaper reapplied after playback stopped: E:\Bin\Pictures\Saved Pictures\20230731170726527.jpg
+2027-01-01 17:08:58.779 [INFO] [T1] Playback service disposed.
+2027-01-01 17:08:58.780 [INFO] [T1] Application exiting. Exit code: 0; startupCompleted: True
+2027-01-01 17:08:58.780 [INFO] [T1] ===== LiveWall session end =====

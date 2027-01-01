@@ -16,6 +16,7 @@
 
 - 主分支：源码、测试、文档、许可证、`release-assets/Samples`、`tests/fixtures`、`installer/`、`scripts/`。
 - `release-site/`：由 `scripts/build-pages.ps1` 生成，包含 `index.html`、`release.html`、`feed.json`、官方包/封面、`LICENSE`、`licenses/`、`THIRD-PARTY-NOTICES.md` 与 `RELEASE-NOTES.md`。
+- 在线图库：`release-assets/OpenGallery/`（17 张静态图片、`catalog.json`、`CREDITS.md`）、`gallery-site/gallery.json` 与缩略图、`scripts/build-gallery.py`；完整图片只进入 Pages 构建产物 `release-site/gallery/images/`（不入 Git，Pages 工作流会从 `release-assets/OpenGallery` 复制），**不进入安装包**。
 - `.github/workflows/pages.yml`：在 `main` 分支推送 `release-site/**` 后通过 GitHub Actions 部署 Pages。
 - `src/LiveWall.App/OfficialFeed/official-source.txt`：正式发布前写入公开静态源地址，例如 `https://<owner>.github.io/LiveWall/feed.json`。
 - `artifacts/stage5/`（本机生成，不入 Git）：`LiveWall-1.0.0-setup.exe`、`LiveWall-1.0.0-win64.zip`、便携目录与 `SHA256SUMS.txt`。
@@ -31,7 +32,7 @@ https://<owner>.github.io/LiveWall/feed.json
 不能确认用户名时使用占位符，不要发布带占位符的构建。设置后：
 
 1. 将同一内容同步到已构建应用的输出目录 `src\LiveWall.App\bin\Release\net48\OfficialFeed\official-source.txt`（只改数据文件，不必因该文件重新编译 exe）。
-2. 运行 `scripts/build-pages.ps1` 重建 `release-site/`，确认 `index.html` 与 `release.html` 中动态链接脚本存在。
+2. 运行 `python scripts/build-gallery.py` 及 `scripts/build-pages.ps1` 重建 `release-site/`，确认 `index.html`、`release.html`、`gallery.json`、17 张缩略图与 17 张图片存在且链接脚本存在。
 3. 运行 `scripts/build-release.ps1 -Version 1.0.0` 重建便携包、安装包和校验清单。
 4. 在干净测试数据上以最终安装版验证默认更新源指向该 HTTPS feed，并在断网时回退内置目录。
 
@@ -64,6 +65,7 @@ git push -u origin main
    - `https://<owner>.github.io/LiveWall/feed.json` 返回 200、schemaVersion 1、app.latestVersion 1.0.0、3 个官方包；
    - `https://<owner>.github.io/LiveWall/release.html` 在浏览器显示发布页，下载/源码按钮指向 `https://github.com/<owner>/LiveWall/releases/latest` 和仓库；
    - 官方包 ZIP/封面 SHA-256 与 `release-site/feed.json` 一致。
+   - `https://<owner>.github.io/LiveWall/gallery.json` 返回 200、17 个条目；`gallery/thumbs/` 与 `gallery/images/` 可访问，图片大小与 SHA-256 与清单一致。
 
 如果组织/账号限制 Actions，改用仓库 Pages 的 branch 部署并把 `release-site` 发布为站点根目录；不要使用 `docs/` 作为站点根，因为其中包含开发证据与内部过程文档。
 
@@ -83,11 +85,12 @@ git push -u origin main
 ## 7. 端到端公网验收清单
 
 - [ ] `https://github.com/<owner>/LiveWall` 为 Public，许可证、README、源码可见。
-- [ ] GitHub Pages 公网 URL、feed、release 页、官方包和封面可访问，哈希一致。
+- [ ] GitHub Pages 公网 URL、feed、release 页、官方包和封面可访问，哈希一致；`gallery.json` 与 17 张图片/缩略图可访问且哈希一致。
 - [ ] Release 中安装包、便携 ZIP 与 `SHA256SUMS.txt` 可下载且哈希匹配。
 - [ ] 从 Release 安装/运行最终 1.0.0，关于页面显示 1.0.0，首版警告/已知限制明示。
 - [ ] 默认官方源读取 Pages 的 `feed.json`：应显示“LiveWall 官方在线源”、3 个官方包，程序 1.0.0 与目录中的最新版本/说明一致；
 - [ ] 断开网络/停用外网后官方页可回退内置目录；官方包可离线重装。
+- [ ] 安装版“在线图库”显示 17 张缩略图；“下载并设为桌面”成功下载、校验、入库并生效，“仅下载到壁纸库”只导入不切换桌面；安装包体积保持在约 40 MB 量级且不包含这些图片。
 - [ ] 安装/升级/卸载与用户数据保留、自启动清理复核。
 - [ ] 没有密码、令牌、真实用户素材或未授权素材进入公开仓库/Release；测试证据仅记录项目自有测试素材。
 

@@ -1,63 +1,69 @@
 # 第 5 阶段证据索引
 
-本目录保存 LiveWall 1.0.0 发布准备的开发者验证证据：自动回归、在线源/离线回退的真实应用日志、静态发布目录哈希核对、2 小时长跑数据、安装/覆盖升级/卸载/便携运行日志和发布包哈希。截图与日志来自本机测试实例，不属于正式官方内容或公开发行物。
+本目录保存 LiveWall 1.0.0 的开发者验证证据：自动回归、官方源/离线回退、2 小时视频长跑、安装/升级/卸载、在线图库按需下载与相册界面测试、静态发布目录哈希和发布包校验值。截图与日志来自本机测试实例，不属于正式官方内容或公开发行物。
 
 ## 1. 文件清单
 
 | 文件 | 内容 |
 |---|---|
-| `stage4-harness-1.0.0.txt` | Stage 4 规则、下载、校验、缓存、更新与回滚测试：**87 项通过、0 项失败** |
-| `stage3-regression-harness.txt` | 最终 Core 上的 Stage 3 回归：**64 项通过、0 项失败** |
-| `stage2-regression-harness.txt` | 最终 Core 上的 Stage 2 回归：**68 项通过、0 项失败** |
-| `clean-clone-check.txt` | 从本地仓库全新克隆到 HEAD `3108d3c` 后的 Release 重建与三套回归原始输出：应用和三个测试工程均 0 警告/0 错误，Stage4/3/2 全部通过 |
-| `ui-feed-source-session.txt` | 最终 FF7B 测试实例（1.0.0）的在线源验证会话：默认源指向回环测试 feed 时读取到 1 个测试包与程序 0.5.0；停止服务并清除远程缓存后自动回退内置 3 包/1.0.0，并显示警告。回退时产生的 1 条 WARN 是预期行为；**该测试 feed 不是正式官方源** |
-| `ui-final-observation.txt` | 长跑结束后的 1.0.0 界面核对记录（Windows UI Automation 读取的版本、官方精选、设置页新开关与退出按钮；非截图） |
-| `release-site-integrity.txt` | `release-site/` 静态站点核对：feed 3 包、3 个包内共 7 个条目的字节数与 SHA-256、3 个封面、必需文件，**0 项失败** |
-| `final-candidate-package-sha256.txt` | 正式源 URL 配置后的最终候选包：安装包、便携 ZIP、校验清单与 `LiveWall.exe` 的字节数、SHA-256、版本和签名状态 |
-| `longrun-summary.txt` / `longrun-samples.csv` | 单屏 1080p 官方视频托盘隐藏 2 小时长跑：**232 个样本**、实际 7,222.8 秒（120.4 分钟）、30 秒设定间隔 |
-| `app-longrun-session.txt` | 长跑应用完整日志（含结束后的界面查看和正常退出）：**1,480 行、0 ERROR、0 WARN**，退出码 0，恢复原 Windows 壁纸 |
-| `installer-tests.txt` | 安装/覆盖升级/重装/卸载/便携包验证逐项摘要与数据保留哈希对照 |
-| `installer-old-candidate-install.txt` | 前一发布候选 D691 的静默安装日志（升级起点） |
-| `installer-upgrade-install.txt` | 最终 FF7B 包覆盖安装日志 |
-| `installer-reinstall.txt` | 最终包再次覆盖安装日志（不启动应用，精确核对用户数据哈希不变） |
-| `installer-uninstall.txt` | 最终卸载程序日志（含自启动项清理、程序目录与快捷方式移除） |
-| `installed-old-candidate-session.txt` | 安装后的旧候选从安装目录启动日志（7 张壁纸/1080p 视频恢复，0 ERROR/0 WARN） |
-| `installed-final-session.txt` | 安装后的最终候选从安装目录启动日志（0 ERROR/0 WARN） |
-| `portable-final-session.txt` | 最终便携 ZIP 解压后独立启动日志（0 ERROR/0 WARN） |
+| `stage4-harness-1.0.0.txt` | Stage 4 规则、下载、校验、缓存、更新、回滚与内置官方目录：**87 项通过、0 项失败** |
+| `stage3-regression-harness.txt` | Stage 3 回归：**64 项通过、0 项失败** |
+| `stage2-regression-harness.txt` | Stage 2 回归（仓库夹具）：**68 项通过、0 项失败** |
+| `gallery-harness.txt` | 在线图库回归：17 项清单/图片/缩略图/许可署名、非法输入拒绝、按需下载导入、重复复用、SHA-256 篡改拒绝：**19 项通过、0 项失败** |
+| `online-gallery-ui-session.txt` | 最终 CD3B 测试副本的相册式在线图库界面实测日志（33 行，含两次下载/导入、一次设为桌面、正常退出）：**0 ERROR、0 WARN**。测试用本地回环 Pages 站点和独立测试数据 |
+| `ui-feed-source-session.txt` | 上一候选 FF7B 的默认在线源测试会话：回环测试 feed 读取与停止服务后的内置目录回退；回退时的 1 条 WARN 是预期行为，测试 feed 不是正式源 |
+| `ui-final-observation.txt` | 长跑结束后的 FF7B 界面核对记录（UI Automation 读取；非截图） |
+| `release-site-integrity.txt` | 最终 `release-site/` 核对：官方 feed（3 包/7 项/包内文件/封面）、在线图库（17 项图片大小与 SHA-256、缩略图存在）、必需文件；**TOTAL failures: 0**，共 51 个文件 |
+| `final-candidate-package-sha256.txt` | 最终候选包：安装包、便携 ZIP、校验清单、exe/Core 的字节数、SHA-256、版本与签名状态 |
+| `longrun-summary.txt` / `longrun-samples.csv` | FF7B 构建的单屏 1080p 官方视频托盘隐藏 2 小时长跑：**232 个样本**、实际 7,222.8 秒（120.4 分钟）、30 秒设定间隔 |
+| `app-longrun-session.txt` | FF7B 长跑应用完整日志（含结束后的界面查看与正常退出）：**1,480 行、0 ERROR、0 WARN**，退出码 0，恢复原 Windows 壁纸 |
+| `online-gallery-installer-tests.txt` | 最终 CD3B 安装包的隔离安装/启动/卸载与默认安装升级摘要（安装包体积、exe/Core 哈希、0 张图库图片、数据保持） |
+| `online-gallery-installer-install.txt` | 最终包隔离目录安装日志 |
+| `online-gallery-installer-uninstall.txt` | 最终包隔离目录卸载日志（含自启动清理） |
+| `online-gallery-installer-session.txt` | 最终包隔离安装后启动日志（7 张壁纸/1080p 视频恢复，0 ERROR/0 WARN） |
+| `online-gallery-upgrade-default.txt` | 最终包覆盖升级本机默认安装目录的日志 |
+| `installer-tests.txt` | 早先候选（D691→FF7B）的安装/覆盖升级/重装/卸载/便携验证摘要与数据保留哈希对照 |
+| `installer-old-candidate-install.txt` | 早先候选 D691 安装日志 |
+| `installer-upgrade-install.txt` | FF7B 覆盖安装日志 |
+| `installer-reinstall.txt` | FF7B 再覆盖安装日志（不启动应用，精确核对用户数据哈希不变） |
+| `installer-uninstall.txt` | FF7B 卸载日志 |
+| `installed-old-candidate-session.txt` / `installed-final-session.txt` | 早先候选与 FF7B 安装后的启动日志（7 张壁纸/1080p 视频恢复） |
+| `portable-final-session.txt` | 上一候选便携 ZIP 解压后独立启动日志（0 ERROR/0 WARN） |
 
 ## 2. 最终界面核对与截图说明
 
-长跑结束（2026-01-01 15:15）后，通过 UI Automation 在同一个 1.0.0 实例中确认了壁纸库（`大雄兔·1080p` 正在播放、来源“官方精选 · 开源动画：大雄兔”）、官方精选（3 个包、“已是最新”、当前/目录最新均为 1.0.0）与设置页（`版本 1.0.0 · 首个正式版`、新增“仅使用内置离线目录（不联网检查更新）”复选框、退出按钮）。随后通过设置页正常退出。
-
-本轮尝试用桌面自动化窗口截图保存 1.0.0 截图时，截图接口对 LiveWall 与 GitHub Desktop 窗口均持续返回 `WINDOW_CHANGED`（窗口捕获期间尺寸变化），因此**没有新的 1.0.0 截图**；界面内容以 `ui-final-observation.txt`、应用日志与已有的第 4 阶段截图（`../stage-4/`，当时版本为 0.4.0）为证。正式安装包中的官方源 URL 由公网发布后的在线检查单独验证。
+- FF7B 构建：长跑结束后通过 UI Automation 确认壁纸库（`大雄兔·1080p` 正在播放、来源“官方精选 · 开源动画：大雄兔”）、官方精选（3 个包、“已是最新”、当前/目录最新均为 1.0.0）与设置页（`版本 1.0.0 · 首个正式版`、新复选框、退出按钮）。详见 `ui-final-observation.txt`。
+- CD3B 最终构建（含在线图库）：在隔离测试副本 `Stage4Test` 中通过 UI Automation 确认“在线图库”页面显示 **17 张卡片**、17 个“下载并设为桌面”和 17 个“仅下载到壁纸库”按钮；本地回环 Pages 服务器收到 17 张缩略图与 2 张完整图片的 HTTP 200 请求。点击 `GallerySet_nature-wilderness` 后日志显示图片下载校验、导入“苍翠荒野”、图片壁纸开始播放，卡片变为“设为桌面/已在壁纸库”；点击 `GalleryDownload_cosmos-earth-daylight` 只下载并导入“地球边缘的日光”。测试库 2 项、Library/Thumbnails/GalleryCache 各 2 文件；应用日志 **0 ERROR/0 WARN**，通过设置页正常退出并恢复原 Windows 壁纸。
+- 截图限制：CUA 窗口截图对 LiveWall 与 GitHub Desktop 持续返回 `WINDOW_CHANGED`，因此没有新的 1.0.0 截图；界面验证以 UI Automation 记录、应用日志与已有的第 4 阶段截图为证，未绕过工具限制。
 
 ## 3. 自动测试与构建
 
-三套回归均在最终代码树上通过：Stage 4 87 项、Stage 3 64 项、Stage 2 68 项，失败数均为 0。最终 Release 应用构建 0 警告、0 错误；回归测试工程只有 NuGet 漏洞审计源不可达的 `NU1900` 警告，不是代码或测试失败。
+最终构建上的回归：Stage 4 **87 项**、Stage 3 **64 项**、Stage 2 **68 项**、在线图库 **19 项**，失败数均为 0。最终应用 Release 构建 0 警告、0 错误；测试工程只有 NuGet 漏洞审计源不可达的 `NU1900` 警告，不是代码或测试失败。
 
-仓库可复现性检查：从本地仓库全新克隆到 HEAD `3108d3c`，使用隔离的 NuGet 缓存完成还原、Release 重建与三套回归；原始输出见 `clean-clone-check.txt`。应用与三个测试工程均 0 警告/0 错误，回归全部通过。克隆构建出的 exe（SHA-256 `098B030A…`）因内嵌提交/构建元数据与发布候选不同而哈希不同；发布物始终使用已通过长跑与安装验证的 FF7B 文件。测试媒体来自仓库 `tests/fixtures`，脚本不依赖维护者个人目录。
+仓库可复现性检查：从本地仓库全新克隆到 `logs/stage5/clean-clone-check`，使用隔离 NuGet 缓存按文档还原/重建。早先候选的完整日志见 `clean-clone-check.txt`；最终提交后的克隆检查（含在线图库测试）在其结果生成后更新。测试媒体来自仓库 `tests/fixtures`，脚本不依赖维护者个人目录。
 
-## 4. 长跑与内存
+## 4. 长跑与内存（构建 FF7B）
 
-- 构建：最终 `LiveWall.exe` SHA-256 `FF7B3D8CC375B3C9A09E267C157793CB6E5F9D148241351B2266009B07E7B87A`。
-- 条件：Windows 10 22H2 单屏 1920×1080、Intel i3-12100 / UHD 730；测试数据为独立副本（7 张官方壁纸、当前官方 1080p 视频）；主窗口隐藏到托盘，期间不操作界面。
-- 时长：2027-01-01 13:15:15—15:15:39（采样实际 7,222.8 秒），30 秒设定间隔，共 232 个样本；测量开销使实际间隔略大于 30 秒。
+- 构建：`LiveWall.exe` SHA-256 `FF7B3D8CC375B3C9A09E267C157793CB6E5F9D148241351B2266009B07E7B87A`（不含后加的在线图库页面）；最终构建为 `CD3B180B…`。
+- 条件：Windows 10 22H2 单屏 1920×1080、i3-12100/UHD 730；独立测试数据（7 张官方壁纸、当前官方 1080p 视频）；主窗口隐藏到托盘，期间不操作界面。
+- 时长：2027-01-01 13:15:15—15:15:39（采样实际 7,222.8 秒），30 秒设定间隔，共 232 个样本。
 - 结果：整机 CPU 平均 **0.642%**、峰值 1.359%；工作集平均 **101.5 MB**（最大 114.5 MB，结束 95.0 MB）；专用字节平均 **525.3 MB**（最大 529.9 MB，首样本 523.5 MB、末样本 523.1 MB，最小 498.0 MB）；GPU 视频解码平均 10.5%、峰值 19.3%。专用字节线性趋势约 +0.00022 MB/样本（约 +0.027 MB/小时），无持续增长。
-- 稳定性：1 次 GPU 计数器查询失败，记入摘要，不用插值补造；应用日志无 ERROR/WARN，无崩溃，正常退出码 0 并恢复原 Windows 壁纸。
+- 稳定性：1 次 GPU 计数器查询失败，记录在摘要中，不用插值补造；应用日志 0 ERROR/WARN，无崩溃，正常退出码 0 并恢复原 Windows 壁纸。
+- **最终 CD3B 构建未重新执行 2 小时长跑**；其新增代码位于在线图库页面/下载导入路径，已通过 87/64/68/19 项回归、17 张图库界面实测与最终包安装/启动/卸载验证。不要将 FF7B 长跑描述为 CD3B 的 2 小时结果。
 
 ## 5. 安装、升级、卸载与便携运行
 
-详细逐项结果见 `installer-tests.txt`。最终包摘要：
+详细逐项结果见 `installer-tests.txt`（早先候选）与 `online-gallery-installer-tests.txt`（最终 CD3B 包）。
 
-- 当前用户安装/卸载无需管理员；默认安装到 `%LocalAppData%\Programs\LiveWall`，默认不创建桌面图标，`/TASKS=desktopicon` 时创建。
-- 前一发布候选 D691 安装后从安装目录可启动并恢复 7 张壁纸/视频；最终 FF7B 包覆盖安装成功（458 个文件、OfficialFeed 9 个文件、正式源 URL、GPL/LGPL 文件、开始菜单与桌面快捷方式、单个卸载项）。
-- 不启动应用的再次覆盖安装前后，默认用户数据与独立测试数据的设置/数据库 SHA-256、Library/Thumbnails 计数全部完全一致。
-- 模拟 HKCU Run 指向安装版后卸载：程序目录、开始菜单、桌面快捷方式、卸载项和自启动项全部移除；用户数据保留；无残留进程。
-- 便携 ZIP 解压出 456 个文件，解压后 exe 与最终 FF7B 一致；以独立数据启动成功并恢复 7 张壁纸/视频。
-- 最终安装包、卸载程序与 `LiveWall.exe` 均为 `NotSigned`，未购买代码签名证书。
+- **最终安装包**：40,579,434 字节（约 40.6 MB；仅比上个候选多 5,578 字节），未签名；便携 ZIP 67,272,244 字节。安装目录 458 个文件、OfficialFeed 9 个文件、**0 张在线图库图片**；README 与发布页包含在线图库说明。
+- **最终包隔离安装/启动/卸载**：安装 exit 0，启动独立数据恢复 7 张壁纸/1080p 视频，0 ERROR/0 WARN；模拟 HKCU Run 后卸载 exit 0，隔离安装目录、开始菜单快捷方式、卸载注册项与自启动值均移除；真实默认用户数据哈希与 Library/Thumbnails（21/21）不变。
+- **本机默认安装升级**：旧候选→最终 CD3B 覆盖安装 exit 0；exe/Core 为最终哈希、458 文件、OfficialFeed 9、0 张图库图；真实 `settings.json`/`library.db` 哈希不变，Library 仍为 21 项。
+- **早先候选**（`installer-tests.txt`）：D691 安装与启动、D691→FF7B 覆盖升级、FF7B 重装（哈希不变）、FF7B 卸载（快捷方式、自启动与卸载项清理，数据保留）、便携 ZIP 启动均通过。
+- 在线图库 17 张图（约 54.7 MB）只进入 Pages 站点，不进入安装包/便携 ZIP；安装包保持精简。
 
 ## 6. 证据边界
 
-- 没有真实 Windows 11、第二台显示器、物理热插拔或真实休眠/唤醒测试；也没有从更早公开发布版本升级的测试（1.0.0 是首个公开发布版本，覆盖升级用前一发布候选验证）。
-- 截图接口限制见第 2 节；没有用其他工具绕过窗口捕获限制。
-- 正式 GitHub Pages/Release 一旦公开，其 URL、公网实测结果与最终校验值记录在第 5 阶段报告；本目录中的回环测试源不能当作公网服务。
+- 没有真实 Windows 11、第二台显示器、物理热插拔或真实休眠/唤醒测试；也没有从更早公开发行版本升级的测试（1.0.0 是首个公开发行版本，覆盖升级用之前候选验证）。
+- 在线图库测试仅使用本地回环 Pages 站点与独立测试数据；公网 URL、Pages/Release 下载和正式在线图库实测结果在部署后记录于第 5 阶段报告第 9 节。
+- 长跑范围、截图限制和在线图库（需网络、无离线缩略图、仅 17 张静态图、不含动态 WebM）限制见第 4 节与报告第 12 节。
+- 本目录中的历史候选证据不替代最终 CD3B 构建的最终包测试；两者均已保留以显示变更与验证过程。

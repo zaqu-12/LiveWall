@@ -27,6 +27,11 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+      - name: Include full-resolution online gallery images
+        run: |
+          mkdir -p release-site/gallery/images
+          cp -R release-assets/OpenGallery/nature release-site/gallery/images/
+          cp -R release-assets/OpenGallery/cosmos release-site/gallery/images/
       - name: Configure Pages
         uses: actions/configure-pages@v5
       - name: Upload static site

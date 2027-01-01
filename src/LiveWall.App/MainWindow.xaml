@@ -152,6 +152,28 @@
                          VerticalAlignment="Center" />
             </Grid>
           </RadioButton>
+
+          <RadioButton x:Name="NavGallery"
+                       GroupName="MainNav"
+                       Style="{StaticResource NavRadioButton}"
+                       Tag="Gallery"
+                       AutomationProperties.AutomationId="NavGallery"
+                       AutomationProperties.Name="在线图库">
+            <Grid>
+              <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="Auto" />
+                <ColumnDefinition Width="*" />
+              </Grid.ColumnDefinitions>
+              <TextBlock Text="&#xE91B;"
+                         FontFamily="Segoe MDL2 Assets"
+                         FontSize="16"
+                         VerticalAlignment="Center" />
+              <TextBlock Grid.Column="1"
+                         Text="在线图库"
+                         Margin="12,0,0,0"
+                         VerticalAlignment="Center" />
+            </Grid>
+          </RadioButton>
         </StackPanel>
 
         <StackPanel Grid.Row="3">
@@ -202,6 +224,7 @@
         <views:PlaylistsView x:Name="PlaylistsPage" Visibility="Collapsed" />
         <views:DisplaysView x:Name="DisplaysPage" Visibility="Collapsed" />
         <views:FeaturedView x:Name="FeaturedPage" Visibility="Collapsed" />
+        <views:GalleryView x:Name="GalleryPage" Visibility="Collapsed" />
         <views:SettingsView x:Name="SettingsPage" Visibility="Collapsed" />
       </Grid>
 

@@ -71,6 +71,7 @@ namespace LiveWall.App
             NavPlaylists.Checked += Nav_Checked;
             NavDisplays.Checked += Nav_Checked;
             NavFeatured.Checked += Nav_Checked;
+            NavGallery.Checked += Nav_Checked;
             NavSettings.Checked += Nav_Checked;
             _playback.StateChanged += Playback_StateChanged;
             SystemEvents.DisplaySettingsChanged += SystemEvents_DisplaySettingsChanged;
@@ -526,11 +527,13 @@ namespace LiveWall.App
             PlaylistsPage.Visibility = page == "Playlists" ? Visibility.Visible : Visibility.Collapsed;
             DisplaysPage.Visibility = page == "Displays" ? Visibility.Visible : Visibility.Collapsed;
             FeaturedPage.Visibility = page == "Featured" ? Visibility.Visible : Visibility.Collapsed;
+            GalleryPage.Visibility = page == "Gallery" ? Visibility.Visible : Visibility.Collapsed;
             SettingsPage.Visibility = page == "Settings" ? Visibility.Visible : Visibility.Collapsed;
             if (page != "Featured") FeaturedPage.OnHidden();
             if (page == "Playlists") PlaylistsPage.RefreshAll();
             if (page == "Displays") DisplaysPage.RefreshAll();
             if (page == "Featured") FeaturedPage.OnShown();
+            if (page == "Gallery") GalleryPage.OnShown();
             if (page == "Settings")
             {
                 SettingsPage.RefreshThemeSelection();

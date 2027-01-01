@@ -1,10 +1,10 @@
-LiveWall 1.0.0 final candidate package (public URL configured, before public deployment)
-Recorded: 2027-01-01 14:12:40
-LiveWall-1.0.0-setup.exe  bytes=40573856  sha256=25642af39ce7f88b7344242483c89d2ef9482a0f64738f30c10376f80b933d4a
-LiveWall-1.0.0-win64.zip  bytes=67260312  sha256=1b8a221784a3519319ce1fc2508465677cb48cf5dd816937bd73377aa153d18a
-SHA256SUMS.txt  bytes=261  sha256=7818fb973c775e1856bf942fca1e00339aa99acefe8c7d972d0a42dd8b3daa12
-LiveWall.exe  bytes=333824  sha256=ff7b3d8cc375b3c9a09e267c157793cb6e5f9d148241351b2266009b07e7b87a  FileVersion=1.0.0.0
-Staged files: 456
-Official source URL: https://zaqu-12.github.io/LiveWall/feed.json
-Staged official-source matches repository: True
+LiveWall 1.0.0 final candidate package (online gallery build; pages images not included)
+Recorded: 2027-01-01 17:14:22
+LiveWall-1.0.0-setup.exe  bytes=40579434  sha256=a92d1e27cad1feaf0bfabbeefe9e4562176bc8fee7fa902f4a032a12499a84fe
+LiveWall-1.0.0-win64.zip  bytes=67272244  sha256=fdf63e505ec718ab0e1f794fc0257d506941fa813c54a5c34f1d70e4e5c20c06
+SHA256SUMS.txt  bytes=261  sha256=03b9cbddc1e5df2630de091b81dc5b1f483759e490bc1fbd4e614588c48d9cb6
+LiveWall.exe  bytes=351232  sha256=cd3b180b084a7a38a19aec48177b162aeee66b01cbb3b1e60105a7019d2a1fb3  FileVersion=1.0.0.0
+LiveWall.Core.dll  bytes=123392  sha256=e6a487f599d74a57ee34b06cbaeb0a7900183da031d1dcd93b07ac1f17aba97d
+Staged files: 456; OfficialFeed: 9; Samples: 7; gallery images included in installer: 0
+Official source URL: https://zaqu-12.github.io/LiveWall/feed.json; online gallery URL: https://zaqu-12.github.io/LiveWall/gallery.json
 Authenticode of setup: NotSigned

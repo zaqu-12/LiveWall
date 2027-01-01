@@ -72,6 +72,16 @@ LiveWall 主体源代码采用 **GNU General Public License v3.0（GPL-3.0）**�
   - 该页面说明样本文件由程序生成，可免费用于个人、商业或教育等任何用途；本项目仅将其作为缩放/裁剪与调速验证用测试素材，不声称为本项目原创，也不将其视为正式壁纸内容。原始文件大小 179,698 字节，SHA-256 `58E898751C8C9A91895A7BF89E2D1A1F2601976FD957DD4F0442C2B69BA760C2`。
   - 本机测试副本位于 `test-assets/stage3/sample-640x480.mp4`（不纳入源码仓库）；交付包中已重命名为 `4x3-video-test.mp4`，内容未改动。
 
+## 在线图库素材（按需下载，不随安装包分发）
+
+- `release-assets/OpenGallery/` 以及 GitHub Pages `gallery/` 中提供 **17 张静态壁纸**；它们不包含在应用安装包或便携 ZIP 中，应用只在用户点击下载或设为桌面时按需获取。
+- **10 张 Wikimedia Commons 摄影**：9 张为 CC0 1.0，1 张（`薄雾池塘`）为 Public Domain；每张的作者、许可与来源页见 `release-assets/OpenGallery/CREDITS.md`。
+- **6 张 NASA Image and Video Library / NASA JSC 图像**：按 NASA 媒体使用指南提供，属于公有领域，署名 NASA/JSC。NASA 不背书本项目。
+- **1 张詹姆斯·韦布空间望远镜图像**（`宇宙悬崖`，船底座星云 NGC 3324）：署名 **NASA, ESA, CSA, STScI**，按 NASA/STScI 要求保留署名。
+- 所有在线图库图片按需等比缩放到最大宽度 3840 像素（`宇宙悬崖` 保留 2000×1158 PNG），处理方式与逐项来源见上述 CREDITS 文件；应用内每张卡片同时显示标题、许可、来源与作者。
+- 在线图库不包含动态 WebM；`太阳耀斑三波段` WebM 仅存在于维护者本机个人素材库，随软件分发的内容中没有该文件。
+- 如果另行复制、打包或再分发这些图片，请保留本说明与 CREDITS 中的署名和许可信息。
+
 ## 代码签名与发布说明
 
 - 首版未购买代码签名证书，安装包和程序未签名，Windows 可能提示“未知发布者”；发布页提供 SHA-256 校验值。
