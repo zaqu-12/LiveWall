@@ -62,6 +62,7 @@ dotnet build src\LiveWall.App\LiveWall.App.csproj -c Release --no-restore
 - [1.0.0 发布说明](docs/17-release-notes-1.0.0.md)
 - [安装、升级、卸载与验收说明](docs/18-stage-5-run-instructions.md)
 - [在线图库与按需下载](docs/21-online-gallery.md)
+- [维护交接与续接指南](docs/22-maintenance-handoff.md)
 - [第 5 阶段验收与发布计划](docs/16-stage-5-acceptance.md)
 - [需求基线](docs/01-requirements-baseline.md) · [全流程路线图](docs/02-roadmap.md)
 - 历史阶段：[需求与第 1 阶段](docs/04-stage-1-report.md) · [第 2 阶段报告](docs/08-stage-2-report.md) · [第 3 阶段报告](docs/11-stage-3-report.md) · [第 4 阶段报告](docs/14-stage-4-report.md)
