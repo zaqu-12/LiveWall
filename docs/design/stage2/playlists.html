@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=1440, initial-scale=1">
+  <title>LiveWall · 播放列表（界面草图）</title>
+  <script>
+    if (window.location.hash === '#light') {
+      document.documentElement.setAttribute('data-theme', 'light');
+    }
+  </script>
+  <link rel="stylesheet" href="stage2.css">
+</head>
+<body>
+  <svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5.2v13.6L19 12z" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-stop" viewBox="0 0 24 24"><rect x="6.5" y="6.5" width="11" height="11" rx="2.2" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-grid" viewBox="0 0 24 24"><rect x="4" y="4" width="6.5" height="6.5" rx="1.6"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.6"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.6"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.6"/></symbol>
+    <symbol id="i-list" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h9"/><path d="M18 15.5 22 18l-4 2.5z" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-monitor" viewBox="0 0 24 24"><rect x="3" y="4.2" width="18" height="12" rx="2.2"/><path d="M8 20h8M12 16.2V20"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 4v11m0 0 4-4m-4 4-4-4M5 19h14"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 7h9M18 7h2M4 12h3M11 12h9M4 17h8M17 17h3"/><circle cx="15.5" cy="7" r="2.1"/><circle cx="9" cy="12" r="2.1"/><circle cx="14.5" cy="17" r="2.1"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.3"/><path d="m16 16 4.4 4.4"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-more" viewBox="0 0 24 24"><circle cx="5" cy="12" r="1.6" fill="currentColor" stroke="none"/><circle cx="12" cy="12" r="1.6" fill="currentColor" stroke="none"/><circle cx="19" cy="12" r="1.6" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+    <symbol id="i-folder" viewBox="0 0 24 24"><path d="M3 7.5A2.5 2.5 0 0 1 5.5 5h4L11.5 7.5h7A2.5 2.5 0 0 1 21 10v7.5a2.5 2.5 0 0 1-2.5 2.5h-13A2.5 2.5 0 0 1 3 17.5z"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 15.2A8.4 8.4 0 0 1 8.8 4 8.5 8.5 0 1 0 20 15.2z"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M4.2 4.2l1.6 1.6M18.2 18.2l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.2 19.8l1.6-1.6M18.2 5.8l1.6-1.6"/></symbol>
+    <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 10.5V17M12 7.2v.2"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="10.5" width="14" height="9.5" rx="2.3"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5"/></symbol>
+    <symbol id="i-sparkle" viewBox="0 0 24 24"><path d="m12 3 1.7 5.3L19 10l-5.3 1.7L12 17l-1.7-5.3L5 10l5.3-1.7z"/><path d="m19 16 .8 2.2L22 19l-2.2.8L19 22l-.8-2.2L16 19l2.2-.8z"/></symbol>
+    <symbol id="i-image" viewBox="0 0 24 24"><rect x="3.5" y="4.5" width="17" height="15" rx="2.4"/><circle cx="9" cy="10" r="1.6"/><path d="m4 17 5-4 3.5 3 3-2.5L20 17"/></symbol>
+  </svg>
+
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-mark">
+          <svg class="icon"><use href="#i-play"></use></svg>
+        </div>
+        <div>
+          <div class="brand-name">LiveWall</div>
+          <div class="brand-sub">动态壁纸</div>
+        </div>
+      </div>
+
+      <nav class="nav">
+        <a class="nav-item" href="library.html">
+          <svg class="icon"><use href="#i-grid"></use></svg>
+          <span>壁纸库</span>
+        </a>
+        <a class="nav-item active" href="#">
+          <svg class="icon"><use href="#i-list"></use></svg>
+          <span>播放列表</span>
+        </a>
+        <div class="nav-sep"></div>
+        <a class="nav-item disabled">
+          <svg class="icon"><use href="#i-monitor"></use></svg>
+          <span>显示器</span>
+          <span class="nav-tag">即将推出</span>
+        </a>
+        <a class="nav-item disabled">
+          <svg class="icon"><use href="#i-download"></use></svg>
+          <span>官方精选</span>
+          <span class="nav-tag">即将推出</span>
+        </a>
+      </nav>
+
+      <div class="sidebar-bottom">
+        <a class="nav-item" href="settings.html">
+          <svg class="icon"><use href="#i-sliders"></use></svg>
+          <span>设置</span>
+        </a>
+        <div class="sidebar-meta">
+          <span class="live-dot"></span>
+          <span>界面草图 · v0.2</span>
+        </div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div>
+          <h1 class="topbar-title">播放列表</h1>
+          <p class="topbar-sub">按场景整理你的壁纸</p>
+        </div>
+        <div class="topbar-actions">
+          <button class="btn primary" type="button">
+            <svg class="icon"><use href="#i-plus"></use></svg>
+            新建播放列表
+          </button>
+        </div>
+      </header>
+
+      <div class="playlists-layout">
+        <aside class="playlist-list">
+          <div class="list-heading">
+            <span>我的列表</span>
+            <strong>3</strong>
+          </div>
+          <button class="playlist-item active" type="button">
+            <span class="pl-icon"><svg class="icon"><use href="#i-list"></use></svg></span>
+            <div>
+              <div class="pl-name">日常轮换</div>
+              <div class="pl-meta">5 个壁纸</div>
+            </div>
+            <span class="pl-chevron">›</span>
+          </button>
+          <button class="playlist-item" type="button">
+            <span class="pl-icon"><svg class="icon"><use href="#i-list"></use></svg></span>
+            <div>
+              <div class="pl-name">专注时刻</div>
+              <div class="pl-meta">3 个壁纸</div>
+            </div>
+            <span class="pl-chevron">›</span>
+          </button>
+          <button class="playlist-item" type="button">
+            <span class="pl-icon"><svg class="icon"><use href="#i-list"></use></svg></span>
+            <div>
+              <div class="pl-name">周末电影夜</div>
+              <div class="pl-meta">4 个壁纸</div>
+            </div>
+            <span class="pl-chevron">›</span>
+          </button>
+        </aside>
+
+        <section class="playlist-panel">
+          <div class="panel-head">
+            <div>
+              <div class="eyebrow">播放列表</div>
+              <h2>日常轮换</h2>
+              <p class="panel-sub">5 个壁纸 · 最近更新于 2027-01-01</p>
+            </div>
+            <div class="panel-actions">
+              <button class="btn secondary small" type="button">重命名</button>
+              <button class="btn soft small" type="button">
+                <svg class="icon"><use href="#i-plus"></use></svg>
+                添加壁纸
+              </button>
+              <button class="icon-btn" type="button" aria-label="更多操作">
+                <svg class="icon"><use href="#i-more"></use></svg>
+              </button>
+            </div>
+          </div>
+
+          <div class="playlist-rows">
+            <div class="pl-row">
+              <span class="pl-index">01</span>
+              <div class="row-thumb thumb-aurora"></div>
+              <div class="row-info">
+                <div class="row-name">极光山脉</div>
+                <div class="row-meta">视频 · 00:24 · 3840 × 2160</div>
+              </div>
+              <span class="row-playing"><span class="live-dot"></span>播放中</span>
+              <button class="icon-btn" type="button" aria-label="从列表移除">
+                <svg class="icon"><use href="#i-close"></use></svg>
+              </button>
+            </div>
+            <div class="pl-row">
+              <span class="pl-index">02</span>
+              <div class="row-thumb thumb-bunny"></div>
+              <div class="row-info">
+                <div class="row-name">Big Buck Bunny 测试片</div>
+                <div class="row-meta">视频 · 00:10 · 1920 × 1080</div>
+              </div>
+              <button class="icon-btn" type="button" aria-label="从列表移除">
+                <svg class="icon"><use href="#i-close"></use></svg>
+              </button>
+            </div>
+            <div class="pl-row">
+              <span class="pl-index">03</span>
+              <div class="row-thumb thumb-clouds"></div>
+              <div class="row-info">
+                <div class="row-name">云海日出</div>
+                <div class="row-meta">视频 · 00:18 · 1920 × 1080</div>
+              </div>
+              <button class="icon-btn" type="button" aria-label="从列表移除">
+                <svg class="icon"><use href="#i-close"></use></svg>
+              </button>
+            </div>
+            <div class="pl-row">
+              <span class="pl-index">04</span>
+              <div class="row-thumb thumb-forest"></div>
+              <div class="row-info">
+                <div class="row-name">深林微光</div>
+                <div class="row-meta">图片 · 1920 × 1200</div>
+              </div>
+              <button class="icon-btn" type="button" aria-label="从列表移除">
+                <svg class="icon"><use href="#i-close"></use></svg>
+              </button>
+            </div>
+            <div class="pl-row">
+              <span class="pl-index">05</span>
+              <div class="row-thumb thumb-fire"></div>
+              <div class="row-info">
+                <div class="row-name">暖色炉火</div>
+                <div class="row-meta">GIF · 00:06 · 960 × 540</div>
+              </div>
+              <button class="icon-btn" type="button" aria-label="从列表移除">
+                <svg class="icon"><use href="#i-close"></use></svg>
+              </button>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <footer class="nowbar">
+        <div class="now-art thumb-aurora"></div>
+        <div class="now-info">
+          <div class="now-kicker"><span class="live-dot"></span>正在桌面后方播放</div>
+          <div class="now-title">极光山脉<span class="now-meta">视频 · 00:24 · 主显示器</span></div>
+        </div>
+        <div class="now-actions">
+          <span class="now-hint">关闭窗口后仍在托盘运行</span>
+          <button class="btn secondary small" type="button">
+            <svg class="icon"><use href="#i-stop"></use></svg>
+            停止
+          </button>
+        </div>
+      </footer>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=1440, initial-scale=1">
+  <title>LiveWall · 设置（界面草图）</title>
+  <script>
+    if (window.location.hash === '#light') {
+      document.documentElement.setAttribute('data-theme', 'light');
+    }
+  </script>
+  <link rel="stylesheet" href="stage2.css">
+</head>
+<body>
+  <svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5.2v13.6L19 12z" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-stop" viewBox="0 0 24 24"><rect x="6.5" y="6.5" width="11" height="11" rx="2.2" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-grid" viewBox="0 0 24 24"><rect x="4" y="4" width="6.5" height="6.5" rx="1.6"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.6"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.6"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.6"/></symbol>
+    <symbol id="i-list" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h9"/><path d="M18 15.5 22 18l-4 2.5z" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-monitor" viewBox="0 0 24 24"><rect x="3" y="4.2" width="18" height="12" rx="2.2"/><path d="M8 20h8M12 16.2V20"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 4v11m0 0 4-4m-4 4-4-4M5 19h14"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 7h9M18 7h2M4 12h3M11 12h9M4 17h8M17 17h3"/><circle cx="15.5" cy="7" r="2.1"/><circle cx="9" cy="12" r="2.1"/><circle cx="14.5" cy="17" r="2.1"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.3"/><path d="m16 16 4.4 4.4"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-more" viewBox="0 0 24 24"><circle cx="5" cy="12" r="1.6" fill="currentColor" stroke="none"/><circle cx="12" cy="12" r="1.6" fill="currentColor" stroke="none"/><circle cx="19" cy="12" r="1.6" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+    <symbol id="i-folder" viewBox="0 0 24 24"><path d="M3 7.5A2.5 2.5 0 0 1 5.5 5h4L11.5 7.5h7A2.5 2.5 0 0 1 21 10v7.5a2.5 2.5 0 0 1-2.5 2.5h-13A2.5 2.5 0 0 1 3 17.5z"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 15.2A8.4 8.4 0 0 1 8.8 4 8.5 8.5 0 1 0 20 15.2z"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M4.2 4.2l1.6 1.6M18.2 18.2l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.2 19.8l1.6-1.6M18.2 5.8l1.6-1.6"/></symbol>
+    <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 10.5V17M12 7.2v.2"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="10.5" width="14" height="9.5" rx="2.3"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5"/></symbol>
+    <symbol id="i-sparkle" viewBox="0 0 24 24"><path d="m12 3 1.7 5.3L19 10l-5.3 1.7L12 17l-1.7-5.3L5 10l5.3-1.7z"/><path d="m19 16 .8 2.2L22 19l-2.2.8L19 22l-.8-2.2L16 19l2.2-.8z"/></symbol>
+    <symbol id="i-power" viewBox="0 0 24 24"><path d="M12 3.2v8.6"/><path d="M7.2 6.6a8 8 0 1 0 9.6 0"/></symbol>
+  </svg>
+
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-mark">
+          <svg class="icon"><use href="#i-play"></use></svg>
+        </div>
+        <div>
+          <div class="brand-name">LiveWall</div>
+          <div class="brand-sub">动态壁纸</div>
+        </div>
+      </div>
+
+      <nav class="nav">
+        <a class="nav-item" href="library.html">
+          <svg class="icon"><use href="#i-grid"></use></svg>
+          <span>壁纸库</span>
+        </a>
+        <a class="nav-item" href="playlists.html">
+          <svg class="icon"><use href="#i-list"></use></svg>
+          <span>播放列表</span>
+        </a>
+        <div class="nav-sep"></div>
+        <a class="nav-item disabled">
+          <svg class="icon"><use href="#i-monitor"></use></svg>
+          <span>显示器</span>
+          <span class="nav-tag">即将推出</span>
+        </a>
+        <a class="nav-item disabled">
+          <svg class="icon"><use href="#i-download"></use></svg>
+          <span>官方精选</span>
+          <span class="nav-tag">即将推出</span>
+        </a>
+      </nav>
+
+      <div class="sidebar-bottom">
+        <a class="nav-item active" href="#">
+          <svg class="icon"><use href="#i-sliders"></use></svg>
+          <span>设置</span>
+        </a>
+        <div class="sidebar-meta">
+          <span class="live-dot"></span>
+          <span>界面草图 · v0.2</span>
+        </div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div>
+          <h1 class="topbar-title">设置</h1>
+          <p class="topbar-sub">外观、数据与关于</p>
+        </div>
+      </header>
+
+      <div class="settings-content">
+        <div class="settings-grid">
+          <section class="settings-card">
+            <div class="section-head">
+              <div class="section-icon">
+                <svg class="icon"><use href="#i-sliders"></use></svg>
+              </div>
+              <div>
+                <h2>外观</h2>
+                <p class="section-desc">默认使用深色主题；跟随系统时会随 Windows 应用模式自动切换。</p>
+              </div>
+            </div>
+            <div class="segmented">
+              <button class="seg-option" type="button">
+                <svg class="icon"><use href="#i-monitor"></use></svg>
+                跟随系统
+              </button>
+              <button class="seg-option active" type="button">
+                <svg class="icon"><use href="#i-moon"></use></svg>
+                深色
+              </button>
+              <button class="seg-option" type="button">
+                <svg class="icon"><use href="#i-sun"></use></svg>
+                浅色
+              </button>
+            </div>
+          </section>
+
+          <section class="settings-card">
+            <div class="section-head">
+              <div class="section-icon">
+                <svg class="icon"><use href="#i-folder"></use></svg>
+              </div>
+              <div>
+                <h2>数据与素材</h2>
+                <p class="section-desc">导入的壁纸会复制到本机素材库，移动或删除原文件不会影响已导入的内容。</p>
+              </div>
+            </div>
+            <div class="data-rows">
+              <div class="data-row">
+                <div>
+                  <div class="data-label">素材库文件夹</div>
+                  <div class="data-meta">已导入的壁纸与缩略图</div>
+                </div>
+                <button class="btn secondary small" type="button">
+                  <svg class="icon"><use href="#i-folder"></use></svg>
+                  打开文件夹
+                </button>
+              </div>
+              <div class="data-row">
+                <div>
+                  <div class="data-label">日志文件夹</div>
+                  <div class="data-meta">运行日志，用于反馈问题</div>
+                </div>
+                <button class="btn secondary small" type="button">
+                  <svg class="icon"><use href="#i-folder"></use></svg>
+                  打开日志
+                </button>
+              </div>
+            </div>
+          </section>
+
+          <section class="settings-card">
+            <div class="section-head">
+              <div class="section-icon">
+                <svg class="icon"><use href="#i-sparkle"></use></svg>
+              </div>
+              <div>
+                <h2>关于</h2>
+              </div>
+            </div>
+            <div class="about-brand">
+              <div class="brand-mark">
+                <svg class="icon"><use href="#i-play"></use></svg>
+              </div>
+              <div>
+                <div class="about-name">LiveWall</div>
+                <div class="about-meta">原型版本 0.2.0 · 界面设计稿</div>
+              </div>
+            </div>
+            <p class="about-text">简洁、轻量的 Windows 动态壁纸工具。导入的素材和设置只保存在本机。</p>
+            <div class="about-line">Windows 10 / 11（64 位）</div>
+          </section>
+
+          <section class="settings-card">
+            <div class="section-head">
+              <div class="section-icon">
+                <svg class="icon"><use href="#i-info"></use></svg>
+              </div>
+              <div>
+                <h2>即将推出</h2>
+                <p class="section-desc">这些设置会在后续阶段逐步开放。</p>
+              </div>
+            </div>
+            <div class="upcoming-rows">
+              <div class="upcoming-row">
+                <span class="upcoming-icon"><svg class="icon"><use href="#i-power"></use></svg></span>
+                <span>开机自启动</span>
+                <span class="upcoming-tag">即将推出</span>
+              </div>
+              <div class="upcoming-row">
+                <span class="upcoming-icon"><svg class="icon"><use href="#i-list"></use></svg></span>
+                <span>自动轮换与全屏暂停</span>
+                <span class="upcoming-tag">即将推出</span>
+              </div>
+              <div class="upcoming-row">
+                <span class="upcoming-icon"><svg class="icon"><use href="#i-download"></use></svg></span>
+                <span>官方精选壁纸包</span>
+                <span class="upcoming-tag">即将推出</span>
+              </div>
+              <div class="upcoming-row">
+                <span class="upcoming-icon"><svg class="icon"><use href="#i-sparkle"></use></svg></span>
+                <span>程序更新检查</span>
+                <span class="upcoming-tag">即将推出</span>
+              </div>
+            </div>
+          </section>
+        </div>
+      </div>
+
+      <footer class="nowbar">
+        <div class="now-art thumb-aurora"></div>
+        <div class="now-info">
+          <div class="now-kicker"><span class="live-dot"></span>正在桌面后方播放</div>
+          <div class="now-title">极光山脉<span class="now-meta">视频 · 00:24 · 主显示器</span></div>
+        </div>
+        <div class="now-actions">
+          <span class="now-hint">关闭窗口后仍在托盘运行</span>
+          <button class="btn secondary small" type="button">
+            <svg class="icon"><use href="#i-stop"></use></svg>
+            停止
+          </button>
+        </div>
+      </footer>
+    </main>
+  </div>
+</body>
+</html>
