@@ -1,0 +1,39 @@
+LiveWall 1.0.0 public repository and GitHub Release verification
+Timestamp (UTC): 2027-01-01T10:11:33Z
+Repository: https://github.com/zaqu-12/LiveWall
+Release: https://github.com/zaqu-12/LiveWall/releases/tag/v1.0.0
+Pages: https://zaqu-12.github.io/LiveWall/
+PASS  Repository is public (visibility=public)
+PASS  Default branch is main
+PASS  GitHub detects license GPL-3.0 GPL-3.0
+PASS  Repository URL is https://github.com/zaqu-12/LiveWall
+INFO  GitHub API repository size field (KB): 0 (may lag after a large initial push)
+PASS  main points to final verified commit e846ace6449ebc9e1b49f2775ff779351889930e
+PASS  Repository tree is complete (not truncated)
+INFO  Repository tree entries: 421
+PASS  Required source, tests, docs, license, workflow and gallery files exist in public repo (18 checked)
+PASS  All 17 original gallery images exist in public repo with manifest sizes (images=17)
+PASS  All 17 committed gallery-site thumbnails exist in public repo (thumbs=17)
+PASS  All 17 committed release-site thumbnails exist in public repo (thumbs=17)
+PASS  High-resolution gallery images are not duplicated in release-site Git tree (Pages workflow copies them)
+  retry 1/6 https://raw.githubusercontent.com/zaqu-12/LiveWall/main/LICENSE: Remote end closed connection without response
+  retry 2/6 https://raw.githubusercontent.com/zaqu-12/LiveWall/main/LICENSE: Remote end closed connection without response
+PASS  Public GPL-3.0 LICENSE text is accessible (35149 bytes)
+PASS  Public CREDITS.md lists per-item licenses, credits and on-demand distribution
+PASS  Latest public release is v1.0.0
+PASS  Release is published and not a prerelease
+PASS  Release title is LiveWall 1.0.0
+PASS  Release URL is the expected public URL
+INFO  Release published_at: 2027-01-01T09:42:37Z
+PASS  Release has exactly the three expected assets ['LiveWall-1.0.0-setup.exe', 'LiveWall-1.0.0-win64.zip', 'SHA256SUMS.txt']
+PASS  GitHub asset metadata size/digest matches local artifact: LiveWall-1.0.0-setup.exe (size=40579434, digest=sha256:a92d1e27cad1feaf0bfabbeefe9e4562176bc8fee7fa902f4a032a12499a84fe)
+PASS  Downloaded public asset bytes match size and SHA-256: LiveWall-1.0.0-setup.exe (40579434 bytes, sha256=a92d1e27cad1feaf0bfabbeefe9e4562176bc8fee7fa902f4a032a12499a84fe)
+PASS  GitHub asset metadata size/digest matches local artifact: LiveWall-1.0.0-win64.zip (size=67272244, digest=sha256:fdf63e505ec718ab0e1f794fc0257d506941fa813c54a5c34f1d70e4e5c20c06)
+PASS  Downloaded public asset bytes match size and SHA-256: LiveWall-1.0.0-win64.zip (67272244 bytes, sha256=fdf63e505ec718ab0e1f794fc0257d506941fa813c54a5c34f1d70e4e5c20c06)
+PASS  GitHub asset metadata size/digest matches local artifact: SHA256SUMS.txt (size=261, digest=sha256:03b9cbddc1e5df2630de091b81dc5b1f483759e490bc1fbd4e614588c48d9cb6)
+PASS  Downloaded public asset bytes match size and SHA-256: SHA256SUMS.txt (261 bytes, sha256=03b9cbddc1e5df2630de091b81dc5b1f483759e490bc1fbd4e614588c48d9cb6)
+PASS  v1.0.0 tag points to final verified commit e846ace6449ebc9e1b49f2775ff779351889930e
+PASS  Public SHA256SUMS.txt lists both artifacts with matching hashes
+
+TOTAL failures: 0
+Public repository, release metadata and downloaded assets verified: YES

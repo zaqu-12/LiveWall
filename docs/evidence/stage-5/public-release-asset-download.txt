@@ -1,0 +1,47 @@
+LiveWall 1.0.0 public GitHub Release asset download (ranged, authenticated API metadata)
+Timestamp (UTC): 2027-01-01T10:06:34Z
+Release: https://github.com/zaqu-12/LiveWall/releases/tag/v1.0.0
+Chunk size: 1048576 bytes; concurrent connections: 4; Range requests via public release-assets CDN
+Why ranged: full-stream downloads stalled on this network after about 80-110 KB; GitHub API range responses work.
+The API token is used only to avoid anonymous API rate limits and is never written to this log.
+
+--- Downloading LiveWall-1.0.0-setup.exe (40579434 bytes) ---
+  LiveWall-1.0.0-setup.exe: 4/39 chunks, 4194304/40579434 bytes
+  LiveWall-1.0.0-setup.exe: 8/39 chunks, 8388608/40579434 bytes
+  LiveWall-1.0.0-setup.exe: 12/39 chunks, 12582912/40579434 bytes
+  LiveWall-1.0.0-setup.exe: 16/39 chunks, 16777216/40579434 bytes
+  LiveWall-1.0.0-setup.exe: 20/39 chunks, 20971520/40579434 bytes
+  LiveWall-1.0.0-setup.exe: 24/39 chunks, 25165824/40579434 bytes
+  LiveWall-1.0.0-setup.exe: 28/39 chunks, 29360128/40579434 bytes
+  LiveWall-1.0.0-setup.exe: 32/39 chunks, 33554432/40579434 bytes
+  LiveWall-1.0.0-setup.exe: 36/39 chunks, 37748736/40579434 bytes
+  LiveWall-1.0.0-setup.exe: 39/39 chunks, 40579434/40579434 bytes
+PASS  LiveWall-1.0.0-setup.exe: bytes=40579434, sha256=a92d1e27cad1feaf0bfabbeefe9e4562176bc8fee7fa902f4a032a12499a84fe, elapsed=78.0s
+
+--- Downloading LiveWall-1.0.0-win64.zip (67272244 bytes) ---
+  LiveWall-1.0.0-win64.zip: 4/65 chunks, 4194304/67272244 bytes
+  LiveWall-1.0.0-win64.zip: 8/65 chunks, 8388608/67272244 bytes
+  LiveWall-1.0.0-win64.zip: 12/65 chunks, 12582912/67272244 bytes
+  LiveWall-1.0.0-win64.zip: 16/65 chunks, 16777216/67272244 bytes
+  LiveWall-1.0.0-win64.zip: 20/65 chunks, 20971520/67272244 bytes
+  LiveWall-1.0.0-win64.zip: 24/65 chunks, 25165824/67272244 bytes
+  LiveWall-1.0.0-win64.zip: 28/65 chunks, 29360128/67272244 bytes
+  LiveWall-1.0.0-win64.zip: 32/65 chunks, 33554432/67272244 bytes
+  LiveWall-1.0.0-win64.zip: 36/65 chunks, 37748736/67272244 bytes
+  LiveWall-1.0.0-win64.zip: 40/65 chunks, 41943040/67272244 bytes
+  LiveWall-1.0.0-win64.zip: 44/65 chunks, 46137344/67272244 bytes
+  LiveWall-1.0.0-win64.zip: 48/65 chunks, 50331648/67272244 bytes
+  LiveWall-1.0.0-win64.zip: 52/65 chunks, 54525952/67272244 bytes
+  LiveWall-1.0.0-win64.zip: 56/65 chunks, 58720256/67272244 bytes
+  LiveWall-1.0.0-win64.zip: 60/65 chunks, 62914560/67272244 bytes
+  LiveWall-1.0.0-win64.zip: 64/65 chunks, 66223668/67272244 bytes
+  LiveWall-1.0.0-win64.zip: 65/65 chunks, 67272244/67272244 bytes
+PASS  LiveWall-1.0.0-win64.zip: bytes=67272244, sha256=fdf63e505ec718ab0e1f794fc0257d506941fa813c54a5c34f1d70e4e5c20c06, elapsed=197.8s
+
+--- Downloading SHA256SUMS.txt (261 bytes) ---
+  SHA256SUMS.txt: 1/1 chunks, 261/261 bytes
+PASS  SHA256SUMS.txt: bytes=261, sha256=03b9cbddc1e5df2630de091b81dc5b1f483759e490bc1fbd4e614588c48d9cb6, elapsed=1.3s
+
+Elapsed seconds: 277.1
+TOTAL failures: 0
+All three public Release assets downloaded and SHA-256 verified: YES

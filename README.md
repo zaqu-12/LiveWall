@@ -6,7 +6,7 @@
 
 ## 下载与安装
 
-仓库位于 [zaqu-12/LiveWall](https://github.com/zaqu-12/LiveWall)。安装包、免安装便携版与 SHA-256 校验值位于 [Releases](https://github.com/zaqu-12/LiveWall/releases/latest)；官方静态目录和更新说明页由 [GitHub Pages](https://zaqu-12.github.io/LiveWall/) 提供。首次公开发布后这些地址生效。
+仓库位于 [zaqu-12/LiveWall](https://github.com/zaqu-12/LiveWall)。安装包、免安装便携版与 SHA-256 校验值位于 [Releases](https://github.com/zaqu-12/LiveWall/releases/latest)；官方静态目录、发布说明与在线图库由 [GitHub Pages](https://zaqu-12.github.io/LiveWall/) 提供。
 
 - **安装版**：运行 `LiveWall-1.0.0-setup.exe`，当前用户安装，不需要管理员权限；默认目录为 `%LocalAppData%\Programs\LiveWall`。
 - **便携版**：解压 ZIP，保留完整目录后运行 `LiveWall.exe`；不要遗漏 `libvlc`、`x64`、`OfficialFeed` 等目录。
@@ -32,6 +32,7 @@
 
 - 当前真机验证环境为 **Windows 10 22H2 单屏 1920×1080**。Windows 11、多显示器、不同 DPI/GPU 尚未完成真机验证；自动规则测试不能替代硬件验证。首次发布按已验证范围提供支持。
 - 首版未签名，没有发布者数字签名或证书固定；官方精选/更新完整性依赖 HTTPS、静态清单 SHA-256 与发布仓库权限。
+- **在线图库需要网络**：图片与缩略图托管在官方 GitHub Pages，不随安装包分发；离线或仅使用内置离线目录时不加载在线图库，但已下载导入的壁纸仍可使用。当前图库为 17 张静态 JPG/PNG，不含动态 WebM。
 - 官方包更新采用增量保留策略，不自动删除旧素材；程序更新只打开下载页，不自动下载/安装。
 - 暂无账号、云同步、社区上传、官方内容后台、32 位或 ARM64 构建。
 - 更多限制与验证边界见 [第 5 阶段验收与发布计划](docs/16-stage-5-acceptance.md) 和后续发布报告。
@@ -67,7 +68,7 @@ dotnet build src\LiveWall.App\LiveWall.App.csproj -c Release --no-restore
 ## 项目状态
 
 - 第 1–4 阶段均已通过用户验收（2027-01-01）：原型、素材库与界面、可日用核心闭环、官方精选与更新。
-- 第 5 阶段“打磨、补测与发布”正在进行：安装包/便携版、开源许可与仓库材料、官方静态源与最终公网发布正在准备。
+- 第 5 阶段“打磨、补测与发布”的公开发布已完成（2027-01-01）：**v1.0.0** 安装包/便携版已发布到 [GitHub Releases](https://github.com/zaqu-12/LiveWall/releases/tag/v1.0.0)，GPL-3.0 源码、许可证与在线图库素材已公开在 [公开仓库](https://github.com/zaqu-12/LiveWall)，官方源与在线图库已部署到 [GitHub Pages](https://zaqu-12.github.io/LiveWall/)。等待用户最终验收。
 - 产品正式名称为 **LiveWall**。开发历史、逐项验收结果和证据保存在 `docs/` 与 `docs/evidence/`。
 
 ## 测试环境

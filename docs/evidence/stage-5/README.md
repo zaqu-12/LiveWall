@@ -11,6 +11,10 @@
 | `stage2-regression-harness.txt` | Stage 2 回归（仓库夹具）：**68 项通过、0 项失败** |
 | `gallery-harness.txt` | 在线图库回归：17 项清单/图片/缩略图/许可署名、非法输入拒绝、按需下载导入、重复复用、SHA-256 篡改拒绝：**19 项通过、0 项失败** |
 | `online-gallery-ui-session.txt` | 最终 CD3B 测试副本的相册式在线图库界面实测日志（33 行，含两次下载/导入、一次设为桌面、正常退出）：**0 ERROR、0 WARN**。测试用本地回环 Pages 站点和独立测试数据 |
+| `public-pages-gallery-ui-session.txt` | 最终安装版 CD3B 使用**正式公网 Pages 默认源**的界面实测日志（31 行）：官方精选显示在线源/3 包/1.0.0；在线图库加载 17 张卡片，下载 1,990,661 字节图片并设为桌面；**0 ERROR、0 WARN**、正常退出码 0 |
+| `public-pages-verification.txt` | 公网 GitHub Pages 核验：首页/发布页、GPL 许可证、官方 feed（3 包/7 项）与包/封面哈希、`gallery.json`（17 项）、17 张图片大小/SHA-256 与 17 张缩略图、公开 CREDITS；**TOTAL failures: 0** |
+| `public-release-asset-download.txt` | 公开 GitHub Release 三个资产的 Range 分块完整下载与逐文件 SHA-256 核对日志（安装包 39 块、便携 ZIP 65 块、校验清单 1 块） |
+| `public-release-verification.txt` | 公开仓库/Release 元数据、GPL-3.0、公开内容核对、标签指向与下载资产哈希核验；结果见文件末尾 |
 | `ui-feed-source-session.txt` | 上一候选 FF7B 的默认在线源测试会话：回环测试 feed 读取与停止服务后的内置目录回退；回退时的 1 条 WARN 是预期行为，测试 feed 不是正式源 |
 | `ui-final-observation.txt` | 长跑结束后的 FF7B 界面核对记录（UI Automation 读取；非截图） |
 | `release-site-integrity.txt` | 最终 `release-site/` 核对：官方 feed（3 包/7 项/包内文件/封面）、在线图库（17 项图片大小与 SHA-256、缩略图存在）、必需文件；**TOTAL failures: 0**，共 51 个文件 |
@@ -34,6 +38,7 @@
 
 - FF7B 构建：长跑结束后通过 UI Automation 确认壁纸库（`大雄兔·1080p` 正在播放、来源“官方精选 · 开源动画：大雄兔”）、官方精选（3 个包、“已是最新”、当前/目录最新均为 1.0.0）与设置页（`版本 1.0.0 · 首个正式版`、新复选框、退出按钮）。详见 `ui-final-observation.txt`。
 - CD3B 最终构建（含在线图库）：在隔离测试副本 `Stage4Test` 中通过 UI Automation 确认“在线图库”页面显示 **17 张卡片**、17 个“下载并设为桌面”和 17 个“仅下载到壁纸库”按钮；本地回环 Pages 服务器收到 17 张缩略图与 2 张完整图片的 HTTP 200 请求。点击 `GallerySet_nature-wilderness` 后日志显示图片下载校验、导入“苍翠荒野”、图片壁纸开始播放，卡片变为“设为桌面/已在壁纸库”；点击 `GalleryDownload_cosmos-earth-daylight` 只下载并导入“地球边缘的日光”。测试库 2 项、Library/Thumbnails/GalleryCache 各 2 文件；应用日志 **0 ERROR/0 WARN**，通过设置页正常退出并恢复原 Windows 壁纸。
+- CD3B 最终安装版正式公网验证（2027-01-01 18:07–18:08）：隔离副本使用默认 `https://zaqu-12.github.io/LiveWall/feed.json`，独立测试数据。UI Automation 确认“官方精选”显示“LiveWall 官方在线源”、3 个官方包、当前/目录最新 1.0.0；“在线图库”从正式公网 `https://zaqu-12.github.io/LiveWall/gallery.json` 加载 17 张卡片与 17 组按钮。点击 `GallerySet_nature-wilderness`：日志记录下载校验 1,990,661 字节、导入“苍翠荒野”、图片壁纸开始播放；界面状态“已设为当前显示器的桌面壁纸”。测试库 1 项、Library/Thumbnails/GalleryCache 各 1 个文件；应用日志 31 行、**0 ERROR/0 WARN**，正常退出码 0 并恢复原壁纸。详见 `public-pages-gallery-ui-session.txt`。
 - 截图限制：CUA 窗口截图对 LiveWall 与 GitHub Desktop 持续返回 `WINDOW_CHANGED`，因此没有新的 1.0.0 截图；界面验证以 UI Automation 记录、应用日志与已有的第 4 阶段截图为证，未绕过工具限制。
 
 ## 3. 自动测试与构建
@@ -41,6 +46,8 @@
 最终构建上的回归：Stage 4 **87 项**、Stage 3 **64 项**、Stage 2 **68 项**、在线图库 **19 项**，失败数均为 0。最终应用 Release 构建 0 警告、0 错误；测试工程只有 NuGet 漏洞审计源不可达的 `NU1900` 警告，不是代码或测试失败。
 
 仓库可复现性检查：从本地仓库全新克隆最终提交 `b4917513384a2da50f9ae86ebf1f1e8e24e46303` 到 `logs/stage5/clean-clone-check`，使用隔离 NuGet 缓存按文档还原/重建。应用 Release 构建 0 警告/0 错误；克隆内重建 Pages（17 图片/17 缩略图）后，Stage 4/3/2 与在线图库回归分别以 **87/64/68/19 项**全部通过。完整日志见 `clean-clone-check.txt`；克隆可执行文件哈希因提交/构建元数据与发布包不同，发布资产以单独验证的打包产物为准。测试媒体来自仓库 `tests/fixtures`，脚本不依赖维护者个人目录。
+
+公开发布验证（2027-01-01）：公开仓库 `https://github.com/zaqu-12/LiveWall` 的 `main` 为 `e846ace6449ebc9e1b49f2775ff779351889930e`，`v1.0.0` 标签指向该提交；GitHub Pages 工作流运行 `53119411350` 成功；公网 Pages 与 Release 三个资产逐项核对结果分别见 `public-pages-verification.txt`、`public-release-verification.txt`、`public-release-asset-download.txt`。
 
 ## 4. 长跑与内存（构建 FF7B）
 
@@ -64,6 +71,6 @@
 ## 6. 证据边界
 
 - 没有真实 Windows 11、第二台显示器、物理热插拔或真实休眠/唤醒测试；也没有从更早公开发行版本升级的测试（1.0.0 是首个公开发行版本，覆盖升级用之前候选验证）。
-- 在线图库测试仅使用本地回环 Pages 站点与独立测试数据；公网 URL、Pages/Release 下载和正式在线图库实测结果在部署后记录于第 5 阶段报告第 9 节。
+- 在线图库已用最终安装版对正式公网 Pages 完成加载/下载/校验/入库/设为桌面实测（独立测试数据）；测试前也完成了本地回环界面测试（含“仅下载到壁纸库”路径）。最终 CD3B 的公网实测未再次覆盖断网/仅内置离线目录切换；该回退测试记录于早先 FF7B 候选的 `ui-feed-source-session.txt`，不将其表述为 CD3B 的复测结果。
 - 长跑范围、截图限制和在线图库（需网络、无离线缩略图、仅 17 张静态图、不含动态 WebM）限制见第 4 节与报告第 12 节。
 - 本目录中的历史候选证据不替代最终 CD3B 构建的最终包测试；两者均已保留以显示变更与验证过程。

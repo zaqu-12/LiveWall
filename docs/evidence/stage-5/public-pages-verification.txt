@@ -1,0 +1,55 @@
+LiveWall 1.0.0 public GitHub Pages verification
+Timestamp (UTC): 2027-01-01T09:34:12Z
+Base URL: https://zaqu-12.github.io/LiveWall/
+PASS  Pages root returns HTTP 200 (6924 bytes)
+PASS  Pages root mentions LiveWall
+PASS  Pages root describes the online gallery
+PASS  Pages root has dynamic latest-Release link script with correct GitHub base
+PASS  Pages root has dynamic public source link script
+PASS  release.html returns HTTP 200 (6924 bytes)
+PASS  release.html describes the 17-image online gallery
+PASS  release.html has dynamic latest-Release link script with correct GitHub base
+PASS  release.html explains on-demand download keeps installer small
+PASS  Public Pages LICENSE is GNU GPL v3 (35149 bytes)
+PASS  Public THIRD-PARTY-NOTICES includes online gallery credits
+PASS  feed.json returns HTTP 200 (5023 bytes)
+PASS  feed schemaVersion is 1
+PASS  feed latest app version is 1.0.0
+PASS  feed exposes 3 official packs / 7 items (packs=3, items=7)
+PASS  official package download matches size/SHA-256: originals-horizons (235873 bytes, sha256=a07aedb0b8059a1b44b829b9665747adc6ae49450675061057d5cc7ff46a2812)
+  retry 1/5 https://zaqu-12.github.io/LiveWall/covers/originals-horizons.jpg: <urlopen error [WinError 10054] 远程主机强迫关闭了一个现有的连接。>
+PASS  official cover download matches SHA-256: originals-horizons (26115 bytes)
+PASS  official package download matches size/SHA-256: originals-motion (1207311 bytes, sha256=fc004e9381a61f01790744ea7c9e9be8a983af5a3be00d3a2590dc723f17278d)
+PASS  official cover download matches SHA-256: originals-motion (19838 bytes)
+PASS  official package download matches size/SHA-256: open-animation-bunny (6288961 bytes, sha256=d61d3221f43d140ab996a0e5babf50809f84d5f3842cec7a4a3b1a1173233a94)
+PASS  official cover download matches SHA-256: open-animation-bunny (20661 bytes)
+PASS  gallery.json returns HTTP 200 (9495 bytes)
+PASS  gallery schemaVersion is 1
+PASS  gallery exposes 17 items (items=17)
+PASS  gallery ids are unique
+PASS  every gallery item records license, source and author
+PASS  gallery image nature-wilderness HTTP 200, 1990661 bytes, sha256=07c71783fa990e963e5ba36ee9ad533777dac3749326fb16ca6dd24168510898
+PASS  gallery image nature-mist-pond HTTP 200, 3369174 bytes, sha256=10f781e60762306d033a1d0a107ab6c29410bdac10744aa0f2c4ff73ad98bede
+PASS  gallery image nature-crete-valley HTTP 200, 4163550 bytes, sha256=29c5920e7cf680d410ec1a2584be1f5280d88f964a40191eae930720216e9051
+PASS  gallery image nature-murlough-coast HTTP 200, 6565727 bytes, sha256=2b966619b0cfeff545f65a1732e5e6778d30156caa7a9c76bf2c7972d6291f68
+PASS  gallery image nature-soft-dunes HTTP 200, 1292777 bytes, sha256=7301bfad22d91644ea1b6aca4de4d2090b2529bebdcd9e3b85fb9b1687de7b8e
+PASS  gallery image nature-gobi-sunset HTTP 200, 1840452 bytes, sha256=1f034b1725acd74f1fc8ce709effa96b1c9f7845efb261cc17d5ed5d45aab225
+PASS  gallery image nature-blue-milkyway HTTP 200, 6502378 bytes, sha256=8abc669bf731a17b68379fc4141668eefa7f91cc4b8b5f3f43a6cb786a9f7c4c
+PASS  gallery image nature-lake-stars HTTP 200, 2630653 bytes, sha256=078fed4d2629dcc0d06eed892be8fca130c2a7fc7113dfae65c66e7986a15fbf
+PASS  gallery image nature-purple-night HTTP 200, 4598147 bytes, sha256=e518c85791c3fbb1d1c1c01e24e24af723718e3705a22b62a07049d8e1e89420
+PASS  gallery image nature-color-geometry HTTP 200, 338671 bytes, sha256=012eff2bfcfb967fb4fa85ad7bb8478b35473acbdcd4627b583c953ffbdb6e78
+PASS  gallery image cosmos-cosmic-cliffs HTTP 200, 3425123 bytes, sha256=39ad616e232f9f8a5c028d2ee0ecb8414eba6a3f8e3f0335eafbe21e531f8282
+PASS  gallery image cosmos-earth-daylight HTTP 200, 966804 bytes, sha256=7e8ed905d588ecd40fe53ad1b238a8b0e7a08ad3cede36727fc32d0fa0865ed2
+PASS  gallery image cosmos-station-night HTTP 200, 3396774 bytes, sha256=4459d150dd29e13d1075a11d6c58a7d5fee2477e848f69c8507e453a7f184fa8
+PASS  gallery image cosmos-green-aurora HTTP 200, 3264809 bytes, sha256=4a1b4b04dac47aba4406b47ecc3bdbcefc8cf336ddbafed5fc17429e445a70f7
+PASS  gallery image cosmos-aurora-citylights HTTP 200, 5164304 bytes, sha256=ae9da0edfe099f6e4767b67241dfc1d04f3a18a0b046f3b618c79aeb74e7002d
+PASS  gallery image cosmos-aurora-earth HTTP 200, 3721888 bytes, sha256=33ea52d6afe0eeb68d5f3082143031c472f033222f80868a3229634e9c33045e
+PASS  gallery image cosmos-aurora-starnight HTTP 200, 4169571 bytes, sha256=a14db2fe0f36344e8d87c8f260ce67e7b59ba22b2427b08ce0722e0509bb5a0a
+PASS  all 17 gallery thumbnails return HTTP 200 (thumbs=17)
+PASS  all 17 gallery images match declared size and SHA-256 (images=17)
+PASS  Public CREDITS.md lists per-item licenses and on-demand distribution
+PASS  Public CREDITS.md no longer claims images are bundled in the installer
+INFO  github.com HTML page fetch failed on this network: Remote end closed connection without response
+
+TOTAL failures: 0
+All gallery images and official packages verified: YES
