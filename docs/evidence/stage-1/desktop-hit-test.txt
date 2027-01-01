@@ -1,0 +1,6 @@
+﻿point=(35,35) hwnd=0x140834 class='SysListView32' title='FolderView' pid=6556 root=0x3C083C
+point=(35,115) hwnd=0x140834 class='SysListView32' title='FolderView' pid=6556 root=0x3C083C
+point=(165,40) hwnd=0x140834 class='SysListView32' title='FolderView' pid=6556 root=0x3C083C
+point=(1150,300) hwnd=0x140834 class='SysListView32' title='FolderView' pid=6556 root=0x3C083C
+point=(600,700) hwnd=0x140834 class='SysListView32' title='FolderView' pid=6556 root=0x3C083C
+point=(1500,500) hwnd=0x140834 class='SysListView32' title='FolderView' pid=6556 root=0x3C083C

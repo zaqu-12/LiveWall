@@ -1,0 +1,20 @@
+﻿LiveWall Prototype - Stage 1 performance summary
+Measured process PID: 18496
+Window/process integrity: normal user (Medium) - verified separately during the run
+Sampling started (local): 2027-01-01 08:38:36
+Sampling duration requested: 180 s
+Sampling interval: 5 s
+Samples collected: 30
+Logical processors: 8
+
+Average CPU (total-system normalized, Task Manager style): 0.591 %
+Peak CPU (total-system normalized): 1.280 %
+Average CPU (one logical core equivalent): 4.725 %
+Working set: start 507.8 MB, min 496.0 MB, max 514.4 MB, average 504.8 MB, end 504.6 MB
+Private bytes: average 495.1 MB, max 499.7 MB
+Process CPU time consumed during sample: 8.69 s
+GPU Video Decode engine utilization: average 12.5 %, peak 18.1 %
+GPU 3D engine utilization: average 9.8 %, peak 10.2 %
+GPU counter query failures: 0
+Ended (local): 2027-01-01 08:41:40
+Samples CSV: E:\AI\docs\evidence\stage-1\performance-samples.csv

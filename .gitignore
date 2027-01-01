@@ -1,0 +1,17 @@
+# Local toolchain and downloaded test assets
+.tools/
+.scratch/
+.ptc-repl-*.js
+test-assets/
+logs/
+artifacts/
+
+# Build outputs
+**/bin/
+**/obj/
+*.user
+*.suo
+.vs/
+
+# Local runtime logs
+*.log
